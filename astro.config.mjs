@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
-import vercel from "@astrojs/vercel";
+import cloudflare from "@astrojs/cloudflare";
 import { POSTS } from "./src/lib/blog-posts.mjs";
 import { projects } from "./src/lib/projects/data.mjs";
 import { PAGE_UPDATED } from "./src/lib/page-updated.mjs";
@@ -59,27 +59,33 @@ export default defineConfig({
   // and answered 403 "Cross-site POST form submissions are forbidden" — which
   // would kill the no-JS fallback of the brief forms (method="post" to
   // /api/contact/). Listing our own hosts lets checkOrigin see the real
-  // origin. *.vercel.app covers preview deployments (Vercel only routes a
-  // preview's own hostname to it); localhost is for `vercel dev`. The
+  // origin. divyanshsood.pages.dev and its preview subdomains are this
+  // project's own Cloudflare Pages hosts; localhost is for local dev. The
   // endpoint still applies its own exact-host origin guard (src/lib/api-guard.ts).
   security: {
     allowedDomains: [
       { hostname: "www.divyanshsood.com", protocol: "https" },
       { hostname: "divyanshsood.com", protocol: "https" },
-      { hostname: "**.vercel.app", protocol: "https" },
+      { hostname: "divyanshsood.pages.dev", protocol: "https" },
+      { hostname: "**.divyanshsood.pages.dev", protocol: "https" },
       { hostname: "localhost" },
     ],
   },
-  // maxDuration 30: the chat waits up to 20 s for Gemini; at the default limit a
-  // slow answer ended the function and the widget got HTML instead of JSON.
-  adapter: vercel({ maxDuration: 30 }),
-  // Legacy-URL redirects all live in vercel.json, not here. Under
+  // Hosted on Cloudflare Pages. The on-demand routes (/api/*, /thanks/) run in
+  // the Pages worker; everything else is prerendered static HTML. The project
+  // needs the nodejs_compat compatibility flag (chat.ts uses node:crypto, and
+  // the endpoints read their keys from process.env). Waiting on Gemini is I/O,
+  // not CPU, so the slow-answer case that needed maxDuration on Vercel is fine.
+  // /thanks/ is listed explicitly so the trailing-slash form (the only one the
+  // site links to, under trailingSlash "always") is routed to the worker too.
+  adapter: cloudflare({ routes: { extend: { include: [{ pattern: "/thanks/" }] } } }),
+  // Legacy-URL redirects all live in public/_redirects (Cloudflare Pages; it was
+  // vercel.json before the move), not here. Under
   // trailingSlash:"always" the adapter's canonicalising 308 is emitted *above*
   // Astro's own redirect routes, so "/start" 308'd to "/start/" and then missed
   // the "^/start$" rule — a dead route plus an empty /start/index.html. The
-  // platform-level rules in vercel.json match both forms in a single hop
-  // (Vercel answers "permanent": true with a 308, which Google and Bing treat
-  // exactly like a 301).
+  // platform-level rules in public/_redirects match both forms in a single hop
+  // (permanent ones answer 308, which Google and Bing treat exactly like a 301).
   integrations: [
     sitemap({
       // Noindexed pages stay out of the sitemap too: the print-only PDF source,
@@ -95,14 +101,13 @@ export default defineConfig({
       },
     }),
   ],
-  // Static-asset caching is set in vercel.json, not here, and the split is
-  // deliberate — vercel.json is JSON and can't hold the reasoning, so it lives
-  // with the rest of the build config:
+  // Static-asset caching is set in public/_headers (Cloudflare Pages), not here,
+  // and the reasoning lives with the rest of the build config:
   //
-  //   /_astro/*   the adapter already stamps max-age=31536000, immutable
+  //   /_astro/*   max-age=31536000, immutable
   //               (filenames are content-hashed, so it's always safe).
   //   /fonts/*    same treatment, added by hand. Everything under /public used
-  //               to fall through to Vercel's default (max-age=0,
+  //               to fall through to the host's default (max-age=0,
   //               must-revalidate), so the three fonts preloaded in every
   //               <head> cost a conditional request on every repeat visit
   //               before text could paint. Names only change when

@@ -28,12 +28,14 @@ const OUT = resolve(ROOT, "public/portfolio.pdf");
    /portfolio.pdf, the file, not this route).
 
    So the route is pruned from the build output instead of being redirected —
-   nothing to redirect, nothing to conflict. Both paths must go: the Vercel
-   adapter copies static files into .vercel/output/static BEFORE postbuild runs,
-   so deleting only dist/client would still deploy it.
+   nothing to redirect, nothing to conflict. dist/portfolio-pdf is where the
+   Cloudflare adapter writes it (Cloudflare Pages deploys dist/ as-is). The two
+   older paths are from the Vercel adapter, which also copied static files into
+   .vercel/output/static BEFORE postbuild ran; they are kept so a stray local
+   build never ships the route either.
    --------------------------------------------------------------------------- */
 function prune() {
-  for (const dir of ["dist/client/portfolio-pdf", ".vercel/output/static/portfolio-pdf"]) {
+  for (const dir of ["dist/portfolio-pdf", "dist/client/portfolio-pdf", ".vercel/output/static/portfolio-pdf"]) {
     const p = resolve(ROOT, dir);
     if (!existsSync(p)) continue;
     rmSync(p, { recursive: true, force: true });
@@ -41,13 +43,13 @@ function prune() {
   }
 }
 
-// The committed public/portfolio.pdf ships as-is on CI/Vercel — those build
+// The committed public/portfolio.pdf ships as-is on CI/Cloudflare — those build
 // hosts have no Chrome, so regeneration is a local-only convenience. Skip there
 // (and exit 0) so the deploy never fails on a missing browser binary. Refresh
 // the PDF locally with `npm run pdf:portfolio` before committing a new version.
 // The prune still has to run: it's the only thing keeping the route off prod.
-if (process.env.VERCEL || process.env.CI) {
-  console.log("[portfolio-pdf] skipped — CI/Vercel build uses the committed PDF");
+if (process.env.CF_PAGES || process.env.VERCEL || process.env.CI) {
+  console.log("[portfolio-pdf] skipped — CI/Cloudflare build uses the committed PDF");
   prune();
   process.exit(0);
 }
