@@ -1,0 +1,12 @@
+// Cloudflare Pages configuration for divyanshsood.com (read by Pages at build time).
+// nodejs_compat: src/pages/api/chat.ts uses node:crypto, and both endpoints read
+// their keys from process.env, which this flag fills from the project's secrets.
+// Secrets (RESEND_API_KEY, GEMINI_API_KEY, CONTACT_TO, CONTACT_FROM, ...) are set in
+// the dashboard: Pages project → Settings → Variables and Secrets. Never put them here.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "divyanshsood",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"]
+}
