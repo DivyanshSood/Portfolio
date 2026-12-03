@@ -152,14 +152,14 @@ export const VERTICALS = {
       { t: "Book the way you actually book", d: "A small hotel that confirms every stay personally is best served by WhatsApp and a phone number; Yash Rock Hotel has no booking engine at all. Where a hotel runs an engine, the site hands the guest straight to it." },
       { t: "Rooms and rates, stated honestly", d: "Every room type with its real size, beds and occupancy. A “message us for the best price” line where rates move. Nothing a guest will find untrue at check-in." },
       { t: "Pages for where guests are going", d: "Guests search for a stay near the airport, the college, the temple or the stadium, not for your village. Yash Rock's 14 “near” pages are each written about the place itself." },
-      { t: "One site for a hotel group", d: "Himalayan Brothers' five hotels and 20 room types live in one data file. One booking form opens the booking engine for two hotels and a pre-written WhatsApp message for the other three." },
+      { t: "One site for a hotel group", d: "Himalayan Brothers' five hotels and 20 room types live in one data file. One booking form opens the booking engine for one hotel and a pre-written WhatsApp message for the other four." },
       { t: "Schema and Google Business Profile that agree", d: "Hotel and HotelRoom structured data with the same name, address and phone as each Business Profile, so Google treats every property as one place, not two." },
     ],
     see: [
       { lead: "Running a family home or a small guesthouse rather than a hotel?", href: "/services/homestay-website-development/", t: "Homestay website development" },
       { lead: "Want more Google reviews from guests who've stayed? Free, printable:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
     ],
-    proof: ["yash-rock-hotel", "hotel-himalayan-brothers"],
+    proof: ["yash-rock-hotel", "hotel-himalayan-brothers", "spiti-villa"],
     steps: [
       { t: "One call", d: "How bookings arrive today, how you confirm them, and which places your guests are actually travelling to." },
       { t: "Verified facts", d: "Rooms, rates, check-in, amenities and policies, each confirmed by you before it's published." },
@@ -215,12 +215,12 @@ export const VERTICALS = {
     deep: [
       { tag: "Bir & Billing", t: "Flyers, students, long stays", d: `Bir's guests come for paragliding from the Billing take-off, the Tibetan colony and its monasteries, and the cafés, and many stay a week or more. A Bir homestay site needs the distance to the landing site, a monthly rate if you offer one, and honest Wi-Fi details. Bir is covered on the <a href="/web-developer-palampur/">Palampur and Bir page</a> too.` },
       { tag: "Tirthan & Jibhi", t: "Rivers, trout and the national park", d: `Tirthan sits at the edge of the Great Himalayan National Park, a UNESCO World Heritage site, and guests come for the river, trout fishing, treks and the drive up to Jalori Pass. What they need first is the road: where to leave the car and how far the walk is. More on the valley on the <a href="/web-developer-kullu/">Kullu page</a>.` },
-      { tag: "Spiti", t: "A short season and a long road", d: `Spiti's guests plan weeks ahead around road openings, altitude and the cold. A Spiti homestay site needs the open months, what heating there is, the oxygen and acclimatisation advice guests ask about, and a clear answer on how bookings work when your phone is out of signal. The Himalayan Brothers group's <a href="/projects/hotel-himalayan-brothers/">Spiti Villa, on the Kibber road near Kaza</a>, is on a site I rebuilt.` },
+      { tag: "Spiti", t: "A short season and a long road", d: `Spiti's guests plan weeks ahead around road openings, altitude and the cold. A Spiti homestay site needs the open months, what heating there is, the oxygen and acclimatisation advice guests ask about, and a clear answer on how bookings work when your phone is out of signal. I built <a href="/projects/spiti-villa/">spitivilla.com</a> for the Himalayan Brothers' villa below Key Monastery: whether each road in is open, with a dated source, what every month is like, and rooms booked on WhatsApp.` },
       { tag: "Dharamkot & McLeod Ganj", t: "Backpackers, yoga and Triund", d: `Above McLeod Ganj, Dharamkot's guests stay for courses, cafés and the Triund trek, often booking a few nights and extending. They want the walk from the taxi stand, the room with the kitchen, and a weekly rate. The <a href="/web-developer-dharamshala/">Dharamshala page</a> covers the rest of the area.` },
     ],
     proofHead: "The closest builds",
-    proofNote: `There's no single-family homestay in my portfolio yet. These are the builds closest to one: a seven-room hotel whose owner confirms every booking personally on WhatsApp; a five-hotel family group, from Dharamshala to Spiti, where three of the hotels confirm stays on WhatsApp; and a road guide listing 14 stays across five villages on the way over Sach Pass, from a PWD rest house to a seasonal camp.`,
-    proof: ["yash-rock-hotel", "hotel-himalayan-brothers", "sach-pass"],
+    proofNote: `There's no single-family homestay in my portfolio yet. These are the builds closest to one: a seven-room hotel whose owner confirms every booking personally on WhatsApp; a five-hotel family group, from Dharamshala to Spiti, where four of the hotels confirm stays on WhatsApp; Spiti Villa's own site, which answers the road, weather and season questions a Spiti guest asks before booking; and a road guide listing 14 stays across five villages on the way over Sach Pass, from a PWD rest house to a seasonal camp.`,
+    proof: ["yash-rock-hotel", "hotel-himalayan-brothers", "spiti-villa", "sach-pass"],
     steps: [
       { t: "One call", d: "How guests find you now, how you confirm a booking, and what they always ask before they come." },
       { t: "Your facts", d: "Rooms, meals, rates by season, the route and the rules of the house, each confirmed by you before it goes up." },

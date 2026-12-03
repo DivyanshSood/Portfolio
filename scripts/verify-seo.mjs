@@ -232,8 +232,12 @@ console.log("\n4. Redirect destinations resolve and don't chain");
       return false;
     }
   };
+  // A redirect with a `has: host` condition only fires on another host (the
+  // *.vercel.app production alias forwarding to www), never on www itself, and
+  // its `:path` destination is a pattern, not a page — nothing here to check.
+  const hostScoped = (r) => (r.has ?? []).some((h) => h.type === "host");
   for (const r of redirects) {
-    if (isExternal(r.destination)) continue;
+    if (isExternal(r.destination) || hostScoped(r)) continue;
     const d = slash(toPath(r.destination) ?? r.destination);
     if (sources.has(d)) bad.push(`${r.source} → ${r.destination}, which is itself a redirect source (chain)`);
     else if (!pages.has(d) && !existsSync(join(DIST, d.replace(/^\//, "")))) {
@@ -243,7 +247,8 @@ console.log("\n4. Redirect destinations resolve and don't chain");
   if (bad.length) bad.forEach(fail);
   else {
     const ext = redirects.filter((r) => isExternal(r.destination)).length;
-    pass(`all ${redirects.length - ext} on-site redirect destinations are single-hop and resolve (${ext} off-site vanity redirects skipped)`);
+    const hosts = redirects.filter((r) => !isExternal(r.destination) && hostScoped(r)).length;
+    pass(`all ${redirects.length - ext - hosts} on-site redirect destinations are single-hop and resolve (${ext} off-site vanity and ${hosts} host-scoped redirects skipped)`);
   }
 }
 

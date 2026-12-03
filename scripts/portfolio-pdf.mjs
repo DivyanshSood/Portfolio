@@ -60,7 +60,10 @@ if (!existsSync(DIST_HTML)) {
 }
 
 const fileUrl = "file://" + DIST_HTML;
+// CHROME_PATH points at any other Chrome/Chromium binary (e.g. on Linux:
+// CHROME_PATH=/opt/pw-browsers/chromium npm run pdf:portfolio).
 const candidates = [
+  ...(process.env.CHROME_PATH ? [process.env.CHROME_PATH] : []),
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   "/Applications/Chromium.app/Contents/MacOS/Chromium",
 ];

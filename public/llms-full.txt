@@ -35,8 +35,8 @@ Divyansh Sood also builds and operates Websitekind.ai (launched as WebSeek.ai), 
 - Hours: open every day, 6 AM to 1 AM IST, for phone calls and WhatsApp
 - Service area on the Google Business Profile: Kangra, Dharamshala, Palampur, Baijnath, Nurpur, Jawalamukhi, Hamirpur, Una, Mandi, Kullu, Manali, Bilaspur, Chamba, Shimla, Solan, Baddi, Nahan, Pathankot, Chandigarh and Sahibzada Ajit Singh Nagar (Mohali)
 - Languages: English, Hindi
-- Projects shipped: 20+ since 2025 (17 published here; the rest are white-label or private client work)
-- Published case studies: 17 (14 client projects, 3 of the studio's own brands and product)
+- Projects shipped: 20+ since 2025 (18 published here; the rest are white-label or private client work)
+- Published case studies: 18 (15 client projects, 3 of the studio's own brands and product)
 - Published articles: 24
 - Primary stacks: React, Next.js, Astro, Angular, Tailwind CSS, Supabase, Razorpay, ImageKit, headless CMS
 - Specialisms: custom website development, e-commerce, web applications and MVPs, AI features and LLM integration, technical SEO, Generative Engine Optimization, conversion rate optimization
@@ -182,7 +182,7 @@ Page: https://www.divyanshsood.com/projects/yash-rock-hotel/
 
 Himalayan Brothers Hotels is a family group of five hotels in Himachal Pradesh, run by two brothers who started as mountain guides and opened their first hotel in Dharamshala in 2008: Buddha House and Quartz near the Norbulingka Institute, Samdupling in Mohli, Spiti Villa near Kaza and Diwan Sachpass near Sach Pass. Divyansh Sood audited the old Next.js site with a scripted crawl, which found Samdupling carrying Buddha House's coordinates, every Buddha House room described with Quartz's text, a sitemap listing a 404 and two H1s on every hotel page, then recovered about 150 original photos and all room data from the old site's JavaScript.
 
-The new Astro site keeps every old URL (old room pages redirect to anchors), runs pages, Hotel and HotelRoom structured data, llms.txt and Markdown copies from one typed data file, and uses one booking form that opens a booking engine for two hotels and WhatsApp for three. Six untraceable reviews and an unverifiable ratings strip were removed, and no review markup is published. At launch, Lighthouse scored 98–100 for mobile performance on all 12 pages tested, and axe found no violations across 19 pages.
+The new Astro site keeps every old URL (old room pages redirect to anchors), runs pages, Hotel and HotelRoom structured data, llms.txt and Markdown copies from one typed data file, and uses one booking form that opens a booking engine for one hotel (Quartz) and WhatsApp for the other four. Six untraceable reviews and an unverifiable ratings strip were removed, and no review markup is published. At launch, Lighthouse scored 98–100 for mobile performance on all 12 pages tested, and axe found no violations across 19 pages.
 
 Page: https://www.divyanshsood.com/projects/hotel-himalayan-brothers/
 
@@ -225,6 +225,14 @@ sachpass.com is the third website for the Himalayan Brothers family, who run Hot
 The owners edit stays, packages, the road status, posts and FAQs in an admin at /admin. Each save is validated against the same schemas the build uses, committed to GitHub, and followed through Vercel's deploy; a file that would break the build is refused. Built by Divyansh Sood in Astro 7 with Preact islands and Markdoc, on the same locked brand files as the group's hotel and travel sites. It launched on 3 November 2026, so no search results are reported yet.
 
 Page: https://www.divyanshsood.com/projects/sach-pass/
+
+### Spiti Villa — hotel website and Spiti Valley guide (2026)
+
+spitivilla.com is the fifth website for the Himalayan Brothers family, for Spiti Villa: 32 rooms (18 Cozy Queen Mountain View rooms and 14 Premium Mud Rooms with a private porch) below Key Monastery on the Kibber road, about 4,000 m up and 12 km from Kaza. Around the villa it is a guide to the Spiti Valley: 22 places, 12 month pages, 19 planning guides, 7 routes in (from Delhi, Chandigarh, Shimla, Manali, Dharamshala, Amritsar and Leh) and 4 itineraries, each carrying the date it was last checked. An editorial policy page sets the order of sources: district notices and official orders first, news reports of them second, reference data third, and the family's own experience written as such.
+
+"Is Spiti open?" shows each road in, the Shimla–Kinnaur road and the Manali road over Kunzum Pass, with its status and the latest official notice or news report, dated and linked; the site does not watch the roads itself. Distances to Kaza come from OpenStreetMap and climate averages from the Open-Meteo ERA5 archive; photos that are not the family's own are credited Wikimedia Commons images. Rooms are booked on WhatsApp, the owners' choice from 14 November 2026. Built by Divyansh Sood in Astro 7 between 13 and 21 November 2026 (85 pages), on the group's locked brand files. On 26 November 2026 Search Console showed 0 clicks, 21 impressions, 2 pages indexed and 54 discovered but not yet indexed, so no search results are reported yet.
+
+Page: https://www.divyanshsood.com/projects/spiti-villa/
 
 ### Websitekind.ai (formerly WebSeek.ai) — AI website generator (2026, personal project)
 

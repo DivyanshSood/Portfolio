@@ -1,7 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/upwork", "destination": "https://www.upwork.com/freelancers/~016c567f0fc1a21f68", "permanent": false },
+    { "source": "/:path(.*)", "has": [{ "type": "host", "value": "portfolio-seven-mauve-51.vercel.app" }], "destination": "https://www.divyanshsood.com/:path", "permanent": true },
+    { "source": "/upwork","destination": "https://www.upwork.com/freelancers/~016c567f0fc1a21f68", "permanent": false },
     { "source": "/upwork/", "destination": "https://www.upwork.com/freelancers/~016c567f0fc1a21f68", "permanent": false },
     { "source": "/fiverr", "destination": "https://www.fiverr.com/divyansh_sood", "permanent": false },
     { "source": "/fiverr/", "destination": "https://www.fiverr.com/divyansh_sood", "permanent": false },
