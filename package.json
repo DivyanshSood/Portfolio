@@ -15,7 +15,8 @@
     "astro": "astro",
     "verify:llms": "node scripts/verify-llms.mjs",
     "verify:seo": "node scripts/verify-seo.mjs",
-    "check": "npm run build && node scripts/verify-seo.mjs && node scripts/verify-llms.mjs"
+    "check": "npm run build && node scripts/verify-seo.mjs && node scripts/verify-llms.mjs",
+    "data:travel": "node scripts/build-travel-data.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^12.6.13",

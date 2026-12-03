@@ -14,7 +14,7 @@
    title in Archivo 900 italic at 125% width, uppercase, white; below it on
    ink, DS® and the page's URL.
 
-   The copy is read from the BUILT page (dist/client), not retyped here: the
+   The copy is read from the BUILT page (dist/, see dist-dir.mjs), not retyped here: the
    kicker is the hero's `.ph-kicker` line and the title is the hero's display
    name (`.ph-name`). A page whose hero copy changes gets a matching card on
    the next run, with nothing to keep in sync. OVERRIDES below covers the few
@@ -49,9 +49,10 @@ import { Resvg } from "@resvg/resvg-js";
 import sharp from "sharp";
 import { create } from "fontkitten";
 import { TOOLS, toolPath } from "../src/lib/tools.mjs";
+import { DIST_ABS } from "./dist-dir.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const DIST = join(ROOT, "dist", "client");
+const DIST = DIST_ABS; // dist/ on Cloudflare, dist/client/ on the old Vercel adapter
 const OUT_DIR = join(ROOT, "public", "images", "og", "pages");
 const MANIFEST = join(ROOT, "src", "data", "og-manifest.json");
 const FONTS = join(ROOT, "scripts", "og-fonts");
@@ -77,6 +78,7 @@ const STUDIO_PAGES = [
   "/tools/",
   ...TOOLS.map((t) => toolPath(t.slug)),
   "/website-audit/",
+  "/himachal-travel-data/",
   "/privacy/",
 ];
 
@@ -239,7 +241,7 @@ const keyOf = (path) => (path.replace(/^\/|\/$/g, "").replace(/\//g, "-") || "ho
 
 /* ---- Run ------------------------------------------------------------------------ */
 if (!existsSync(DIST)) {
-  console.error("!! dist/client not found — run `npm run build` first (the cards read each page's hero from it).");
+  console.error("!! build output not found — run `npm run build` first (the cards read each page's hero from it).");
   process.exit(1);
 }
 mkdirSync(OUT_DIR, { recursive: true });

@@ -51,6 +51,9 @@ export const KNOWS_ABOUT = [
   "Tailwind CSS",
   "Supabase",
   "SEO",
+  "Local SEO",
+  "Google Business Profile optimization",
+  "AI search visibility (getting businesses cited by ChatGPT, Gemini and Perplexity)",
   "Generative Engine Optimization",
   "Answer Engine Optimization",
   "Conversion rate optimization",
@@ -63,7 +66,7 @@ export const KNOWS_ABOUT = [
 export const JOB_TITLE = "Freelance Web Developer & Designer";
 
 export const PERSON_DESCRIPTION =
-  "Freelance web designer and developer running a one-person studio (Divyansh Sood® Studio) from Himachal Pradesh, India — building custom-coded, conversion-focused websites, stores and web apps for founders worldwide.";
+  "Freelance web designer and developer running a one-person studio (Divyansh Sood® Studio) from Kangra, Himachal Pradesh, India. Builds custom-coded websites, stores and web apps, and gets local businesses found on Google and recommended by AI assistants such as ChatGPT: technical SEO, Google Business Profile setup and Generative Engine Optimization. Has built websites for more than ten Himachal travel, taxi and hotel businesses.";
 
 export const STUDIO_DESCRIPTION =
   "Independent one-person web design and development studio building custom-coded, conversion-focused websites, e-commerce storefronts and web apps for founders worldwide. Most websites, stores and MVPs go live in 7–14 days; larger builds run 3–4 weeks.";
@@ -368,6 +371,9 @@ export const TOPICS = {
   education: { "@type": "Thing", name: "Education", sameAs: "https://en.wikipedia.org/wiki/Education" },
   socialMedia: { "@type": "Thing", name: "Social media", sameAs: "https://en.wikipedia.org/wiki/Social_media" },
   himachal: { "@type": "Place", name: "Himachal Pradesh", sameAs: "https://en.wikipedia.org/wiki/Himachal_Pradesh" },
+  localSeo: { "@type": "Thing", name: "Local search engine optimisation", sameAs: "https://en.wikipedia.org/wiki/Local_search_engine_optimisation" },
+  gbp: { "@type": "Thing", name: "Google Business Profile", sameAs: "https://en.wikipedia.org/wiki/Google_Business_Profile" },
+  geo: { "@type": "Thing", name: "Generative engine optimization", sameAs: "https://en.wikipedia.org/wiki/Generative_engine_optimization" },
   india: { "@type": "Place", name: "India", sameAs: "https://en.wikipedia.org/wiki/India" },
 };
 

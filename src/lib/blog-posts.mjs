@@ -4,12 +4,33 @@
 
 export const POSTS = [
   {
+    "slug": "how-a-kangra-taxi-got-cited-by-chatgpt",
+    "title": "How a Kangra Taxi Business Got Cited by ChatGPT (and How to Check Yours)",
+    "seoTitle": "How a Local Taxi Got Cited by ChatGPT · Divyansh Sood",
+    "description": "A caller found a two-car Kangra Airport taxi through ChatGPT. The seven things on its website behind that, and a 20-minute check for your own business.",
+    "pubDate": "2026-12-03",
+    "updatedDate": "2026-12-03",
+    "coverImage": "/blog/how-a-kangra-taxi-got-cited-by-chatgpt.jpg",
+    "coverAlt": "Title card reading “Found on ChatGPT” in bold white type on a red chevron",
+    "tags": [
+      "AI search",
+      "GEO",
+      "ChatGPT",
+      "local SEO",
+      "Himachal",
+      "small business"
+    ],
+    "audience": "indian-smb",
+    "readMins": 4,
+    "wordCount": 1008
+  },
+  {
     "slug": "website-cost-himachal-pradesh",
     "title": "How Much Does a Website Cost in Himachal Pradesh in 2026?",
     "seoTitle": "Website Cost in Himachal Pradesh (2026) · Divyansh Sood",
     "description": "Website prices in Himachal, plainly: from ₹10,000 for a business site, ₹15,000 for hotels and travel, ₹25,000 for schools and stores, plus yearly costs.",
     "pubDate": "2026-10-01",
-    "updatedDate": "2026-11-13",
+    "updatedDate": "2026-12-03",
     "coverImage": "/blog/website-cost-himachal-pradesh.jpg",
     "coverAlt": "Title card reading “The price, in rupees” in bold white type on a red chevron",
     "tags": [
@@ -109,7 +130,7 @@ export const POSTS = [
     "seoTitle": "AEO vs GEO vs LLMO vs AI SEO, Explained · Divyansh Sood",
     "description": "Four acronyms, one underlying job: which of SEO, AEO, GEO and LLMO name something real, which is a rebrand, and what the work actually comes down to.",
     "pubDate": "2026-08-09",
-    "updatedDate": "2026-11-22",
+    "updatedDate": "2026-12-03",
     "coverImage": "/blog/aeo-geo-llmo-ai-seo-explained.jpg",
     "coverAlt": "Title card reading “AEO. GEO. LLMO. AI SEO.” in bold white type on a red chevron",
     "tags": [
@@ -468,7 +489,7 @@ export const POSTS = [
     "seoTitle": "What Is llms.txt & Does It Actually Work? · Divyansh Sood",
     "description": "What llms.txt is, what belongs in one, and an honest answer on whether it works — Google confirmed in 2026 that Search ignores the file entirely.",
     "pubDate": "2025-12-01",
-    "updatedDate": "2026-07-30",
+    "updatedDate": "2026-12-03",
     "coverImage": "/blog/what-is-llms-txt.jpg",
     "coverAlt": "A vintage rubber gas mask lying on a wooden floor beside a denim jacket",
     "tags": [

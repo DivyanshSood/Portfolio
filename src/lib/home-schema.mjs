@@ -4,6 +4,7 @@
    same serialised string as before.
    =========================================================================== */
 
+import { FIRST_MONTH } from "./visibility.mjs";
 import { FOUNDER_PHOTO, GOOGLE_KG_MID, GOOGLE_MAPS_CID_URL, SAME_AS, STUDIO_ADDRESS, STUDIO_GEO, STUDIO_HOURS, GBP_NAME, GBP_EXTRA_AREAS, STARTING_PRICES as P, FOUNDED_YEAR, inr } from "./site.mjs";
 import { KNOWS_ABOUT, JOB_TITLE, PERSON_DESCRIPTION, PRICE_RANGE } from "./entity.mjs";
 import { projects } from "./projects/data.mjs";
@@ -26,6 +27,14 @@ export const HOME_FAQ = [
   {
     q: "What does a project cost?",
     a: `Websites start at ${inr(P.basic)} for a business site, ${inr(P.hotel)} for a hotel, homestay, travel or taxi site, and ${inr(P.school)} for a school site with an admin panel or an online store. Web apps and AI features are quoted individually. Every project gets a fixed quote in writing after a short call — no hourly creep, no change-order games. What moves the number is scope: page count, whether you need to edit the site yourself, and whether payments or logins are involved.`,
+  },
+  {
+    q: "Can you get my business recommended by ChatGPT and Google?",
+    a: "I can make it far more likely, and nobody can honestly guarantee it. Every local site I build is made to be indexed by Google and Bing (ChatGPT's search leans on Bing), has a page for each question customers ask with the answer on it, and comes with a Google Business Profile set up or fixed so the facts match everywhere. After I built Shiva Tour and Travel's site in Kangra, a caller told the owner he had found the business through ChatGPT.",
+  },
+  {
+    q: "Do I need Google Ads to get customers from my website?",
+    a: `No. Search Console counts organic results only, and the Himachal travel sites I can show data for passed 1,000 organic Google impressions in their first month: ${FIRST_MONTH.map((r) => `${r.name} drew ${r.impressions.toLocaleString("en-IN")}`).join(" and ")}. Pages that answer what travellers search keep working in the off season, when people are planning trips, and they don't stop when a budget runs out.`,
   },
   {
     q: "Do I own the code?",
@@ -86,7 +95,7 @@ export function homeJsonLd(SITE) {
           name: "Freelance Web Developer",
           occupationLocation: { "@type": "Country", name: "India" },
           skills:
-            "Web design, front-end and full-stack development, React, Next.js, Astro, e-commerce, SEO, conversion rate optimization",
+            "Web design, front-end and full-stack development, React, Next.js, Astro, e-commerce, SEO, local SEO, Google Business Profile setup, Generative Engine Optimization, conversion rate optimization",
         },
         knowsAbout: KNOWS_ABOUT,
         sameAs: [...SAME_AS],
@@ -118,11 +127,13 @@ export function homeJsonLd(SITE) {
           "E-commerce store development",
           "Web application and MVP development",
           "SEO, AEO and Generative Engine Optimization",
+          "AI search visibility: getting businesses recommended by ChatGPT, Gemini and Perplexity",
+          "Google Business Profile setup and optimization",
           "Conversion rate optimization",
           "White-label web development for agencies",
         ],
         keywords:
-          "freelance web developer, freelance web designer, custom web development, conversion-focused websites, Next.js developer, Astro developer, e-commerce development, web app MVP, SEO, GEO, AEO, Himachal Pradesh, India",
+          "freelance web developer, freelance web designer, custom web development, get cited by ChatGPT, AI search visibility, Google Business Profile setup, local SEO Himachal, conversion-focused websites, Next.js developer, Astro developer, e-commerce development, web app MVP, SEO, GEO, AEO, Himachal Pradesh, India",
         areaServed: [
           { "@type": "Country", name: "India" },
           { "@type": "Place", name: "Worldwide" },
@@ -167,7 +178,8 @@ export function homeJsonLd(SITE) {
           { "@type": "Offer", url: `${SITE}/services/ecommerce-website-development/`, itemOffered: { "@type": "Service", name: "Ecommerce website development", description: "Custom-coded D2C storefronts — Razorpay/Stripe payments, drop mechanics, full code ownership, no platform rent." } },
           { "@type": "Offer", url: `${SITE}/services/web-app-development/`, itemOffered: { "@type": "Service", name: "Web app & MVP development", description: "Portals, dashboards, admin panels and AI products — full-stack React/Next.js/Astro, live in weeks." } },
           { "@type": "Offer", url: `${SITE}/services/landing-page-design/`, itemOffered: { "@type": "Service", name: "Landing page design", description: "High-converting landing pages — copy, design and code as one argument, with tracking built in." } },
-          { "@type": "Offer", url: `${SITE}/services/seo-geo-services/`, itemOffered: { "@type": "Service", name: "SEO & Generative Engine Optimization", description: "Technical and on-page SEO plus GEO — technical SEO and structured data so Google ranks you, plus llms.txt and AI-crawler strategy so AI assistants can read and cite you." } },
+          { "@type": "Offer", url: `${SITE}/services/seo-geo-services/`, itemOffered: { "@type": "Service", name: "SEO & AI search visibility (GEO)", description: "Get found on Google and recommended by ChatGPT, Gemini and Perplexity: technical SEO, structured data, Bing and Google indexing, consistent business facts and quotable pages, built into the site." } },
+          { "@type": "Offer", url: `${SITE}/services/google-business-profile-setup/`, itemOffered: { "@type": "Service", name: "Google Business Profile setup", description: "A new or fixed Google Business Profile for a local business: category, services, service area, photos, review link and facts that match the website exactly." } },
         ],
         // No aggregateRating or Review entries here on purpose: per
         // src/lib/site.mjs we only link out to the real Google reviews URL

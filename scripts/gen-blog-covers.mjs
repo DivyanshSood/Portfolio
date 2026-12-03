@@ -60,6 +60,11 @@ const LAYOUTS = {
    auto-fitted to the box. (`accent` is left over from the previous template;
    the brandbook allows only white on red, so it is ignored.) */
 const COVER_COPY = {
+  "how-a-kangra-taxi-got-cited-by-chatgpt": {
+    eyebrow: "AI SEARCH \u00b7 KANGRA",
+    lines: ["FOUND", "ON", "CHATGPT."],
+    accent: [2],
+  },
   "website-cost-himachal-pradesh": {
     eyebrow: "PRICING \u00b7 HIMACHAL",
     lines: ["THE PRICE,", "IN", "RUPEES."],

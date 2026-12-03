@@ -1,0 +1,105 @@
+---
+import Post from "../../layouts/Post.astro";
+import { SITE, DEFAULT_OG, CALENDLY_URL, iso, POSTS, authorNode, publisherNode, websiteNode, topicsForTags } from "../../lib/blog.mjs";
+import { SHIVA_CITATION as S, FIRST_MONTH, TRAVEL_DATA, fmt } from "../../lib/visibility.mjs";
+
+const slug = "how-a-kangra-taxi-got-cited-by-chatgpt";
+const idx = POSTS.findIndex((p) => p.slug === slug);
+const post = POSTS[idx];
+
+const canonical = `${SITE}/blog/${slug}/`;
+const ogImage = post.coverImage ? `${SITE}${post.coverImage}` : DEFAULT_OG;
+const primaryTag = post.tags[0] || "Notes";
+const readMins = post.readMins;
+const c = TRAVEL_DATA.counts;
+
+const faqs = [
+  { q: "How do I get my business cited on ChatGPT?", a: "Make your site readable by AI crawlers, get it indexed by Bing as well as Google (ChatGPT’s web search leans on Bing), publish one page per question your customers ask with the answer stated plainly on it, keep your name, phone, address and prices identical on your site, Google Business Profile, Bing Places and directories, and add structured data that states those facts. Then check monthly by asking the assistants the questions your customers ask." },
+  { q: "Can anyone guarantee that ChatGPT will recommend my business?", a: "No. Nobody controls what an AI assistant says, and answers change from one run to the next. What you can do is make your business easy to find, easy to read and easy to confirm, which raises the odds. Be wary of anyone who promises a guaranteed AI ranking." },
+  { q: "Does ChatGPT use Google or Bing?", a: "ChatGPT’s search draws heavily on Bing’s index, alongside OpenAI’s own crawler (OAI-SearchBot) and partner data. If your site isn’t in Bing, you’re far less likely to be cited. Submitting your sitemap in Bing Webmaster Tools is free and takes ten minutes." },
+  { q: "Does a Google Business Profile help with AI answers?", a: "It helps the AI confirm you exist and that your details are current. Assistants look for the same facts across several independent sources, and the Business Profile, Bing Places and your own site are three of the strongest for a local business." },
+  { q: "How long does it take to show up in AI answers?", a: "Longer than Google, and less predictably. A site has to be crawled, indexed and corroborated first. Expect weeks to months, and measure with a fixed list of questions asked every month rather than one test." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${canonical}#post`,
+      headline: post.title,
+      description: post.description,
+      datePublished: iso(post.pubDate),
+      dateModified: iso(post.updatedDate || post.pubDate),
+      author: authorNode(SITE),
+      publisher: publisherNode(SITE),
+      isPartOf: websiteNode(SITE),
+      mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      image: ogImage,
+      articleSection: primaryTag,
+      keywords: post.tags.join(", "),
+      about: topicsForTags(post.tags),
+      mentions: [{ "@type": "TaxiService", name: S.name, url: S.url, areaServed: "Kangra, Himachal Pradesh" }],
+      wordCount: post.wordCount,
+      timeRequired: `PT${readMins}M`,
+      speakable: { "@type": "SpeakableSpecification", cssSelector: [".post-title", ".post-lead"] },
+      inLanguage: "en",
+      url: canonical,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/blog/` },
+        { "@type": "ListItem", position: 3, name: post.title, item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Post post={post} jsonld={jsonld} faqs={faqs} cta={{ title: "Want your business named in AI answers?", text: "Send me your website or your Google Maps listing. I’ll check whether Google, Bing and the AI assistants can find and confirm you, and tell you what I’d fix first.", primary: { href: "/website-audit/", label: "Get a free audit →" }, secondary: { href: CALENDLY_URL, label: "Book a call →" } }}>
+<p>Manish Kumar runs <a href={S.url} rel="noopener">{S.name}</a>, two cars and a phone beside Kangra Airport at Gaggal. A while after his new website went live, he got a call. The caller said he had found the business through ChatGPT, and that the website was beautifully made.</p>
+<p>Manish told me about it because it surprised him. It didn’t surprise me as much, because the site was built for exactly that. This post is what went into it, step by step, so you can check your own business against it.</p>
+<p>First, the honest limit: <strong>{S.caveat}</strong></p>
+<hr>
+<h2 id="what-the-caller-asked">What a customer actually asks an assistant</h2>
+<p>Nobody types “Shiva Tour and Travel” into ChatGPT. They type the problem: <em>taxi from Kangra Airport to McLeodganj, how much</em>, or <em>reliable driver for the Devi Darshan temples from Kangra</em>. The assistant searches the web, reads a handful of pages, and names the businesses whose pages answer the question and whose details it can confirm.</p>
+<p>So the job isn’t to “do AI SEO”. It’s to be the page with the answer, and to be a business the assistant can check.</p>
+<hr>
+<h2 id="step-1-readable">Step 1: let the AI read the site</h2>
+<p>The site’s robots.txt allows every crawler, including OpenAI’s OAI-SearchBot and ChatGPT-User, Anthropic’s and Perplexity’s. Every page is plain HTML that loads without JavaScript, so a crawler that doesn’t run scripts still sees the fares and the text. I still find businesses paying for “AI visibility” while a robots file copied from a template blocks the very bots they want. <a href="/tools/ai-crawler-robots-txt-generator/">Check yours with the free AI crawler robots.txt generator and tester</a>.</p>
+<h2 id="step-2-bing">Step 2: be in Bing, not just Google</h2>
+<p>ChatGPT’s web search leans heavily on Bing’s index. Plenty of small businesses have never opened Bing Webmaster Tools, so to ChatGPT they barely exist. Shiva’s site has an IndexNow script that tells Bing which pages exist after a deploy, and Bing Webmaster Tools sits on my launch checklist right next to Google Search Console. If you do one thing after reading this, submit your sitemap to Bing.</p>
+<h2 id="step-3-answers">Step 3: one page per question, with the answer on it</h2>
+<p>The site has a page for each taxi route people search, and each one states the distance, the drive time and the fare for both cars as plain text. “Kangra Airport to McLeodganj: about 20 km, 45–50 minutes, Innova Crysta ₹2,200.” A page that says “call for best price” gives an assistant nothing to quote.</p>
+<p>This is where my travel data comes in. The route pages on every Himachal travel site I build draw on the same checked data: {c.places} places and {fmt(c.roadLegs)} road distances, behind {c.routePages} route pages so far. I’ve published the aggregate as <a href="/himachal-travel-data/">open Himachal travel data</a>. A new site starts with correct distances on day one instead of numbers copied from a competitor.</p>
+<h2 id="step-4-same-facts">Step 4: the same facts everywhere</h2>
+<p>Assistants trust a business whose name, phone, address, hours and prices agree across independent sources. For a local business those are the website, the <a href="/services/google-business-profile-setup/">Google Business Profile</a>, Bing Places and directories like Justdial. On Shiva’s site, one prices file feeds the fare tables, the FAQs, the structured data and the plain-text summary, so a fare can’t say one thing on one page and another elsewhere.</p>
+<h2 id="step-5-structured-data">Step 5: say it in structured data too</h2>
+<p>Each page carries JSON-LD describing the business, its routes as offers with prices, the temples as places, and the FAQs. The 63 places the site mentions are linked to their Wikipedia and Wikidata entries, checked one by one, so a model knows which “Chamunda” is meant. Structured data doesn’t make a model cite you, but it removes doubt about what the page says.</p>
+<h2 id="step-6-llms-txt">Step 6: a plain-text summary, without the hype</h2>
+<p>The site has an <code>llms.txt</code> with the key facts, fares and distances, and an <code>llms-full.txt</code> with every page. I ship one on every site because it takes minutes, but I won’t pretend it did the work: Google says it ignores the file, and studies haven’t found that it drives citations. <a href="/blog/what-is-llms-txt/">More on that here</a>.</p>
+<h2 id="step-7-design">Step 7: a site that looks like a real business</h2>
+<p>The caller didn’t only mention ChatGPT. He mentioned the website. An assistant gets someone to the site; the site still has to convince them. Shiva’s scores 95–100 for mobile performance on Lighthouse, shows the owner’s real cars, and has no invented reviews or fake “10,000 happy customers” badges. The mockup it replaced had all of those, and the build now refuses them. <a href="/projects/shiva-tour-and-travel/">The full case study</a>.</p>
+<hr>
+<h2 id="what-google-sees">What the same work does on Google</h2>
+<p>The work that gets you named by an assistant is the work that gets you found on Google. On the Himachal travel sites I can show Search Console data for, the first month brought {FIRST_MONTH.map((r) => `${fmt(r.impressions)} impressions (${r.name})`).join(" and ")}. Search Console counts organic results only, so none of that was bought with Google Ads, and route and planning searches keep coming in the off season.</p>
+<hr>
+<h2 id="check-your-business">Check your own business in 20 minutes</h2>
+<ol>
+<li>Open your robots.txt and make sure it doesn’t block GPTBot, OAI-SearchBot or Bingbot.</li>
+<li>Search <code>site:yourdomain.com</code> on <a href="https://www.bing.com" rel="noopener">Bing</a>. Few or no results means ChatGPT can’t see you either.</li>
+<li>Compare your phone, name and hours on your site, Google Maps and Bing Maps. Fix any mismatch.</li>
+<li>Pick your three most-searched services. Does each have its own page with the price or the answer as text?</li>
+<li>Ask ChatGPT, Gemini and Perplexity, in a logged-out window, the questions your customers ask. Note who gets named. The <a href="/tools/ai-visibility-prompt-pack/">AI visibility prompt pack</a> gives you ten to start with and a score sheet.</li>
+</ol>
+<p>If you’d rather I did it, this is the <a href="/services/seo-geo-services/">SEO and AI search visibility</a> work I do, and it comes built into every <a href="/services/taxi-website-development/">taxi</a> and <a href="/services/travel-website-development/">travel website</a> I make.</p>
+<hr>
+<p><em>I’m Divyansh Sood, a web developer in Kangra, Himachal Pradesh. I build websites for local businesses and get them found on Google and recommended by AI assistants.</em></p>
+</Post>

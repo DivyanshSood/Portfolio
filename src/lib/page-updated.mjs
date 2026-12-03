@@ -51,15 +51,16 @@ import { TOOLS, toolPath } from "./tools.mjs";
 
 /** @type {Record<string, string>} URL path (trailing slash) → ISO date */
 export const PAGE_UPDATED = {
-  "/": "2026-11-22",
+  "/": "2026-12-03",
   "/about/": "2026-11-22",
   "/agencies/": "2026-11-22",
   "/portfolio/": "2026-11-22",
   "/press/": "2026-11-22",
   "/privacy/": "2026-12-03",
-  "/results/": "2026-11-22",
+  "/results/": "2026-12-03",
   "/testimonials/": "2026-11-22",
   "/website-audit/": "2026-09-30",
+  "/himachal-travel-data/": "2026-12-03",
   "/marlboro-cross/": "2026-11-22",
 
   // Free tools.
@@ -68,21 +69,22 @@ export const PAGE_UPDATED = {
   ...Object.fromEntries(TOOLS.map((t) => [toolPath(t.slug), t.updated])),
 
   // Service pages.
-  "/services/": "2026-11-22",
+  "/services/": "2026-12-03",
   "/services/ai-development/": "2026-11-16",
-  "/services/ecommerce-website-development/": "2026-11-22",
+  "/services/ecommerce-website-development/": "2026-12-03",
   "/services/landing-page-design/": "2026-11-16",
-  "/services/seo-geo-services/": "2026-11-22",
-  "/services/web-app-development/": "2026-11-22",
+  "/services/seo-geo-services/": "2026-12-03",
+  "/services/google-business-profile-setup/": "2026-12-03",
+  "/services/web-app-development/": "2026-12-03",
   "/services/website-development/": "2026-11-22",
 
   // Industry pages — content in src/lib/verticals.mjs.
   "/services/school-website-development/": "2026-11-22",
   "/services/hotel-website-development/": "2026-11-22",
-  "/services/travel-website-development/": "2026-11-22",
+  "/services/travel-website-development/": "2026-12-03",
   "/services/cbse-school-website-development/": "2026-11-22",
   "/services/homestay-website-development/": "2026-11-22",
-  "/services/taxi-website-development/": "2026-11-22",
+  "/services/taxi-website-development/": "2026-12-03",
 
   // Location pages — the hub and four towns are hand-written; the rest are
   // generated from src/lib/locations.mjs (added 2026-11-07), so an edit to one

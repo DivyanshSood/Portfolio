@@ -7,6 +7,7 @@ const faqs = [
   { q: "Why are my scores different every time?", a: "Lighthouse simulates a mid-range phone on a slow connection, and small differences in network and CPU load move the numbers a few points between runs. Run it three times and look at the middle result, and compare before and after on the same machine." },
   { q: "Which fixes matter most?", a: "The explainer sorts performance fixes by the time Lighthouse estimates they’d save, and lists accessibility and SEO failures after. As a rule: images and render-blocking files first, then JavaScript, then everything else." },
   { q: "Is my report uploaded?", a: "No. The file is read and explained in your browser; it never leaves your device." },
+  { q: "Does a Lighthouse score affect Google rankings?", a: "Not the score itself. Google uses Core Web Vitals measured on real visitors’ phones (the field data in Search Console and PageSpeed Insights), and Lighthouse is a lab test of one load. A good Lighthouse score usually means good field data, and the fixes it lists, like oversized images and render-blocking scripts, are the same ones that improve the real numbers." },
 ];
 ---
 
@@ -27,7 +28,6 @@ const faqs = [
   toolNote="Drop a JSON file"
   cards={[
     { tag: "Images first", d: `Oversized photos are the most common cause of a slow LCP. <a href="/tools/image-compressor/">Compress them to WebP →</a>` },
-    { tag: "Contrast failures?", d: `Find the nearest colour that passes WCAG. <a href="/tools/color-contrast-checker/">Colour contrast checker →</a>` },
     { tag: "Done properly, for you", wide: true, d: `I measure the sites I build with Lighthouse before launch, and several case studies publish the medians. If your site scores in the red, start with a <a href="/website-audit/">free website audit →</a>` },
   ]}
   faqs={faqs}

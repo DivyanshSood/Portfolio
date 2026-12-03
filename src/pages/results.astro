@@ -6,6 +6,7 @@ import ResultGrid from "../components/brand/ResultGrid.astro";
 import EndCta from "../components/brand/EndCta.astro";
 import Quote from "../components/brand/Quote.astro";
 import { SITE, CALENDLY_URL, GOOGLE_REVIEWS_URL, FOUNDED_YEAR } from "../lib/site.mjs";
+import { FIRST_MONTH, NO_ADS_LINE, GBP_LINE, fmt } from "../lib/visibility.mjs";
 import { countWord, projects, SHIPPED_SOURCE, BAGLAMUKHI_GSC_SOURCE, LEISURE_REDIRECTS_SOURCE } from "../lib/projects/data.mjs";
 
 const canonical = `${SITE}/results/`;
@@ -30,7 +31,7 @@ const results = [
   { slug: "himalayan-brothers", name: "Himalayan Brothers Travel", cat: "Tours + taxi", v: "105", l: "pages in its sitemap, Nov 2026 — from a parked domain", o: "The hotel family's travel desk, built on the hotel site's design system so the two read as one business: 40 tours and 16 taxi routes, each with an indicative from-price that stays flagged until the family confirms it." },
   { slug: "leisure-himachal", name: "Leisure Himachal", cat: "Manali travel agency", v: "71", l: "old URLs redirected", src: LEISURE_REDIRECTS_SOURCE, o: "A Manali agency's site from 2011, read in full — live and through 74 Wayback captures — then rebuilt with every unconfirmed fact outlined on the page. 76 pages in its sitemap, Nov 2026." },
   { slug: "kangra-valley-travels", name: "Kangra Valley Travels", cat: "Owner-driver taxi", v: "158", l: "pages in its sitemap, Nov 2026", o: "An owner-driver who started with one Ertiga: 49 route and 9 town taxi pages, 22 destinations, road distances measured from map data, and a build that fails on any fare, rating or “AC” claim the driver hasn't confirmed." },
-  { slug: "shiva-tour-and-travel", name: "Shiva Tour and Travel", cat: "Airport taxi + yatras", v: "0", l: "invented stats or reviews left", o: "A Kangra Airport taxi and temple-yatra site rebuilt from a mockup that made up its own reviews — and a build that fails if they come back." },
+  { slug: "shiva-tour-and-travel", name: "Shiva Tour and Travel", cat: "Airport taxi + yatras", v: "ChatGPT", l: "a caller found the business through it", src: "Reported by the business owner, 2026", o: "A Kangra Airport taxi and temple-yatra site rebuilt from a mockup that made up its own reviews. After launch, a caller told the owner he had found the business on ChatGPT and that the site was beautifully made." },
   { slug: "sach-pass", name: "Sach Pass", cat: "Stays + road status", v: "14", l: "stays on the road, each with its source", o: "Every place to stay between Chamba and Killar, the pass's road status with a source for every date, and eight tour packages — for the hotel family that runs Diwan Sachpass at Bairagarh." },
   { slug: "spiti-villa", name: "Spiti Villa", cat: "Hotel + valley guide", v: "64", l: "guide pages, each dated with its last check", o: "A 32-room villa below Key Monastery and a Spiti Valley guide built around it: 22 places, 12 months, 19 guides, and whether each road in is open, with a dated source. Rooms are booked on WhatsApp." },
   { slug: "modernkbs", name: "Modern K.B.S.", cat: "Web app + admin", v: "I–XII", l: "classes apply online", o: "A school website with online admissions, an application-status page and an admin panel the office staff run themselves — live for the intake it was built for, with no SaaS fee." },
@@ -138,7 +139,17 @@ const jsonld = JSON.stringify({
       </ol>
     </Section>
 
-    <Section n={3} term="Team radio" note="Clients" title="In their words">
+    <Section n={3} term="Telemetry" note="Search Console, first month" title="First month on Google" tint>
+      <div class="fm-wrap">
+        <table class="fm">
+          <thead><tr><th>Site</th><th>Window</th><th class="num">Impressions</th><th class="num">Clicks</th></tr></thead>
+          <tbody>{FIRST_MONTH.map((r) => <tr><td><a href={`/projects/${r.slug}/`}>{r.name}</a><span class="fm-k">{r.kind}</span></td><td>{r.window}</td><td class="num">{fmt(r.impressions)}</td><td class="num">{fmt(r.clicks)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="fm-note">Only sites whose owners' Search Console I've read for their first month are listed; others get a row when their data is in. {NO_ADS_LINE} {GBP_LINE}</p>
+    </Section>
+
+    <Section n={4} term="Team radio" note="Clients" title="In their words">
       <div class="rq">
         <Quote text="The website is so beautiful — it looks 10 times more premium than our competitors. We started getting direct bookings instead of losing them to Google Maps." by="Founder, Nandini Travels" red />
       </div>
@@ -174,4 +185,11 @@ const jsonld = JSON.stringify({
   .rs-copy p{margin:0;font-size:16px;line-height:1.55;color:var(--g3e);max-width:56ch}
   .rs-more{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
   .rq{max-width:760px}
+  .fm-wrap{overflow-x:auto;border-top:3px solid var(--ink)}
+  .fm{width:100%;border-collapse:collapse;font-size:16px}
+  .fm th{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:var(--g5c);padding:12px 12px 10px 0;border-bottom:1px solid var(--gda)}
+  .fm td{padding:14px 12px 14px 0;border-bottom:1px solid var(--gda);vertical-align:top}
+  .fm .num{text-align:right;font-variant-numeric:tabular-nums}
+  .fm-k{display:block;font-size:13px;color:var(--g5c)}
+  .fm-note{margin:16px 0 0;font-size:15px;line-height:1.55;color:var(--g3e);max-width:72ch}
 </style>

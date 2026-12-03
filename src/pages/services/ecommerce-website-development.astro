@@ -32,6 +32,7 @@ const faqs = [
   { q: "Who owns the code and the customer data?", a: "You do — 100%. Full repository handover and a signed IP transfer with the final invoice. Your customer list never lives on someone else's platform." },
   { q: "Which payment gateways do you integrate?", a: "Razorpay for Indian stores (UPI, cards, netbanking, COD) and Stripe or PayPal for international buyers. Multi-currency setups are fine too." },
   { q: "How long does a custom ecommerce build take?", a: "Typically 7–14 days from brief to live. Redline, my own label — brand identity, storefront and checkout — shipped in a single sprint. Complex catalogs or subscription logic can take up to 3–4 weeks." },
+  { q: "Will my store show up on Google and in AI shopping answers?", a: "That's built in rather than bolted on. Every product gets its own fast, server-rendered page with Product and Offer structured data, a real price and availability in the HTML, and a clean sitemap submitted to Google and Bing. Pages that state the product's facts plainly are also the ones ChatGPT and Perplexity can read and quote when someone asks for a recommendation." },
   { q: "What does a custom ecommerce website cost?", a: `A custom online store starts at ${inr(P.store)}. Every store gets a fixed quote in writing after a short call, before any work starts — no hourly creep, no change-order games. What moves the number is catalogue size, how custom the buying flow is, and whether you need drop mechanics or subscriptions. Worth weighing against the three-year total of a platform plan plus its apps, which is the comparison most brands never actually run.` },
 ];
 
@@ -125,7 +126,7 @@ const jsonld = JSON.stringify({
     <Section n={4} term="Journal" note="Related reading" title="Thinking on ecommerce">
       <Cards items={[
         { tag: `Why premium brands leave Shopify`, d: `Brands that want to feel like a brand keep hitting a theme-shaped ceiling. <a href="/blog/shopify-alternatives-for-premium-d2c/">Why premium brands leave Shopify →</a>` },
-        { tag: `The real cost of renting your storefront`, d: `What you actually pay over three years when your storefront is rented, not owned. <a href="/blog/shopify-alternatives-for-premium-d2c/">The real cost of renting your storefront →</a>` },
+        { tag: `Framer, Webflow or custom code?`, d: `When a site builder is the fast, right answer, and when the product outgrows it. <a href="/blog/framer-vs-custom-code-2026/">Framer vs custom code in 2026 →</a>` },
         { tag: `A storefront that feels like the brand`, d: `Not a theme — an experience where the product, the story and the buy flow belong together. <a href="/blog/storefront-that-feels-like-the-brand/">Build a storefront that feels like the brand →</a>` },
         { tag: `Builder or custom code?`, wide: true, d: `Where a hosted builder is the right call, where it starts taxing the team, and the three-year cost of each. <a href="/blog/custom-code-vs-webflow-for-startups/">Webflow vs custom development →</a>` },
       ]} />

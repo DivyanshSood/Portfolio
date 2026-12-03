@@ -11,9 +11,9 @@ const ITEMS: [string, string, string, string?][] = [
   ["Search", "Each page has its own title and meta description", "Duplicate titles make pages compete with each other.", "serp-snippet-preview"],
   ["Search", "One H1 per page that says what the page is about", ""],
   ["Search", "Canonical tags point at the right, final URLs", "Especially after moving from http to https or from no-www to www.", "meta-tag-generator"],
-  ["Search", "robots.txt doesn’t block the site (a common leftover from staging)", "“Disallow: /” left over from development hides the whole site.", "robots-txt-tester"],
+  ["Search", "robots.txt doesn’t block the site (a common leftover from staging)", "“Disallow: /” left over from development hides the whole site.", "ai-crawler-robots-txt-generator"],
   ["Search", "No noindex tag left on live pages", "Same leftover, page by page. View the source of the homepage and search for noindex."],
-  ["Search", "XML sitemap is live and submitted in Search Console and Bing Webmaster Tools", "", "xml-sitemap-generator"],
+  ["Search", "XML sitemap is live and submitted in Search Console and Bing Webmaster Tools", "", "redirect-generator"],
   ["Search", "Old URLs redirect (301) to their new pages", "Every old link and ranking you don’t redirect is lost.", "redirect-generator"],
   ["Search", "Local business schema matches your Google Business Profile", "", "local-business-schema-generator"],
   ["Search", "Google Business Profile links to the new site", "", "google-business-profile-description-checker"],
@@ -35,7 +35,7 @@ const ITEMS: [string, string, string, string?][] = [
   ["Social", "Favicon and home-screen icon are set", "", "favicon-generator"],
   ["Ownership", "Domain, hosting and code accounts are in your name", "Get the logins before the final payment.", "web-developer-quote-comparison"],
   ["Ownership", "You have the documentation and know how to update content", ""],
-  ["Accessibility", "Text contrast passes WCAG AA", "", "color-contrast-checker"],
+  ["Accessibility", "Text contrast passes WCAG AA", "", "lighthouse-report-explainer"],
   ["Accessibility", "The site can be used with a keyboard (Tab through it)", "Every link and button should be reachable and visibly focused."],
 ];
 const sections = [...new Set(ITEMS.map((i) => i[0]))];
@@ -45,6 +45,7 @@ const faqs = [
   { q: "Which items matter most?", a: "The ones that silently lose customers: wrong contact details, forms that don’t arrive, robots.txt or noindex left over from development, and missing redirects from the old site. Do those four on launch day whatever else waits." },
   { q: "Can I print it?", a: "Yes. “Print” gives a clean list with your ticks, and “Save as PDF” in the print dialog keeps a copy." },
   { q: "Does this cover e-commerce?", a: "It covers the basics every site needs. A store also needs checkout tested end to end with a real payment and refund, tax and shipping rules checked, and order emails proofread." },
+  { q: "What should I do in the first week after launch?", a: "Submit the sitemap in Google Search Console and Bing Webmaster Tools (ChatGPT’s search leans on Bing), link the new site from your Google Business Profile, watch the Pages report for 404s and pages Google has discovered but not indexed, and request indexing for your most important pages. Then check again after two weeks." },
 ];
 ---
 

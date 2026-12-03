@@ -10,10 +10,14 @@ import Faq from "../../components/brand/Faq.astro";
 import EndCta from "../../components/brand/EndCta.astro";
 import { SITE, CALENDLY_URL } from "../../lib/site.mjs";
 import { TOPICS } from "../../lib/entity.mjs";
+import { SHIVA_CITATION as S, FIRST_MONTH, TRAVEL_DATA, GBP_LINE, NO_ADS_LINE, fmt } from "../../lib/visibility.mjs";
 
 const canonical = `${SITE}/services/seo-geo-services/`;
 
 const offers = [
+  { t: "Recommended by ChatGPT, Gemini and Perplexity", d: "Customers now ask an assistant “best taxi from Kangra Airport” or “who builds websites in Himachal”. The assistant searches, reads a few pages and names the businesses it can confirm. I make your pages the ones with the answer, and your business one it can check." },
+  { t: "Indexed by Bing as well as Google", d: "ChatGPT’s web search leans heavily on Bing’s index, and most small businesses have never opened Bing Webmaster Tools. Sitemaps submitted to both, IndexNow pings when pages change, and the crawl and index reports watched until every page that matters is in." },
+  { t: "Google Business Profile and consistent facts", d: `${GBP_LINE} Name, phone, address, hours and prices then match on the profile, Bing Places, directories and your site, because assistants trust facts that agree across sources. <a href="/services/google-business-profile-setup/">Google Business Profile setup →</a>` },
   { t: "Technical SEO, done in code", d: "Clean semantic markup, structured data graphs, honest sitemaps, canonical discipline, Core Web Vitals — built into the site, not sprinkled on after." },
   { t: "GEO — be the answer, not a link", d: "Search is splitting into links and answers. Generative Engine Optimization makes ChatGPT, Claude, Gemini and Perplexity cite you when buyers ask." },
   { t: "AI-crawler access & llms.txt", d: "Robots rules that welcome answer-engine crawlers, server-rendered pages they can actually read, and an llms.txt at the root. Google ignores that file and I'll say so — the crawler access and the readable pages are what carry this line." },
@@ -21,13 +25,16 @@ const offers = [
 ];
 
 const how = [
-  { n: "01", t: "Audit what engines see", d: "Crawl, indexing, structured data, entity signals, AI-citability. You get the gap list in plain language — what's broken, what's missing, what it's worth." },
+  { n: "01", t: "Audit what engines see", d: "Crawl, indexing in Google and Bing, your Business Profile, structured data, entity signals, and what ChatGPT, Gemini and Perplexity say about you today. You get the gap list in plain language: what's broken, what's missing, what it's worth." },
   { n: "02", t: "Fix in the codebase", d: "I implement in your actual code — not a report you have to hand to another developer. Markup, schema, speed, llms.txt, sitemaps." },
   { n: "03", t: "Make the brand quotable", d: "Tight, factual, source-worthy copy blocks that both Google snippets and AI answers can quote — with your name attached." },
-  { n: "04", t: "Measure both halves", d: "Rankings and clicks from classic search; AI-referred sessions from the answer half. Both tracked, both reported monthly." },
+  { n: "04", t: "Measure both halves", d: "Rankings and clicks from Search Console; AI-referred visits from analytics; and a fixed list of customer questions asked to the assistants every month, logged out, so you can see who gets named. Reported monthly." },
 ];
 
 const faqs = [
+  { q: "Can you get my business recommended by ChatGPT?", a: `Nobody can guarantee what an AI assistant says, and anyone who promises a fixed ranking in ChatGPT is guessing. What I can do is make your business easy to find, read and confirm: indexed by Bing and Google, a page for each question your customers ask with the answer on it, a Google Business Profile and directory listings whose facts match your site, and structured data stating those facts. That's the work behind ${S.name}: after its new site went live, a caller told the owner he had found the business through ChatGPT.` },
+  { q: "Do you do this for local businesses in Himachal?", a: `Most of my clients are. I've built sites for taxi operators, travel agencies, hotels, homestays and schools across Kangra, Dharamshala, Manali, Chamba and Spiti, and I keep a dataset of ${TRAVEL_DATA.counts.places} Himachal places and ${fmt(TRAVEL_DATA.counts.roadLegs)} road distances that every travel site I build starts from. I also work with businesses anywhere in India and abroad.` },
+  { q: "Do I need Google Ads to get customers online?", a: `Not if the site is built to be found. ${NO_ADS_LINE} Ads can make sense for a launch or a short season; they stop the moment you stop paying, while organic pages keep working.` },
   { q: "What is GEO (Generative Engine Optimization)?", a: "GEO is optimizing your site so AI assistants — ChatGPT, Claude, Gemini, Perplexity — cite and recommend your business in their answers. It combines structured data, quotable factual copy, llms.txt and crawler access, and it compounds with classic SEO rather than replacing it." },
   { q: "Does llms.txt actually work?", a: "Not the way it's usually sold. Google confirmed in 2026 that its search systems ignore llms.txt entirely, and independent analysis across roughly 300,000 domains found no statistically significant relationship between having the file and being cited by AI. I publish that despite selling GEO and giving away an llms.txt generator. Every site I ship still gets one, because it costs half an hour and genuinely helps when an agent or a person points a model straight at your domain — but it is the smallest part of this service. What actually moves AI citations is the structured data, the entity graph and the quotable copy, which is the bulk of what you're buying here." },
   { q: "Is this a retainer or a one-time project?", a: "Both exist. A technical SEO + GEO implementation is a one-time project on your codebase. Ongoing content, tracking and iteration can run as a light monthly engagement — but nothing here requires a forever-contract." },
@@ -41,12 +48,13 @@ const jsonld = JSON.stringify({
     {
       "@type": "Service",
       "@id": `${canonical}#service`,
-      name: "SEO and Generative Engine Optimization (GEO) services",
+      name: "SEO and AI search visibility (Generative Engine Optimization) services",
+      alternateName: ["Get cited by ChatGPT", "AI search optimization", "GEO services"],
       serviceType: "SEO, AEO and Generative Engine Optimization",
       provider: { "@id": `${SITE}/#studio` },
-      areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
+      areaServed: [{ "@type": "State", name: "Himachal Pradesh", containedInPlace: { "@type": "Country", name: "India" } }, { "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
       description:
-        "Technical SEO and Generative Engine Optimization implemented directly in your codebase — structured data, Core Web Vitals, llms.txt and AI-crawler strategy, so both Google and AI assistants recommend you.",
+        "Getting businesses found on Google and recommended by ChatGPT, Gemini and Perplexity: Bing and Google indexing, Google Business Profile and consistent facts, answer-first pages, structured data and AI-crawler access, implemented directly in the website.",
       url: canonical,
       // Derived from the same `offers` array the page renders, so the catalogue
       // can never advertise something the page doesn't actually describe.
@@ -55,7 +63,7 @@ const jsonld = JSON.stringify({
         name: "SEO and Generative Engine Optimization",
         itemListElement: offers.map((o) => ({
           "@type": "Offer",
-          itemOffered: { "@type": "Service", name: o.t, description: o.d },
+          itemOffered: { "@type": "Service", name: o.t, description: o.d.replace(/\s*<a [^>]*>.*?<\/a>/g, "").replace(/<[^>]+>/g, "") },
         })),
       },
     },
@@ -76,43 +84,46 @@ const jsonld = JSON.stringify({
 ---
 
 <Base
-  title="SEO & GEO Services — Get Found by Google and Cited by AI"
-  description="Technical SEO plus Generative Engine Optimization, built into your codebase: structured data, Core Web Vitals, llms.txt and AI-crawler strategy. Be the answer."
+  title="Get Found on Google & Cited by ChatGPT — SEO & GEO Services"
+  description="Get found on Google and recommended by ChatGPT, Gemini and Perplexity: Bing + Google indexing, Business Profile, answer-first pages and schema. India & Himachal."
   canonical={canonical}
-  keywords="generative engine optimization services, GEO services, AI SEO consultant, llms.txt implementation, AEO services, technical SEO developer, get cited by ChatGPT, structured data implementation"
-  ogTitle="SEO & GEO services"
-  ogDescription="Search is splitting into links and answers. I make you visible in both halves — implemented in code, not slides."
-  topics={[TOPICS.seo, TOPICS.ai, TOPICS.webDevelopment]}
+  keywords="get my business cited on chatgpt, get recommended by chatgpt, ai search optimization india, ai seo himachal, generative engine optimization services, GEO services, AI SEO consultant, llms.txt implementation, AEO services, technical SEO developer, get cited by ChatGPT, structured data implementation"
+  ogTitle="Found on Google. Named by AI."
+  ogDescription="A Kangra taxi business got a call from someone who found it on ChatGPT. Here’s the work behind that, for your business."
+  topics={[TOPICS.seo, TOPICS.geo, TOPICS.localSeo, TOPICS.ai]}
   jsonld={jsonld}
 >
   <main>
     <PageHero
-      display="Ranked by Google. Quoted by AI."
-      h1="SEO & GEO services"
+      display="Found on Google. Named by AI."
+      h1="SEO & AI search visibility: get your business found on Google and recommended by ChatGPT"
       size="case"
       kicker="Services · SEO · GEO · AEO · 2026"
-      lead={`Search is splitting in two: links and answers. Classic SEO gets you the links half. Generative Engine Optimization — structured data, quotable copy, llms.txt, AI-crawler access — gets ChatGPT, Claude, Gemini and Perplexity to cite you in the answers half. I implement both, directly in your codebase, as a developer — not as a slide deck.`}
+      lead={`Your customers search Google, and more of them now just ask ChatGPT. ${S.short} That came from ordinary, careful work: indexed in Bing and Google, a page for every question customers ask, a Business Profile whose facts match the site, and structured data that states them. I do all of it, directly in your website, as a developer, not as a slide deck.`}
     >
       <a class="btn btn--red" href={CALENDLY_URL}>Book an SEO/GEO call <span aria-hidden="true">→</span></a>
       <a class="btn btn--ink" href="/website-audit/">Get a free audit first</a>
-      <Fragment slot="notes"><span>Implemented in code, not reports</span><span>Google + AI assistants, both halves</span></Fragment>
+      <Fragment slot="notes"><span>Google + Bing + ChatGPT</span><span>Implemented in code, not reports</span></Fragment>
     </PageHero>
 
     <Section n={1} term="Setup" note="The offering" title="What's in the work">
       <Rows items={offers} />
     </Section>
 
-    <Section n={2} term="Telemetry" note="Proof, not promises" title="Practised, not preached">
+    <Section n={2} term="Telemetry" note="Client results, with sources" title="What it has done for clients">
       <ResultGrid stats={[
-        { v: `llms.txt`, l: `At the root of every site I ship` },
-        { v: `100`, l: `Lighthouse SEO score, this site` },
-        { v: `25+`, l: `AI crawlers explicitly welcomed on this site` },
-        { v: `JSON-LD`, l: `Entity graph on every page, not just home` },
+        { v: "ChatGPT", l: `A caller found ${S.name}, Kangra, through it`, src: S.src },
+        ...FIRST_MONTH.map((r) => ({ v: fmt(r.impressions), l: `Google impressions in the first month, ${r.name}`, src: `${r.src}, ${r.window}` })),
+        { v: fmt(TRAVEL_DATA.counts.roadLegs), l: "Himachal road distances every travel site starts with", src: "Open data on this site" },
       ]} />
       <div class="gap-top">
         <Cards items={[
+          { tag: `Case study · ${S.name}`, wide: true, d: `${S.long} ${S.caveat} <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">The seven things behind it →</a>` },
+          { tag: "No ads behind these numbers", d: `${NO_ADS_LINE} <a href="/results/">All results →</a>` },
+          { tag: "Free tools · check yourself", d: `Test whether the assistants recommend you with the <a href="/tools/ai-visibility-prompt-pack/">AI visibility prompt pack</a>, and make sure your robots.txt lets them in with the <a href="/tools/ai-crawler-robots-txt-generator/">AI crawler robots.txt generator and tester</a>. Adding FAQs? The <a href="/tools/faq-schema-generator/">FAQ schema generator</a> writes the markup.` },
           { tag: `Free tool · llms.txt generator`, d: `I built the generator I use on client work and left it open to everyone — fill in a few fields, get a valid file for your own root. <a href="/tools/llms-txt-generator/">Generate yours free →</a> The same goes for the <a href="/tools/local-business-schema-generator/">local business schema generator</a> and the <a href="/tools/serp-snippet-preview/">SERP snippet preview</a>.` },
-          { tag: `This site · the lab`, d: `Everything I sell runs here first: schema graphs, honest sitemaps, llms.txt, IndexNow, analytics. View source — it's all inspectable.` },
+          { tag: `This site · the lab`, d: `Everything I sell runs here first: schema graphs, honest sitemaps, llms.txt, IndexNow, 25+ AI crawlers welcomed by name. View source — it's all inspectable.` },
+          { tag: "Open data", d: `The road distances, fares and pass dates behind my Himachal travel sites, published for anyone to use. <a href="/himachal-travel-data/">Himachal travel data →</a>` },
         ]} />
       </div>
     </Section>
@@ -123,6 +134,7 @@ const jsonld = JSON.stringify({
 
     <Section n={4} term="Journal" note="Related reading" title="Thinking on search & AI">
       <Cards items={[
+        { tag: `How a Kangra taxi got cited by ChatGPT`, wide: true, d: `The real story, the seven steps on the site behind it, and a 20-minute check for your own business. <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">Read it →</a>` },
         { tag: `Free tool`, wide: true, d: `<strong>Try the free llms.txt generator.</strong> Write a clean plain-text brief of your business in your browser, no sign-up (more in <a href="/tools/">free tools</a>). Google ignores the file; the exercise of stating plainly what you do is the part that pays. <a href="/tools/llms-txt-generator/">Open the free llms.txt generator →</a>` },
         { tag: `AEO, GEO, LLMO and AI SEO`, d: `Which of the new acronyms name something real, and what the work actually collapses into. <a href="/blog/aeo-geo-llmo-ai-seo-explained/">AEO vs GEO vs LLMO, explained →</a>` },
         { tag: `Ranking on Google Maps`, d: `The seven things that decide whether a local business shows in the map pack, in order of impact. <a href="/blog/rank-on-google-maps-himachal/">How to rank on Google Maps in Himachal →</a>` },
@@ -139,7 +151,7 @@ const jsonld = JSON.stringify({
     </Section>
 
     <EndCta
-      title="Invisible in AI answers?"
+      title="Does ChatGPT know your business?"
       text={`Ask ChatGPT about your category. If a competitor comes up and you don't, send me your URL — the free audit will show you why.`}
       primary={{ href: "/website-audit/", label: "Get the free audit →" }}
       secondary={{ href: CALENDLY_URL, label: "Book a call →" }}

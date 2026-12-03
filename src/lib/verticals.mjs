@@ -15,6 +15,7 @@
    case study; starting prices come from STARTING_PRICES in site.mjs.
    =========================================================================== */
 
+import { SHIVA_CITATION, TRAVEL_DATA, FIRST_MONTH, NO_ADS_LINE } from "./visibility.mjs";
 import { STARTING_PRICES as P, inr } from "./site.mjs";
 
 const wa = (text) => `https://wa.me/919816091875?text=${encodeURIComponent(text)}`;
@@ -259,6 +260,7 @@ export const VERTICALS = {
     topics: ["tourism", "webDevelopment", "himachal"],
     mustHead: "What a travel website has to do",
     must: [
+      { t: "Found on Google, Maps and ChatGPT", d: `Nearly every travel site I build comes with the Google Business Profile set up or fixed, the same facts on the site and the profile, and route pages built on my Himachal dataset of ${TRAVEL_DATA.counts.places} places and ${TRAVEL_DATA.counts.roadLegs.toLocaleString("en-IN")} measured road distances. ${SHIVA_CITATION.name}’s owner got a call from someone who found him through ChatGPT.` },
       { t: "A page for every package and trek", d: "Each trip gets its own URL, with the days, the route, what's included and what isn't, because that's the level at which people search. Kangra Valley Travels runs 35 tour and yatra packages this way." },
       { t: "Prices you can stand behind", d: "A per-person price on every trek where the operator can commit to one. Dharamshala Tours publishes a price on each of its 12 guided treks, written once and filled in at build time." },
       { t: "Destination guides that sell the trip", d: "Pages for the places themselves, written from what the operator knows on the ground, each linking to the trips that go there." },
@@ -267,6 +269,8 @@ export const VERTICALS = {
       { t: "No thin pages", d: "Growing to a hundred pages is exactly where travel sites go thin. Sunny Himachal Travels' build fails if any two pages read too alike, so pages that would overlap are dropped rather than published." },
     ],
     see: [
+      { lead: "The distances, fares and pass dates every site I build starts from:", href: "/himachal-travel-data/", t: "Himachal travel data" },
+      { lead: "Not on Google Maps yet, or the listing is wrong?", href: "/services/google-business-profile-setup/", t: "Google Business Profile setup" },
       { lead: "Mostly airport pickups and point-to-point taxi routes?", href: "/services/taxi-website-development/", t: "Taxi website development" },
       { lead: "Want more Google reviews from past travellers? Free, printable:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
     ],
@@ -281,11 +285,14 @@ export const VERTICALS = {
       { q: "What pages should a travel agency website have?", a: "One for each package or trek people book, one for each destination they search for, plus the about page, the FAQ and a contact page. The homepage can't rank for all of those searches by itself." },
       { q: "Do travel websites need online payment?", a: "Usually not in Himachal. Most trips are confirmed on WhatsApp and paid at or after the trip, and a payment gateway adds friction for no gain. It can be added where advance booking genuinely needs a deposit." },
       { q: "How long before a new travel website ranks on Google?", a: "Expect weeks to months, depending on competition and on the Google Business Profile. Sunny Himachal Travels drew 8,695 Google impressions in its first month; Baglamukhi Travels, competing against aggregators and call centres, drew 41.8K impressions and 246 clicks in the 28 days to 3 November 2026." },
+      { q: "Do I need Google Ads for a travel or taxi business?", a: `No. ${NO_ADS_LINE} In the off season, when nobody is driving up, people are still searching distances, fares and pass dates for the trips they're planning, and pages that answer those keep bringing enquiries.` },
+      { q: "Can my business show up in ChatGPT answers?", a: `It can, and nobody can guarantee it. Assistants name businesses whose pages answer the question and whose details they can confirm across the website, the Google Business Profile, Bing and directories. After ${SHIVA_CITATION.name}’s site went live, a caller told the owner he had found the business through ChatGPT. The steps behind that are in the post on how a Kangra taxi got cited by ChatGPT.` },
       { q: "How much does a travel website cost?", a: `From ${inr(P.travel)}. The final number depends on how many packages, treks and destinations need their own pages; I quote fixed and in writing after one call, and the operator owns the code.` },
       { q: "Can I add new packages myself?", a: "Yes. Sach Pass's family publishes packages, stays and road updates from its own admin, and Nandini Travels' owner adds and edits tour packages behind a password. On Sunny Himachal Travels, trips are plain content files that can be added without touching the design." },
       { q: "Do you only build travel websites in Himachal?", a: "No. The travel sites so far are in Himachal, from Manali to Kangra and the road over Sach Pass, but the same approach works for any operator in India whose customers search by trip and destination." },
     ],
     reading: [
+      { href: "/blog/how-a-kangra-taxi-got-cited-by-chatgpt/", t: "How a Kangra taxi business got cited by ChatGPT" },
       { href: "/blog/taxi-tour-operator-website-pages/", t: "Taxi and tour operator websites: why every route and town needs its own page" },
       { href: "/blog/rank-on-google-maps-himachal/", t: "How to rank a Himachal taxi or travel business on Google Maps" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },
@@ -309,6 +316,7 @@ export const VERTICALS = {
     topics: ["tourism", "webDevelopment", "himachal"],
     mustHead: "What a taxi website has to do",
     must: [
+      { t: "Found on Google, Maps and ChatGPT", d: `Nearly every travel site I build comes with the Google Business Profile set up or fixed, the same facts on the site and the profile, and route pages built on my Himachal dataset of ${TRAVEL_DATA.counts.places} places and ${TRAVEL_DATA.counts.roadLegs.toLocaleString("en-IN")} measured road distances. ${SHIVA_CITATION.name}’s owner got a call from someone who found him through ChatGPT.` },
       { t: "A page for every route you drive", d: "Each route gets its own URL with the road distance, the car and the fare, because that's what people type. Kangra Valley Travels has 49 taxi route pages; Baglamukhi Travels has 67." },
       { t: "The all-in fare, written down", d: "Car, driver, fuel and tolls in one figure, as text on the page, not “call for quote”. Nandini Travels publishes an all-in fare on 15 of its 18 route pages, and the long hauls say “Fare on WhatsApp” until the operator settles them." },
       { t: "Airport and station pickups", d: "Kangra Airport at Gaggal, Pathankot and the railway stations get pages of their own, because flyers search before they land. Shiva Tour and Travel runs from beside the airport." },
@@ -317,13 +325,16 @@ export const VERTICALS = {
       { t: "Only facts the driver gave", d: "No fleet that doesn't exist, no ratings nobody gave, no “only 2 cars left” badges. Shiva's build bans fake stats and reviews outright, and Kangra Valley Travels' build fails on any claim the driver hasn't confirmed." },
     ],
     see: [
+      { lead: "The distances, fares and pass dates every site I build starts from:", href: "/himachal-travel-data/", t: "Himachal travel data" },
+      { lead: "Not on Google Maps yet, or the listing is wrong?", href: "/services/google-business-profile-setup/", t: "Google Business Profile setup" },
       { lead: "Selling tour packages, treks and multi-day trips more than transfers?", href: "/services/travel-website-development/", t: "Travel & tour operator websites" },
       { lead: "Free for drivers and operators: a booking link that pre-fills the route and date,", href: "/tools/whatsapp-link-generator/", t: "WhatsApp link generator" },
       { lead: "and a review card for the dashboard:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
     ],
-    deepHead: "What five taxi sites taught me",
+    deepHead: "What the taxi sites taught me",
     deepNote: "From the builds",
     deep: [
+      { tag: "Named by AI", t: "A caller found Shiva on ChatGPT", d: `${SHIVA_CITATION.long} ${SHIVA_CITATION.caveat} <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">What's on the site behind it →</a>` },
       { tag: "Publish the fare", t: "The number is what ranks", d: `Baglamukhi Travels launched with ten pages and 27 point-to-point routes, each with an all-in fare on the page, because people type “gaggal airport to dharamshala taxi fare” and a page that says “call for quote” has no number to match. It has since grown to 67 taxi-route pages and 139 in all, and drew 41,829 Google impressions and 246 clicks in the 28 days to 3 November 2026 (client's Search Console). <a href="/projects/baglamukhi-travels/">Read the case study →</a>` },
       { tag: "Visibility isn't bookings", t: "Distance pages and fare pages do different jobs", d: `At least 13,100 of those impressions came from searches like “chandigarh to baglamukhi distance”, which Google answers on the results page, so few people click. Searches with taxi intent were about 650. Distance pages earn visibility; route-and-fare pages earn bookings, so the fare pages get the attention.` },
       { tag: "Fewer, better routes", t: "Fold the routes you don't really drive", d: `After Google's September 2026 spam update, Sunny Himachal Travels folded six routes that never touch the Kangra valley, such as Delhi to Manali, into plain lines on one taxi page with 301 redirects, and kept pages only for the eight that end in or near the valley. <a href="/projects/sunny-himachal-travels/">Read the case study →</a>` },
@@ -340,11 +351,14 @@ export const VERTICALS = {
       { q: "What pages should a taxi website have?", a: "One for each route people book, the airport and station pickups, one for each town people search “taxi service in” for, the cars, the FAQ and a contact page. The homepage can't rank for all of those searches by itself." },
       { q: "Should I publish my taxi fares when diesel prices change?", a: "Yes. Publish an all-in fare for the common routes and keep it in one fares file, so a change is one edit that updates every page, the FAQs and the structured data together. A route whose fare you can't commit to can say “Fare on WhatsApp” instead of a guess." },
       { q: "Do I need online booking or payment on a taxi website?", a: "Usually not. Most taxi trips in Himachal are confirmed on WhatsApp and paid to the driver, so a form that writes the trip into a WhatsApp message converts better than a payment page. An advance can be taken by UPI where you need one." },
+      { q: "Do I need Google Ads for a travel or taxi business?", a: `No. ${NO_ADS_LINE} In the off season, when nobody is driving up, people are still searching distances, fares and pass dates for the trips they're planning, and pages that answer those keep bringing enquiries.` },
+      { q: "Can my business show up in ChatGPT answers?", a: `It can, and nobody can guarantee it. Assistants name businesses whose pages answer the question and whose details they can confirm across the website, the Google Business Profile, Bing and directories. After ${SHIVA_CITATION.name}’s site went live, a caller told the owner he had found the business through ChatGPT. The steps behind that are in the post on how a Kangra taxi got cited by ChatGPT.` },
       { q: "How much does a taxi website cost?", a: `From ${inr(P.travel)}. The final number depends on how many routes, towns and pickups need their own pages; I quote fixed and in writing after one call, and you own the code.` },
       { q: "Will a website help me compete with commission agents?", a: "It gives you a channel you own. Baglamukhi Travels' owners had been on the road since 2018 with no channel they controlled; their site drew 41.8K Google impressions in the 28 days to 3 November 2026, and a traveller who finds it books them directly, not through an agent." },
       { q: "Can I add a new route myself?", a: "A route is one entry in the fares file plus a few lines about the road, so it can be added without touching the design. If you'd rather not edit anything, send the route and fare on WhatsApp." },
     ],
     reading: [
+      { href: "/blog/how-a-kangra-taxi-got-cited-by-chatgpt/", t: "How a Kangra taxi business got cited by ChatGPT" },
       { href: "/blog/taxi-tour-operator-website-pages/", t: "Taxi and tour operator websites: why every route and town needs its own page" },
       { href: "/blog/rank-on-google-maps-himachal/", t: "How to rank a Himachal taxi or travel business on Google Maps" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },

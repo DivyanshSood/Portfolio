@@ -29,28 +29,31 @@ const faqs = [
   { q: "Should I block AI crawlers?", a: "It depends on what you want. If you want to be cited in ChatGPT, Claude, Perplexity and other AI answers, keep the search and user bots allowed: blocking them takes you out of those answers. Blocking training bots is a separate choice about whether your content goes into future models. For most local businesses, being found matters more, so the common setup is “allow AI search, block training”." },
   { q: "Will blocking Google-Extended hurt my Google ranking?", a: "No. Google-Extended only controls whether content crawled by Googlebot is used for Gemini. Google says it doesn’t affect inclusion or ranking in Google Search. Never block Googlebot itself unless you want to leave Google." },
   { q: "Do all bots obey robots.txt?", a: "Reputable ones say they do, but robots.txt is a request, not a lock. Some providers also note that user-triggered fetchers (a person asking an assistant to read a specific page) may not follow it, because a human started the request. To truly keep content private, put it behind a login." },
+  { q: "Allow and Disallow both match. Which wins?", a: "The rule with the longest matching path wins. If an Allow and a Disallow match with the same length, Allow wins. That’s the rule in RFC 9309, the robots.txt standard, and it’s how Google and Bing evaluate the file. This tester follows it, including * wildcards and $ for the end of a URL." },
+  { q: "Does Disallow remove a page from Google?", a: "No. Disallow stops crawling, not indexing. A blocked page can still appear in results, without a description, if other sites link to it. To keep a page out of search, allow crawling and add a noindex robots meta tag or header." },
   { q: "Where does this file go?", a: "At the root of your domain, so it loads at https://yoursite.com/robots.txt. There’s only one per host. If you already have one, merge these groups into it rather than keeping two files." },
 ];
 ---
 
 <Tool
   slug="ai-crawler-robots-txt-generator"
-  title="AI Crawler robots.txt Generator: GPTBot, ClaudeBot & More"
-  description="Choose which AI crawlers can read your site, with search and training bots separate, and get a ready robots.txt. Covers GPTBot, ClaudeBot, PerplexityBot + more"
-  keywords="ai crawler robots.txt, block gptbot, robots.txt generator ai, claudebot robots.txt, google-extended, perplexitybot, block ai crawlers, allow ai search bots"
+  title="AI Crawler robots.txt Generator & Tester: GPTBot, ClaudeBot"
+  description="Choose which AI crawlers can read your site, get a ready robots.txt, then test any URL against Googlebot, GPTBot or ClaudeBot to see the rule that decides. Free."
+  keywords="ai crawler robots.txt, robots.txt tester, robots.txt checker, is my page blocked by robots.txt, block gptbot, robots.txt generator ai, claudebot robots.txt, google-extended, perplexitybot, block ai crawlers, allow ai search bots"
   ogTitle="AI crawler robots.txt generator"
   ogDescription="Allow AI search, block AI training, or anything in between. A ready robots.txt for 16 AI user agents. Free."
   display="Decide who reads your site."
   kicker="Free tool · GEO · robots.txt · No sign-up"
-  lead="AI companies run different bots for different jobs: some <strong>build search answers</strong> that cite you, some <strong>fetch a page because a person asked</strong>, and some <strong>collect data for training</strong>. Pick a preset or choose bot by bot, add your own rules and sitemap, and copy a <strong>robots.txt</strong> that says exactly that."
-  appName="AI Crawler robots.txt Generator"
-  appDescription="A free, browser-based tool that writes a robots.txt allowing or blocking 16 AI user agents, with search, user-triggered and training bots handled separately. No sign-up, nothing stored."
+  lead="AI companies run different bots for different jobs: some <strong>build search answers</strong> that cite you, some <strong>fetch a page because a person asked</strong>, and some <strong>collect data for training</strong>. Pick a preset or choose bot by bot, add your own rules and sitemap, and copy a <strong>robots.txt</strong> that says exactly that. Then <strong>test any URL</strong> against Googlebot, GPTBot or any crawler and see the exact rule that allows or blocks it."
+  appName="AI Crawler robots.txt Generator & Tester"
+  appDescription="A free, browser-based tool that writes a robots.txt allowing or blocking 16 AI user agents, with search, user-triggered and training bots handled separately, and tests URLs against any user agent using RFC 9309 rules. No sign-up, nothing stored."
   category="DeveloperApplication"
   toolTitle="Choose your AI bots"
   toolNote="Live file"
   note="Bot names change, and companies add new ones. Before relying on this list, check each company’s own crawler documentation."
   cards={[
-    { tag: "Test it", d: `Paste the result into the <a href="/tools/robots-txt-tester/">robots.txt tester</a> and check a few URLs against GPTBot and Googlebot before you publish it.` },
+    { tag: "Don’t block what Google needs", d: "Blocking /css/, /js/ or image folders stops Google from rendering your pages properly. Block admin and cart pages, not the files your pages are built from." },
+    { tag: "What I set on client sites", wide: true, d: `Every travel, hotel and taxi site I build allows AI search and user bots, so ChatGPT and Perplexity can read and cite it. One Kangra taxi operator’s customer told him they found him through ChatGPT. <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">How that happened →</a>` },
     { tag: "Allowing isn’t enough", d: `Being readable is step one. Being cited takes pages that answer questions and facts that agree everywhere. <a href="/tools/ai-visibility-prompt-pack/">Check whether AI recommends you →</a>` },
   ]}
   faqs={faqs}
@@ -85,6 +88,39 @@ const faqs = [
       </div>
       <p class="tk-msg" id="ar-msg" style="padding:12px 16px 0"></p>
       <pre class="tk-pre" id="ar-out" tabindex="0"></pre>
+    </div>
+  </div>
+  <h3 class="ar-sub" id="test">Test a URL against your robots.txt</h3>
+  <p class="ar-subp">Paste any robots.txt, or <button type="button" class="tk-btn" id="rt-use">use the file above</button>, pick a crawler and list URLs. Results follow RFC 9309, the standard Google and Bing use.</p>
+  <div class="tk">
+    <form class="form" id="rt-form" autocomplete="off" novalidate>
+      <label class="field" for="rt-file">robots.txt contents
+        <textarea id="rt-file" rows="12" spellcheck="false">User-agent: *
+Disallow: /admin/
+Disallow: /*?sort=
+Allow: /admin/help/
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://www.example.com/sitemap.xml</textarea>
+      </label>
+      <label class="field" for="rt-ua">Crawler
+        <select id="rt-ua">
+          <option>Googlebot</option><option>Googlebot-Image</option><option>Bingbot</option><option>GPTBot</option><option>OAI-SearchBot</option><option>ClaudeBot</option><option>PerplexityBot</option><option value="custom">Other…</option>
+        </select>
+      </label>
+      <label class="field" for="rt-custom" id="rt-customwrap" hidden>User-agent token<input type="text" id="rt-custom" placeholder="MyCrawler" /></label>
+      <label class="field" for="rt-urls">URLs or paths to test, one per line<textarea id="rt-urls" rows="5" spellcheck="false">/
+/admin/settings
+/admin/help/faq
+/rooms/?sort=price
+/rooms/deluxe/</textarea></label>
+    </form>
+    <div class="tk-out">
+      <div class="tk-bar"><span id="rt-group">Results</span></div>
+      <div class="tk-body tk-scroll"><table class="tk-table" id="rt-out"></table></div>
+      <ul class="tk-list rt-warn" id="rt-warn"></ul>
     </div>
   </div>
 </Tool>
@@ -145,7 +181,97 @@ const faqs = [
   render();
 </script>
 
+<script>
+  import { $, val, live, escHtml } from "../../scripts/tools-kit.js";
+  const TOOL = "robots_tester";
+  $("rt-use")!.addEventListener("click", () => { ($("rt-file") as HTMLTextAreaElement).value = $("ar-out")!.textContent || ""; ($("rt-ua") as HTMLSelectElement).value = "GPTBot"; render(); });
+  type Rule = { allow: boolean; path: string; line: number };
+  type Group = { agents: string[]; rules: Rule[] };
+
+  function parse(text: string) {
+    const groups: Group[] = [];
+    const warn: string[] = [];
+    let cur: Group | null = null, lastWasAgent = false;
+    text.split(/\r?\n/).forEach((raw, i) => {
+      const line = raw.replace(/#.*$/, "").trim();
+      if (!line) return;
+      const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/);
+      if (!m) { warn.push(`Line ${i + 1} isn’t a valid directive: “${raw.trim()}”`); return; }
+      const key = m[1].toLowerCase(), v = m[2].trim();
+      if (key === "user-agent") {
+        if (!cur || !lastWasAgent) { cur = { agents: [], rules: [] }; groups.push(cur); }
+        cur.agents.push(v.toLowerCase());
+        lastWasAgent = true;
+      } else if (key === "allow" || key === "disallow") {
+        lastWasAgent = false;
+        if (!cur) { warn.push(`Line ${i + 1}: a rule before any User-agent line is ignored.`); return; }
+        if (key === "disallow" && v === "") return; // empty Disallow = allow everything
+        cur.rules.push({ allow: key === "allow", path: v, line: i + 1 });
+      } else {
+        lastWasAgent = false;
+        if (!["sitemap", "crawl-delay", "host", "clean-param"].includes(key)) warn.push(`Line ${i + 1}: unknown directive “${m[1]}” is ignored.`);
+        if (key === "crawl-delay") warn.push(`Line ${i + 1}: Google ignores Crawl-delay.`);
+      }
+    });
+    return { groups, warn };
+  }
+
+  // The most specific matching user-agent token wins; same-token groups merge.
+  function pick(groups: Group[], ua: string) {
+    const name = ua.toLowerCase();
+    let best = "", rules: Rule[] = [];
+    for (const g of groups) for (const a of g.agents) {
+      if (a !== "*" && name.startsWith(a) && a.length > best.length) best = a;
+    }
+    const token = best || "*";
+    for (const g of groups) if (g.agents.includes(token)) rules = rules.concat(g.rules);
+    return { token, rules, found: groups.some((g) => g.agents.includes(token)) };
+  }
+
+  function toRe(p: string) {
+    const end = p.endsWith("$");
+    const body = (end ? p.slice(0, -1) : p).split("*").map((s) => s.replace(/[.+?^${}()|[\]\\]/g, "\\$&")).join(".*");
+    return new RegExp("^" + body + (end ? "$" : ""));
+  }
+
+  function test(rules: Rule[], path: string) {
+    let best: Rule | null = null;
+    for (const r of rules) {
+      if (!toRe(r.path).test(path)) continue;
+      if (!best || r.path.length > best.path.length || (r.path.length === best.path.length && r.allow && !best.allow)) best = r;
+    }
+    return best;
+  }
+
+  function toPath(u: string) {
+    try { if (/^https?:\/\//i.test(u)) { const x = new URL(u); return x.pathname + x.search; } } catch { /* use as path */ }
+    return u.startsWith("/") ? u : "/" + u;
+  }
+
+  function render() {
+    const { groups, warn } = parse(($("rt-file") as HTMLTextAreaElement).value);
+    const custom = val("rt-ua") === "custom";
+    $("rt-customwrap")!.hidden = !custom;
+    const ua = custom ? val("rt-custom") || "*" : val("rt-ua");
+    const g = pick(groups, ua);
+    $("rt-group")!.textContent = g.found ? `${ua} follows the “User-agent: ${g.token}” group` : `${ua}: no matching group, so everything is allowed`;
+    const rows = val("rt-urls").split("\n").map((s) => s.trim()).filter(Boolean).map((u) => {
+      const p = toPath(u);
+      const r = test(g.rules, p);
+      const ok = !r || r.allow;
+      return `<tr><td>${escHtml(p)}</td><td><span class="tk-pill ${ok ? "tk-pill--ok" : "tk-pill--bad"}">${ok ? "Allowed" : "Blocked"}</span></td><td class="rt-rule">${r ? `Line ${r.line}: ${r.allow ? "Allow" : "Disallow"}: ${escHtml(r.path)}` : "No rule matches"}</td></tr>`;
+    });
+    $("rt-out")!.innerHTML = `<thead><tr><th>URL</th><th>Result</th><th>Deciding rule</th></tr></thead><tbody>${rows.join("")}</tbody>`;
+    $("rt-warn")!.innerHTML = warn.map((w) => `<li>${escHtml(w)}</li>`).join("");
+  }
+  live("rt-form", render, TOOL);
+</script>
+
 <style>
   .ar-bot small{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--g5c);line-height:1.5}
   .ar-bot strong{font-weight:700}
+  .ar-sub{font:700 20px/1.2 var(--display,inherit);margin:48px 0 8px}
+  .ar-subp{margin:0 0 16px;max-width:68ch}
+  .rt-warn{padding:0 16px 16px 34px;font-family:var(--mono);font-size:12px;color:var(--red-on-tint,#D0131C)}
+  #rt-out :global(.rt-rule){font-family:var(--mono);font-size:12px;color:var(--g3e)}
 </style>

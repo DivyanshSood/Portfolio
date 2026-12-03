@@ -113,3 +113,12 @@
 /projects/northpeak.html /portfolio/ 308
 /projects/northpeak /portfolio/ 308
 /projects/northpeak/ /portfolio/ 308
+# Tools merged or retired on 3 Dec 2026 (crawl budget: fewer, richer tool pages)
+/tools/robots-txt-tester /tools/ai-crawler-robots-txt-generator/ 308
+/tools/robots-txt-tester/ /tools/ai-crawler-robots-txt-generator/ 308
+/tools/xml-sitemap-generator /tools/redirect-generator/ 308
+/tools/xml-sitemap-generator/ /tools/redirect-generator/ 308
+/tools/hreflang-tag-generator /tools/meta-tag-generator/ 308
+/tools/hreflang-tag-generator/ /tools/meta-tag-generator/ 308
+/tools/color-contrast-checker /tools/lighthouse-report-explainer/ 308
+/tools/color-contrast-checker/ /tools/lighthouse-report-explainer/ 308

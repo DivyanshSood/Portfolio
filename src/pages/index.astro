@@ -15,6 +15,7 @@ import { projects, projectCountWord, SHIPPED_SOURCE, BAGLAMUKHI_GSC_SOURCE } fro
 import { POSTS } from "../lib/blog.mjs";
 import { localVariant, localSrcset } from "../lib/images.mjs";
 import { TOPICS } from "../lib/entity.mjs";
+import { FIRST_MONTH, TRAVEL_DATA } from "../lib/visibility.mjs";
 import { LOCATIONS, locationHref, HUB } from "../lib/locations.mjs";
 
 // Title and description are the live, Search-Console-tuned strings (the
@@ -24,7 +25,7 @@ import { LOCATIONS, locationHref, HUB } from "../lib/locations.mjs";
 // "website designer" covers the second-biggest local phrasing.
 const META_TITLE = "Web Developer & Website Designer in Himachal · Divyansh Sood"; // 59 chars
 const META_DESCRIPTION =
-  "Web developer & website designer in Kangra, Himachal Pradesh. Website development for schools, hotels, travel operators and brands in India. You own the code."; // 158
+  "Web developer & website designer in Kangra, Himachal. Sites for hotels, travel, taxis, schools and brands that get found on Google and cited by ChatGPT."; // 151
 
 const jsonld = homeJsonLd(SITE);
 
@@ -34,10 +35,10 @@ const jsonld = homeJsonLd(SITE);
 const PROOF = [
   { ch: "CH.01", tag: `SINCE ${FOUNDED_YEAR}`, v: "20", dec: 0, pre: "", suf: "+", sufSm: false, w: 82, l: `Projects shipped since ${FOUNDED_YEAR}`, src: SHIPPED_SOURCE },
   { ch: "CH.02", tag: "PUBLISHED", v: String(projects.length), dec: 0, pre: "", suf: " CASE STUDIES", sufSm: true, w: 100, l: "Each one linked to its live site" },
-  { ch: "CH.03", tag: "FULL GRID", v: "5", dec: 0, pre: "", suf: " HOTELS", sufSm: true, w: 96, l: "On one site — Himalayan Brothers, Lighthouse mobile 98–100" },
+  { ch: "CH.03", tag: "FIRST MONTH", v: (FIRST_MONTH[0].impressions / 1000).toFixed(1), dec: 1, pre: "", suf: "K", sufSm: true, w: 86, l: `Google impressions in its first month — ${FIRST_MONTH[0].name}`, src: `${FIRST_MONTH[0].src}, ${FIRST_MONTH[0].window}` },
   { ch: "CH.04", tag: "IMPRESSIONS", v: "41.8", dec: 1, pre: "", suf: "K", sufSm: true, w: 90, l: "Google impressions in 28 days — Baglamukhi Travels", src: BAGLAMUKHI_GSC_SOURCE },
   { ch: "CH.05", tag: "LIGHTHOUSE", v: "100", dec: 0, pre: "", suf: " /100", sufSm: true, w: 100, l: "Every desktop category — Sunny Himachal Travels" },
-  { ch: "CH.06", tag: "PIT STOP", v: "19", dec: 0, pre: "", suf: " HRS A DAY", sufSm: true, w: 92, l: `Open every day, ${STUDIO_HOURS.label}. Same-day replies` },
+  { ch: "CH.06", tag: "TRAVEL DATA", v: String(TRAVEL_DATA.counts.roadLegs), dec: 0, pre: "", suf: " ROUTES", sufSm: true, w: 92, l: `Measured Himachal road distances, ${TRAVEL_DATA.counts.places} places, reused on every travel site`, src: "Open data on this site" },
 ];
 
 // Pit lane — the seven cards in the design, with the design's own copy.
@@ -59,7 +60,7 @@ const SERVICES = [
   { t: "Web design", d: "The design that ships, not the one that wins a Figma award. I design in code, on a real URL." },
   { t: "Web development", d: "Next.js, Astro, React — storefronts, web apps and marketing sites the next developer picks up clean." },
   { t: "AI features", d: "Claude, GPT, Gemini — whichever fits. I've run all three in production in my own AI product, so I integrate shipped code, not experiments." },
-  { t: "Strategy & copy", d: "What the homepage should say, in what order, to whom — decided before a single pixel moves." },
+  { t: "Found on Google & AI", d: "Google Business Profile, Bing and Google indexing, and pages that say what customers ask, so Google ranks you and ChatGPT can name you. One client got a call from someone who found him on ChatGPT." },
 ];
 const CHIPS = [
   { href: "/services/website-development/", label: "Website development" },
@@ -72,7 +73,9 @@ const CHIPS = [
   { href: "/services/web-app-development/", label: "Web apps" },
   { href: "/services/ecommerce-website-development/", label: "E-commerce" },
   { href: "/services/landing-page-design/", label: "Landing pages" },
-  { href: "/services/seo-geo-services/", label: "SEO & GEO", kind: "red" },
+  { href: "/services/seo-geo-services/", label: "SEO & AI search", kind: "red" },
+  { href: "/services/google-business-profile-setup/", label: "Google Business Profile", kind: "red" },
+  { href: "/tools/", label: "Free tools" },
 ];
 // Every location page, from locations.mjs — the visible "areas served" list.
 const AREA_CHIPS = [
@@ -104,7 +107,7 @@ const RADIO = TESTIMONIALS.slice(0, 3).map((t, i) => ({
 const WRITING = [
   ["measure-ai-assistant-citations", "AI search · 5 min"],
   ["aeo-geo-llmo-ai-seo-explained", "GEO · 6 min"],
-  ["entity-graph-schema-node-by-node", "Structured data · 5 min"],
+  ["how-a-kangra-taxi-got-cited-by-chatgpt", "AI search · 4 min"],
   ["taxi-tour-operator-website-pages", "Travel · 4 min"],
   ["hotel-near-me-landing-pages", "Hotels · 4 min"],
   ["cbse-mandatory-public-disclosure-school-website", "School website · 4 min"],
@@ -120,8 +123,8 @@ const WRITING = [
   description={META_DESCRIPTION}
   canonical={`${SITE}/`}
   keywords="freelance web developer, freelance web designer, hire freelance developer, Divyansh Sood, custom website design and development, hire web developer, conversion-focused website, Next.js developer, Astro developer, ecommerce website developer, web app MVP developer, SEO web developer, Himachal Pradesh, India"
-  ogDescription="Custom-coded websites that convert — designed, built and live in 7–14 days. You own the code."
-  topics={[TOPICS.webDevelopment, TOPICS.webDesign, TOPICS.ecommerce, TOPICS.seo]}
+  ogDescription="Custom-coded websites that convert, get found on Google and get named by ChatGPT — live in 7–14 days. You own the code."
+  topics={[TOPICS.webDevelopment, TOPICS.webDesign, TOPICS.seo, TOPICS.geo, TOPICS.gbp]}
   alternates={[
     { hreflang: "en", href: `${SITE}/` },
     { hreflang: "hi", href: `${SITE}/hi/` },
@@ -155,7 +158,7 @@ const WRITING = [
         <div class="hero-copy">
           <h1 class="h-lead">Web designer &amp; developer in Himachal Pradesh</h1>
           <p class="hero-sub">Custom-coded websites, stores and web apps that <em>convert</em>.</p>
-          <p>One person, end to end. Live in 7–14 days. You own the code.</p>
+          <p>One person, end to end. Live in 7–14 days, found on Google and named by ChatGPT. You own the code.</p>
         </div>
         <div class="btn-row">
           <a href={CALENDLY_URL} class="btn btn--red">Book a 30-min call <span aria-hidden="true">→</span></a>
@@ -190,6 +193,8 @@ const WRITING = [
         <div class="links-row proof-links">
           <a href="/results/">The numbers, per project →</a>
           <a href="/testimonials/">Client reviews →</a>
+          <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">A client found on ChatGPT →</a>
+          <a href="/himachal-travel-data/">Himachal travel data →</a>
         </div>
       </div>
     </section>

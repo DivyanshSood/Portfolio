@@ -1,0 +1,2516 @@
+# Himachal road distances, Divyansh Sood Studio, https://www.divyanshsood.com/himachal-travel-data/
+# Road km by OSRM over OpenStreetMap data, checked 2026-11-28. Approximate: hill roads change after landslides and monsoon work.
+# Contains information from OpenStreetMap (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0. This table is also under ODbL 1.0.
+from,to,road_km,from_lat,from_lng,to_lat,to_lng
+"Aghanjar Mahadev, Khanyara",Amb Andaura station,90.1,32.2114,76.3727,31.6704,76.1104
+"Aghanjar Mahadev, Khanyara",Andretta,44.3,32.2114,76.3727,32.0399,76.5698
+"Aghanjar Mahadev, Khanyara",Atal Tunnel (south portal),246.9,32.2114,76.3727,32.3635,77.1331
+"Aghanjar Mahadev, Khanyara",Aut,160.5,32.2114,76.3727,31.7427,77.2084
+"Aghanjar Mahadev, Khanyara",Baglamukhi temple,43.9,32.2114,76.3727,31.9681,76.205
+"Aghanjar Mahadev, Khanyara",Baijnath temple,46.8,32.2114,76.3727,32.0509,76.6456
+"Aghanjar Mahadev, Khanyara",Banjar,180.1,32.2114,76.3727,31.6372,77.3451
+"Aghanjar Mahadev, Khanyara",Barot,105.5,32.2114,76.3727,32.0377,76.8452
+"Aghanjar Mahadev, Khanyara",Barshaini,221.1,32.2114,76.3727,32.001,77.4402
+"Aghanjar Mahadev, Khanyara",Batal,318.6,32.2114,76.3727,32.3586,77.6201
+"Aghanjar Mahadev, Khanyara",Bathu ki Ladi,67.1,32.2114,76.3727,32.0472,76.0038
+"Aghanjar Mahadev, Khanyara",Bhagsu,13.1,32.2114,76.3727,32.2475,76.3383
+"Aghanjar Mahadev, Khanyara",Bharmour,219,32.2114,76.3727,32.4417,76.5365
+"Aghanjar Mahadev, Khanyara",Bhuntar,174.3,32.2114,76.3727,31.8875,77.1436
+"Aghanjar Mahadev, Khanyara",Billing take-off,72.8,32.2114,76.3727,32.0584,76.7446
+"Aghanjar Mahadev, Khanyara",Bir,59.4,32.2114,76.3727,32.0445,76.7255
+"Aghanjar Mahadev, Khanyara",Brajeshwari Devi temple,21.5,32.2114,76.3727,32.1019,76.27
+"Aghanjar Mahadev, Khanyara",Chamba,159.1,32.2114,76.3727,32.5565,76.125
+"Aghanjar Mahadev, Khanyara",Chamunda Devi temple,12.1,32.2114,76.3727,32.1484,76.4187
+"Aghanjar Mahadev, Khanyara",Chitkul,402.9,32.2114,76.3727,31.3518,78.4359
+"Aghanjar Mahadev, Khanyara",Dalhousie,112.9,32.2114,76.3727,32.5436,75.9448
+"Aghanjar Mahadev, Khanyara",Dharamkot,12.3,32.2114,76.3727,32.2455,76.326
+"Aghanjar Mahadev, Khanyara",Dharamshala,7.5,32.2114,76.3727,32.2192,76.3183
+"Aghanjar Mahadev, Khanyara",Gaggal Airport (DHM),15.8,32.2114,76.3727,32.1647,76.2623
+"Aghanjar Mahadev, Khanyara",Galu Devi temple (Triund trailhead),14.8,32.2114,76.3727,32.2546,76.3259
+"Aghanjar Mahadev, Khanyara",Gushaini,187.1,32.2114,76.3727,31.6373,77.4276
+"Aghanjar Mahadev, Khanyara",Jalori Pass,200.1,32.2114,76.3727,31.5372,77.3729
+"Aghanjar Mahadev, Khanyara",Jayanti Mata temple,27.1,32.2114,76.3727,32.094,76.2472
+"Aghanjar Mahadev, Khanyara",Jibhi,187.1,32.2114,76.3727,31.5923,77.3526
+"Aghanjar Mahadev, Khanyara",Joginder Nagar,68.1,32.2114,76.3727,31.9902,76.793
+"Aghanjar Mahadev, Khanyara",Jwalamukhi temple,56.8,32.2114,76.3727,31.8754,76.3245
+"Aghanjar Mahadev, Khanyara",Kalpa,390.9,32.2114,76.3727,31.5332,78.2498
+"Aghanjar Mahadev, Khanyara",Kangra Fort,25.1,32.2114,76.3727,32.0884,76.2562
+"Aghanjar Mahadev, Khanyara",Kangra town,21.3,32.2114,76.3727,32.1032,76.2724
+"Aghanjar Mahadev, Khanyara",Kasol,205,32.2114,76.3727,32.0104,77.3166
+"Aghanjar Mahadev, Khanyara",Kaza,576.8,32.2114,76.3727,32.2244,78.0723
+"Aghanjar Mahadev, Khanyara",Key Monastery,592,32.2114,76.3727,32.2973,78.0119
+"Aghanjar Mahadev, Khanyara",Keylong,292.6,32.2114,76.3727,32.5718,77.0282
+"Aghanjar Mahadev, Khanyara",Khajjiar,141.1,32.2114,76.3727,32.5486,76.0597
+"Aghanjar Mahadev, Khanyara",Kullu,183.1,32.2114,76.3727,31.9566,77.1085
+"Aghanjar Mahadev, Khanyara",Losar,347.1,32.2114,76.3727,32.4382,77.7501
+"Aghanjar Mahadev, Khanyara",Manali,223.9,32.2114,76.3727,32.2455,77.1873
+"Aghanjar Mahadev, Khanyara",Mandi,121.3,32.2114,76.3727,31.7085,76.9294
+"Aghanjar Mahadev, Khanyara",Manikaran,208.6,32.2114,76.3727,32.0273,77.3464
+"Aghanjar Mahadev, Khanyara",Masroor rock-cut temples,56.8,32.2114,76.3727,32.0728,76.1373
+"Aghanjar Mahadev, Khanyara",McLeodganj,11,32.2114,76.3727,32.2353,76.3262
+"Aghanjar Mahadev, Khanyara",Naddi,14.9,32.2114,76.3727,32.2496,76.3078
+"Aghanjar Mahadev, Khanyara",Nagrota Bagwan,17.6,32.2114,76.3727,32.0958,76.3792
+"Aghanjar Mahadev, Khanyara",Nako,468.7,32.2114,76.3727,31.8814,78.6271
+"Aghanjar Mahadev, Khanyara",Nandrool,28.6,32.2114,76.3727,32.0836,76.2405
+"Aghanjar Mahadev, Khanyara",Narkanda,274.2,32.2114,76.3727,31.2548,77.4613
+"Aghanjar Mahadev, Khanyara",Norbulingka Institute,3.4,32.2114,76.3727,32.1982,76.3586
+"Aghanjar Mahadev, Khanyara",Nurpur,65.2,32.2114,76.3727,32.2997,75.884
+"Aghanjar Mahadev, Khanyara",Palampur,30.3,32.2114,76.3727,32.1093,76.5367
+"Aghanjar Mahadev, Khanyara",Pathankot Cantt station,94.1,32.2114,76.3727,32.2594,75.6365
+"Aghanjar Mahadev, Khanyara",Pathankot Junction,90.7,32.2114,76.3727,32.2722,75.6478
+"Aghanjar Mahadev, Khanyara",Pong lake at Nagrota Surian,63.8,32.2114,76.3727,32.0507,76.0888
+"Aghanjar Mahadev, Khanyara",Prashar Lake,166.7,32.2114,76.3727,31.7545,77.1016
+"Aghanjar Mahadev, Khanyara",Rohtang Pass,284,32.2114,76.3727,32.371,77.2463
+"Aghanjar Mahadev, Khanyara",Sangla,379.2,32.2114,76.3727,31.4282,78.2618
+"Aghanjar Mahadev, Khanyara",Sarahan,325,32.2114,76.3727,31.5093,77.793
+"Aghanjar Mahadev, Khanyara",Sherabling monastery,54.4,32.2114,76.3727,32.0517,76.6893
+"Aghanjar Mahadev, Khanyara",Shimla,227.6,32.2114,76.3727,31.104,77.1708
+"Aghanjar Mahadev, Khanyara",Sissu,261,32.2114,76.3727,32.4689,77.1323
+"Aghanjar Mahadev, Khanyara",Solang,235.3,32.2114,76.3727,32.3161,77.1566
+"Aghanjar Mahadev, Khanyara",Tabo,530.6,32.2114,76.3727,32.094,78.3837
+"Aghanjar Mahadev, Khanyara",Tashi Jong,44,32.2114,76.3727,32.0742,76.6247
+"Aghanjar Mahadev, Khanyara",Tsuglagkhang (Dalai Lama Temple),10.7,32.2114,76.3727,32.2324,76.3244
+"Aghanjar Mahadev, Khanyara",Una,111,32.2114,76.3727,31.5835,76.2351
+Amb Andaura station,Andretta,106,31.6704,76.1104,32.0399,76.5698
+Amb Andaura station,Atal Tunnel (south portal),301.4,31.6704,76.1104,32.3635,77.1331
+Amb Andaura station,Aut,208,31.6704,76.1104,31.7427,77.2084
+Amb Andaura station,Baba Balak Nath,79.5,31.6704,76.1104,31.4554,76.543
+Amb Andaura station,Baglamukhi temple,53.1,31.6704,76.1104,31.9681,76.205
+Amb Andaura station,Baijnath temple,119.3,31.6704,76.1104,32.0509,76.6456
+Amb Andaura station,Banjar,227.6,31.6704,76.1104,31.6372,77.3451
+Amb Andaura station,Barot,201.8,31.6704,76.1104,32.0377,76.8452
+Amb Andaura station,Barshaini,275.5,31.6704,76.1104,32.001,77.4402
+Amb Andaura station,Batal,373,31.6704,76.1104,32.3586,77.6201
+Amb Andaura station,Bathu ki Ladi,91.9,31.6704,76.1104,32.0472,76.0038
+Amb Andaura station,Bhagsu,93.5,31.6704,76.1104,32.2475,76.3383
+Amb Andaura station,Bharmour,256.4,31.6704,76.1104,32.4417,76.5365
+Amb Andaura station,Bhuntar,228.8,31.6704,76.1104,31.8875,77.1436
+Amb Andaura station,Billing take-off,145.3,31.6704,76.1104,32.0584,76.7446
+Amb Andaura station,Bir,131.9,31.6704,76.1104,32.0445,76.7255
+Amb Andaura station,Brajeshwari Devi temple,69.5,31.6704,76.1104,32.1019,76.27
+Amb Andaura station,Chamba,196.5,31.6704,76.1104,32.5565,76.125
+Amb Andaura station,Chamunda Devi temple,96.5,31.6704,76.1104,32.1484,76.4187
+Amb Andaura station,Chintpurni,21.2,31.6704,76.1104,31.8068,76.106
+Amb Andaura station,Chitkul,450.4,31.6704,76.1104,31.3518,78.4359
+Amb Andaura station,Dalhousie,150.3,31.6704,76.1104,32.5436,75.9448
+Amb Andaura station,Dharamkot,92.7,31.6704,76.1104,32.2455,76.326
+Amb Andaura station,Dharamshala,87.6,31.6704,76.1104,32.2192,76.3183
+Amb Andaura station,Gaggal Airport (DHM),80,31.6704,76.1104,32.1647,76.2623
+Amb Andaura station,Galu Devi temple (Triund trailhead),95.2,31.6704,76.1104,32.2546,76.3259
+Amb Andaura station,Gushaini,234.6,31.6704,76.1104,31.6373,77.4276
+Amb Andaura station,Jalori Pass,247.6,31.6704,76.1104,31.5372,77.3729
+Amb Andaura station,Jayanti Mata temple,70.8,31.6704,76.1104,32.094,76.2472
+Amb Andaura station,Jibhi,234.6,31.6704,76.1104,31.5923,77.3526
+Amb Andaura station,Joginder Nagar,164.4,31.6704,76.1104,31.9902,76.793
+Amb Andaura station,Jwalamukhi temple,48.3,31.6704,76.1104,31.8754,76.3245
+Amb Andaura station,Kalpa,438.4,31.6704,76.1104,31.5332,78.2498
+Amb Andaura station,Kangra Fort,67.3,31.6704,76.1104,32.0884,76.2562
+Amb Andaura station,Kangra town,69.3,31.6704,76.1104,32.1032,76.2724
+Amb Andaura station,Kasol,259.4,31.6704,76.1104,32.0104,77.3166
+Amb Andaura station,Kaza,624.3,31.6704,76.1104,32.2244,78.0723
+Amb Andaura station,Key Monastery,639.5,31.6704,76.1104,32.2973,78.0119
+Amb Andaura station,Keylong,347,31.6704,76.1104,32.5718,77.0282
+Amb Andaura station,Khajjiar,178.5,31.6704,76.1104,32.5486,76.0597
+Amb Andaura station,Kullu,237.7,31.6704,76.1104,31.9566,77.1085
+Amb Andaura station,Losar,401.5,31.6704,76.1104,32.4382,77.7501
+Amb Andaura station,Manali,278.3,31.6704,76.1104,32.2455,77.1873
+Amb Andaura station,Mandi,173.4,31.6704,76.1104,31.7085,76.9294
+Amb Andaura station,Manikaran,263,31.6704,76.1104,32.0273,77.3464
+Amb Andaura station,Masroor rock-cut temples,69.8,31.6704,76.1104,32.0728,76.1373
+Amb Andaura station,McLeodganj,91.5,31.6704,76.1104,32.2353,76.3262
+Amb Andaura station,Naddi,95.3,31.6704,76.1104,32.2496,76.3078
+Amb Andaura station,Nagrota Bagwan,86.6,31.6704,76.1104,32.0958,76.3792
+Amb Andaura station,Naina Devi,94.7,31.6704,76.1104,31.3082,76.5362
+Amb Andaura station,Nako,516.1,31.6704,76.1104,31.8814,78.6271
+Amb Andaura station,Nandrool,72.3,31.6704,76.1104,32.0836,76.2405
+Amb Andaura station,Narkanda,288.5,31.6704,76.1104,31.2548,77.4613
+Amb Andaura station,Norbulingka Institute,87.5,31.6704,76.1104,32.1982,76.3586
+Amb Andaura station,Nurpur,98.6,31.6704,76.1104,32.2997,75.884
+Amb Andaura station,Palampur,104.2,31.6704,76.1104,32.1093,76.5367
+Amb Andaura station,Pathankot Cantt station,98.7,31.6704,76.1104,32.2594,75.6365
+Amb Andaura station,Pathankot Junction,98.5,31.6704,76.1104,32.2722,75.6478
+Amb Andaura station,Pong lake at Nagrota Surian,68.8,31.6704,76.1104,32.0507,76.0888
+Amb Andaura station,Prashar Lake,221.2,31.6704,76.1104,31.7545,77.1016
+Amb Andaura station,Rohtang Pass,338.5,31.6704,76.1104,32.371,77.2463
+Amb Andaura station,Sangla,426.7,31.6704,76.1104,31.4282,78.2618
+Amb Andaura station,Sarahan,372.5,31.6704,76.1104,31.5093,77.793
+Amb Andaura station,Sherabling monastery,127,31.6704,76.1104,32.0517,76.6893
+Amb Andaura station,Shimla,229.6,31.6704,76.1104,31.104,77.1708
+Amb Andaura station,Sissu,315.4,31.6704,76.1104,32.4689,77.1323
+Amb Andaura station,Solang,289.7,31.6704,76.1104,32.3161,77.1566
+Amb Andaura station,Tabo,578.1,31.6704,76.1104,32.094,78.3837
+Amb Andaura station,Tashi Jong,116.6,31.6704,76.1104,32.0742,76.6247
+Amb Andaura station,Tsuglagkhang (Dalai Lama Temple),91.2,31.6704,76.1104,32.2324,76.3244
+Amb Andaura station,Una,24.9,31.6704,76.1104,31.5835,76.2351
+Amritsar,Baba Balak Nath,274.3,31.62,74.8765,31.4554,76.543
+Amritsar,Baglamukhi temple,190.8,31.62,74.8765,31.9681,76.205
+Amritsar,Baijnath temple,258.5,31.62,74.8765,32.0509,76.6456
+Amritsar,Bir,269.9,31.62,74.8765,32.0445,76.7255
+Amritsar,Chamba,236.3,31.62,74.8765,32.5565,76.125
+Amritsar,Chamunda Devi temple,209.6,31.62,74.8765,32.1484,76.4187
+Amritsar,Chintpurni,153.8,31.62,74.8765,31.8068,76.106
+Amritsar,Dalhousie,198.6,31.62,74.8765,32.5387,75.971
+Amritsar,Dharamshala,201.2,31.62,74.8765,32.2192,76.3183
+Amritsar,Jwalamukhi temple,187.4,31.62,74.8765,31.8754,76.3245
+Amritsar,Kangra town,197.3,31.62,74.8765,32.1032,76.2724
+Amritsar,Khajjiar,217.9,31.62,74.8765,32.5486,76.0597
+Amritsar,Manali,395.3,31.62,74.8765,32.2455,77.1873
+Amritsar,McLeodganj,205.4,31.62,74.8765,32.2353,76.3262
+Amritsar,Naina Devi,210.1,31.62,74.8765,31.3082,76.5362
+Amritsar,Palampur,226.1,31.62,74.8765,32.1093,76.5367
+Amritsar,Shimla,342.1,31.62,74.8765,31.104,77.1708
+Andretta,Atal Tunnel (south portal),211.7,32.0399,76.5698,32.3635,77.1331
+Andretta,Aut,125.4,32.0399,76.5698,31.7427,77.2084
+Andretta,Baglamukhi temple,71.1,32.0399,76.5698,31.9681,76.205
+Andretta,Baijnath temple,10.4,32.0399,76.5698,32.0509,76.6456
+Andretta,Banjar,144.9,32.0399,76.5698,31.6372,77.3451
+Andretta,Barot,69.1,32.0399,76.5698,32.0377,76.8452
+Andretta,Barshaini,185.8,32.0399,76.5698,32.001,77.4402
+Andretta,Batal,283.3,32.0399,76.5698,32.3586,77.6201
+Andretta,Bathu ki Ladi,96.3,32.0399,76.5698,32.0472,76.0038
+Andretta,Bharmour,248.2,32.0399,76.5698,32.4417,76.5365
+Andretta,Bhuntar,139.1,32.0399,76.5698,31.8875,77.1436
+Andretta,Bir,23,32.0399,76.5698,32.0445,76.7255
+Andretta,Brajeshwari Devi temple,41.3,32.0399,76.5698,32.1019,76.27
+Andretta,Chamba,188.3,32.0399,76.5698,32.5565,76.125
+Andretta,Chamunda Devi temple,29.7,32.0399,76.5698,32.1484,76.4187
+Andretta,Dalhousie,142.1,32.0399,76.5698,32.5436,75.9448
+Andretta,Dharamkot,55.8,32.0399,76.5698,32.2455,76.326
+Andretta,Dharamshala,50.6,32.0399,76.5698,32.2192,76.3183
+Andretta,Gaggal Airport (DHM),45,32.0399,76.5698,32.1647,76.2623
+Andretta,Galu Devi temple (Triund trailhead),58.3,32.0399,76.5698,32.2546,76.3259
+Andretta,Gushaini,151.9,32.0399,76.5698,31.6373,77.4276
+Andretta,Jalori Pass,164.9,32.0399,76.5698,31.5372,77.3729
+Andretta,Jayanti Mata temple,47,32.0399,76.5698,32.094,76.2472
+Andretta,Jibhi,151.9,32.0399,76.5698,31.5923,77.3526
+Andretta,Joginder Nagar,31.7,32.0399,76.5698,31.9902,76.793
+Andretta,Jwalamukhi temple,63.2,32.0399,76.5698,31.8754,76.3245
+Andretta,Kalpa,355.7,32.0399,76.5698,31.5332,78.2498
+Andretta,Kangra Fort,44.9,32.0399,76.5698,32.0884,76.2562
+Andretta,Kangra town,41.2,32.0399,76.5698,32.1032,76.2724
+Andretta,Kasol,169.7,32.0399,76.5698,32.0104,77.3166
+Andretta,Kaza,541.6,32.0399,76.5698,32.2244,78.0723
+Andretta,Key Monastery,556.9,32.0399,76.5698,32.2973,78.0119
+Andretta,Keylong,257.3,32.0399,76.5698,32.5718,77.0282
+Andretta,Kullu,148,32.0399,76.5698,31.9566,77.1085
+Andretta,Losar,311.8,32.0399,76.5698,32.4382,77.7501
+Andretta,Manali,188.6,32.0399,76.5698,32.2455,77.1873
+Andretta,Mandi,86.1,32.0399,76.5698,31.7085,76.9294
+Andretta,Manikaran,173.3,32.0399,76.5698,32.0273,77.3464
+Andretta,Masroor rock-cut temples,84,32.0399,76.5698,32.0728,76.1373
+Andretta,McLeodganj,54.8,32.0399,76.5698,32.2353,76.3262
+Andretta,Nako,433.5,32.0399,76.5698,31.8814,78.6271
+Andretta,Nandrool,48.5,32.0399,76.5698,32.0836,76.2405
+Andretta,Narkanda,239,32.0399,76.5698,31.2548,77.4613
+Andretta,Nurpur,94.4,32.0399,76.5698,32.2997,75.884
+Andretta,Palampur,12,32.0399,76.5698,32.1093,76.5367
+Andretta,Pathankot Cantt station,123.3,32.0399,76.5698,32.2594,75.6365
+Andretta,Pathankot Junction,119.9,32.0399,76.5698,32.2722,75.6478
+Andretta,Prashar Lake,131.5,32.0399,76.5698,31.7545,77.1016
+Andretta,Rohtang Pass,248.8,32.0399,76.5698,32.371,77.2463
+Andretta,Sangla,344,32.0399,76.5698,31.4282,78.2618
+Andretta,Sarahan,289.8,32.0399,76.5698,31.5093,77.793
+Andretta,Shimla,202.9,32.0399,76.5698,31.104,77.1708
+Andretta,Sissu,225.7,32.0399,76.5698,32.4689,77.1323
+Andretta,Solang,200,32.0399,76.5698,32.3161,77.1566
+Andretta,Tabo,495.5,32.0399,76.5698,32.094,78.3837
+Atal Tunnel,Dharamshala,259.3,32.4019,77.1485,32.2192,76.3183
+Atal Tunnel,Kangra town,256.4,32.4019,77.1485,32.1032,76.2724
+Atal Tunnel,Manali,28.6,32.4019,77.1485,32.2455,77.1873
+Atal Tunnel,Palampur,222.8,32.4019,77.1485,32.1093,76.5367
+Atal Tunnel (south portal),Aut,90.4,32.3635,77.1331,31.7427,77.2084
+Atal Tunnel (south portal),Baglamukhi temple,274.2,32.3635,77.1331,31.9681,76.205
+Atal Tunnel (south portal),Baijnath temple,201.2,32.3635,77.1331,32.0509,76.6456
+Atal Tunnel (south portal),Banjar,113.9,32.3635,77.1331,31.6372,77.3451
+Atal Tunnel (south portal),Barot,169.1,32.3635,77.1331,32.0377,76.8452
+Atal Tunnel (south portal),Barshaini,115,32.3635,77.1331,32.001,77.4402
+Atal Tunnel (south portal),Batal,71.7,32.3635,77.1331,32.3586,77.6201
+Atal Tunnel (south portal),Bathu ki Ladi,389.1,32.3635,77.1331,32.0472,76.0038
+Atal Tunnel (south portal),Bhagsu,260.3,32.3635,77.1331,32.2475,76.3383
+Atal Tunnel (south portal),Bharmour,553.6,32.3635,77.1331,32.4417,76.5365
+Atal Tunnel (south portal),Bhuntar,72.2,32.3635,77.1331,31.8875,77.1436
+Atal Tunnel (south portal),Billing take-off,207.6,32.3635,77.1331,32.0584,76.7446
+Atal Tunnel (south portal),Bir,194.1,32.3635,77.1331,32.0445,76.7255
+Atal Tunnel (south portal),Brajeshwari Devi temple,251.6,32.3635,77.1331,32.1019,76.27
+Atal Tunnel (south portal),Chamba,493.8,32.3635,77.1331,32.5565,76.125
+Atal Tunnel (south portal),Chamunda Devi temple,236.3,32.3635,77.1331,32.1484,76.4187
+Atal Tunnel (south portal),Chitkul,336.8,32.3635,77.1331,31.3518,78.4359
+Atal Tunnel (south portal),Dalhousie,447.6,32.3635,77.1331,32.5436,75.9448
+Atal Tunnel (south portal),Dharamkot,259.5,32.3635,77.1331,32.2455,76.326
+Atal Tunnel (south portal),Dharamshala,254.4,32.3635,77.1331,32.2192,76.3183
+Atal Tunnel (south portal),Gaggal Airport (DHM),255.2,32.3635,77.1331,32.1647,76.2623
+Atal Tunnel (south portal),Galu Devi temple (Triund trailhead),262,32.3635,77.1331,32.2546,76.3259
+Atal Tunnel (south portal),Gushaini,121,32.3635,77.1331,31.6373,77.4276
+Atal Tunnel (south portal),Jalori Pass,134,32.3635,77.1331,31.5372,77.3729
+Atal Tunnel (south portal),Jayanti Mata temple,256,32.3635,77.1331,32.094,76.2472
+Atal Tunnel (south portal),Jibhi,120.9,32.3635,77.1331,31.5923,77.3526
+Atal Tunnel (south portal),Joginder Nagar,180.2,32.3635,77.1331,31.9902,76.793
+Atal Tunnel (south portal),Jwalamukhi temple,252.1,32.3635,77.1331,31.8754,76.3245
+Atal Tunnel (south portal),Kalpa,324.8,32.3635,77.1331,31.5332,78.2498
+Atal Tunnel (south portal),Kangra Fort,255.1,32.3635,77.1331,32.0884,76.2562
+Atal Tunnel (south portal),Kangra town,251.4,32.3635,77.1331,32.1032,76.2724
+Atal Tunnel (south portal),Kasol,98.8,32.3635,77.1331,32.0104,77.3166
+Atal Tunnel (south portal),Kaza,158.8,32.3635,77.1331,32.2244,78.0723
+Atal Tunnel (south portal),Key Monastery,146.4,32.3635,77.1331,32.2973,78.0119
+Atal Tunnel (south portal),Keylong,45.7,32.3635,77.1331,32.5718,77.0282
+Atal Tunnel (south portal),Khajjiar,475.7,32.3635,77.1331,32.5486,76.0597
+Atal Tunnel (south portal),Kullu,63.9,32.3635,77.1331,31.9566,77.1085
+Atal Tunnel (south portal),Losar,100.1,32.3635,77.1331,32.4382,77.7501
+Atal Tunnel (south portal),Manali,23.8,32.3635,77.1331,32.2455,77.1873
+Atal Tunnel (south portal),Mandi,129.1,32.3635,77.1331,31.7085,76.9294
+Atal Tunnel (south portal),Manikaran,102.4,32.3635,77.1331,32.0273,77.3464
+Atal Tunnel (south portal),Masroor rock-cut temples,296,32.3635,77.1331,32.0728,76.1373
+Atal Tunnel (south portal),McLeodganj,258.5,32.3635,77.1331,32.2353,76.3262
+Atal Tunnel (south portal),Naddi,262.1,32.3635,77.1331,32.2496,76.3078
+Atal Tunnel (south portal),Nagrota Bagwan,240.1,32.3635,77.1331,32.0958,76.3792
+Atal Tunnel (south portal),Nako,402.5,32.3635,77.1331,31.8814,78.6271
+Atal Tunnel (south portal),Nandrool,257.5,32.3635,77.1331,32.0836,76.2405
+Atal Tunnel (south portal),Narkanda,208.1,32.3635,77.1331,31.2548,77.4613
+Atal Tunnel (south portal),Norbulingka Institute,248.2,32.3635,77.1331,32.1982,76.3586
+Atal Tunnel (south portal),Nurpur,395.9,32.3635,77.1331,32.2997,75.884
+Atal Tunnel (south portal),Palampur,217.6,32.3635,77.1331,32.1093,76.5367
+Atal Tunnel (south portal),Pathankot Cantt station,410.9,32.3635,77.1331,32.2594,75.6365
+Atal Tunnel (south portal),Pathankot Junction,410.8,32.3635,77.1331,32.2722,75.6478
+Atal Tunnel (south portal),Pong lake at Nagrota Surian,295.1,32.3635,77.1331,32.0507,76.0888
+Atal Tunnel (south portal),Prashar Lake,126.4,32.3635,77.1331,31.7545,77.1016
+Atal Tunnel (south portal),Rohtang Pass,37.1,32.3635,77.1331,32.371,77.2463
+Atal Tunnel (south portal),Sangla,313.1,32.3635,77.1331,31.4282,78.2618
+Atal Tunnel (south portal),Sarahan,258.9,32.3635,77.1331,31.5093,77.793
+Atal Tunnel (south portal),Sherabling monastery,199.6,32.3635,77.1331,32.0517,76.6893
+Atal Tunnel (south portal),Shimla,257.3,32.3635,77.1331,31.104,77.1708
+Atal Tunnel (south portal),Sissu,14,32.3635,77.1331,32.4689,77.1323
+Atal Tunnel (south portal),Solang,11.9,32.3635,77.1331,32.3161,77.1566
+Atal Tunnel (south portal),Tabo,205.9,32.3635,77.1331,32.094,78.3837
+Atal Tunnel (south portal),Tashi Jong,206.4,32.3635,77.1331,32.0742,76.6247
+Atal Tunnel (south portal),Tsuglagkhang (Dalai Lama Temple),258.3,32.3635,77.1331,32.2324,76.3244
+Atal Tunnel (south portal),Una,283,32.3635,77.1331,31.5835,76.2351
+Aut,Baglamukhi temple,179.1,31.7427,77.2084,31.9681,76.205
+Aut,Baijnath temple,114.9,31.7427,77.2084,32.0509,76.6456
+Aut,Banjar,25.5,31.7427,77.2084,31.6372,77.3451
+Aut,Barot,105.6,31.7427,77.2084,32.0377,76.8452
+Aut,Barshaini,64.3,31.7427,77.2084,32.001,77.4402
+Aut,Batal,162,31.7427,77.2084,32.3586,77.6201
+Aut,Bathu ki Ladi,295.8,31.7427,77.2084,32.0472,76.0038
+Aut,Bhagsu,174,31.7427,77.2084,32.2475,76.3383
+Aut,Bharmour,460.3,31.7427,77.2084,32.4417,76.5365
+Aut,Bhuntar,19.8,31.7427,77.2084,31.8875,77.1436
+Aut,Billing take-off,121.3,31.7427,77.2084,32.0584,76.7446
+Aut,Bir,107.8,31.7427,77.2084,32.0445,76.7255
+Aut,Brajeshwari Devi temple,165.2,31.7427,77.2084,32.1019,76.27
+Aut,Chamba,400.4,31.7427,77.2084,32.5565,76.125
+Aut,Chamunda Devi temple,149.9,31.7427,77.2084,32.1484,76.4187
+Aut,Chitkul,248.4,31.7427,77.2084,31.3518,78.4359
+Aut,Dalhousie,354.2,31.7427,77.2084,32.5436,75.9448
+Aut,Dharamkot,173.3,31.7427,77.2084,32.2455,76.326
+Aut,Dharamshala,168.1,31.7427,77.2084,32.2192,76.3183
+Aut,Gaggal Airport (DHM),168.9,31.7427,77.2084,32.1647,76.2623
+Aut,Galu Devi temple (Triund trailhead),175.8,31.7427,77.2084,32.2546,76.3259
+Aut,Gushaini,32.6,31.7427,77.2084,31.6373,77.4276
+Aut,Jalori Pass,45.5,31.7427,77.2084,31.5372,77.3729
+Aut,Jayanti Mata temple,169.7,31.7427,77.2084,32.094,76.2472
+Aut,Jibhi,32.5,31.7427,77.2084,31.5923,77.3526
+Aut,Joginder Nagar,93.9,31.7427,77.2084,31.9902,76.793
+Aut,Jwalamukhi temple,157,31.7427,77.2084,31.8754,76.3245
+Aut,Kalpa,236.4,31.7427,77.2084,31.5332,78.2498
+Aut,Kangra Fort,168.8,31.7427,77.2084,32.0884,76.2562
+Aut,Kangra town,165.1,31.7427,77.2084,32.1032,76.2724
+Aut,Kasol,48.2,31.7427,77.2084,32.0104,77.3166
+Aut,Kaza,422.3,31.7427,77.2084,32.2244,78.0723
+Aut,Key Monastery,437.5,31.7427,77.2084,32.2973,78.0119
+Aut,Keylong,136,31.7427,77.2084,32.5718,77.0282
+Aut,Khajjiar,382.4,31.7427,77.2084,32.5486,76.0597
+Aut,Kullu,28.6,31.7427,77.2084,31.9566,77.1085
+Aut,Losar,190.5,31.7427,77.2084,32.4382,77.7501
+Aut,Manali,67.3,31.7427,77.2084,32.2455,77.1873
+Aut,Mandi,40.8,31.7427,77.2084,31.7085,76.9294
+Aut,Manikaran,51.8,31.7427,77.2084,32.0273,77.3464
+Aut,Masroor rock-cut temples,200.8,31.7427,77.2084,32.0728,76.1373
+Aut,McLeodganj,172,31.7427,77.2084,32.2353,76.3262
+Aut,Naddi,175.8,31.7427,77.2084,32.2496,76.3078
+Aut,Nagrota Bagwan,153.8,31.7427,77.2084,32.0958,76.3792
+Aut,Nako,314.1,31.7427,77.2084,31.8814,78.6271
+Aut,Nandrool,171.2,31.7427,77.2084,32.0836,76.2405
+Aut,Narkanda,119.7,31.7427,77.2084,31.2548,77.4613
+Aut,Norbulingka Institute,161.8,31.7427,77.2084,32.1982,76.3586
+Aut,Nurpur,302.6,31.7427,77.2084,32.2997,75.884
+Aut,Palampur,131.4,31.7427,77.2084,32.1093,76.5367
+Aut,Pathankot Cantt station,317.6,31.7427,77.2084,32.2594,75.6365
+Aut,Pathankot Junction,317.4,31.7427,77.2084,32.2722,75.6478
+Aut,Pong lake at Nagrota Surian,199.9,31.7427,77.2084,32.0507,76.0888
+Aut,Prashar Lake,62.9,31.7427,77.2084,31.7545,77.1016
+Aut,Rohtang Pass,127.5,31.7427,77.2084,32.371,77.2463
+Aut,Sangla,224.7,31.7427,77.2084,31.4282,78.2618
+Aut,Sarahan,170.4,31.7427,77.2084,31.5093,77.793
+Aut,Sherabling monastery,113.3,31.7427,77.2084,32.0517,76.6893
+Aut,Shimla,164,31.7427,77.2084,31.104,77.1708
+Aut,Sissu,104.4,31.7427,77.2084,32.4689,77.1323
+Aut,Solang,78.7,31.7427,77.2084,32.3161,77.1566
+Aut,Tabo,376.1,31.7427,77.2084,32.094,78.3837
+Aut,Tashi Jong,120.1,31.7427,77.2084,32.0742,76.6247
+Aut,Tsuglagkhang (Dalai Lama Temple),171.7,31.7427,77.2084,32.2324,76.3244
+Aut,Una,189.7,31.7427,77.2084,31.5835,76.2351
+Baba Balak Nath,Baglamukhi temple,99.3,31.4554,76.543,31.9681,76.205
+Baba Balak Nath,Baijnath temple,112.6,31.4554,76.543,32.0509,76.6456
+Baba Balak Nath,Chamunda Devi temple,112.2,31.4554,76.543,32.1484,76.4187
+Baba Balak Nath,Chandigarh,149.7,31.4554,76.543,30.741,76.7821
+Baba Balak Nath,Chintpurni,96.1,31.4554,76.543,31.8068,76.106
+Baba Balak Nath,Delhi,412.2,31.4554,76.543,28.6315,77.2167
+Baba Balak Nath,Dharamshala,125.8,31.4554,76.543,32.2192,76.3183
+Baba Balak Nath,Gaggal Airport (DHM),118,31.4554,76.543,32.1647,76.2623
+Baba Balak Nath,Jalandhar,191.7,31.4554,76.543,31.3256,75.5792
+Baba Balak Nath,Jwalamukhi temple,73.4,31.4554,76.543,31.8754,76.3245
+Baba Balak Nath,Kangra town,107.1,31.4554,76.543,32.1032,76.2724
+Baba Balak Nath,Katra,320.8,31.4554,76.543,32.9916,74.9318
+Baba Balak Nath,Ludhiana,179.6,31.4554,76.543,30.9122,75.8478
+Baba Balak Nath,McLeodganj,130.7,31.4554,76.543,32.2353,76.3262
+Baba Balak Nath,Naina Devi,92.9,31.4554,76.543,31.3082,76.5362
+Baba Balak Nath,Palampur,106.4,31.4554,76.543,32.1093,76.5367
+Baba Balak Nath,Pathankot Cantt station,175.3,31.4554,76.543,32.2594,75.6365
+Baba Balak Nath,Una,123.7,31.4554,76.543,31.4685,76.2708
+Baglamukhi temple,Baijnath temple,80.1,31.9681,76.205,32.0509,76.6456
+Baglamukhi temple,Banjar,198.6,31.9681,76.205,31.6372,77.3451
+Baglamukhi temple,Barot,138.8,31.9681,76.205,32.0377,76.8452
+Baglamukhi temple,Barshaini,248.2,31.9681,76.205,32.001,77.4402
+Baglamukhi temple,Batal,345.9,31.9681,76.205,32.3586,77.6201
+Baglamukhi temple,Bathu ki Ladi,60.8,31.9681,76.205,32.0472,76.0038
+Baglamukhi temple,Bhagsu,47.2,31.9681,76.205,32.2475,76.3383
+Baglamukhi temple,Bharmour,227,31.9681,76.205,32.4417,76.5365
+Baglamukhi temple,Bhuntar,200.1,31.9681,76.205,31.8875,77.1436
+Baglamukhi temple,Billing take-off,106.1,31.9681,76.205,32.0584,76.7446
+Baglamukhi temple,Bir,92.7,31.9681,76.205,32.0445,76.7255
+Baglamukhi temple,Brajeshwari Devi temple,23.2,31.9681,76.205,32.1019,76.27
+Baglamukhi temple,Chamba,167.1,31.9681,76.205,32.5565,76.125
+Baglamukhi temple,Chamunda Devi temple,50.3,31.9681,76.205,32.1484,76.4187
+Baglamukhi temple,Chandigarh,205.3,31.9681,76.205,30.741,76.7821
+Baglamukhi temple,Chintpurni,34.9,31.9681,76.205,31.8068,76.106
+Baglamukhi temple,Chitkul,421.4,31.9681,76.205,31.3518,78.4359
+Baglamukhi temple,Dalhousie,120.9,31.9681,76.205,32.5436,75.9448
+Baglamukhi temple,Dehra,15.9,31.9681,76.205,31.8787,76.2258
+Baglamukhi temple,Delhi,467.8,31.9681,76.205,28.6315,77.2167
+Baglamukhi temple,Dharamkot,46.5,31.9681,76.205,32.2455,76.326
+Baglamukhi temple,Dharamshala,41.3,31.9681,76.205,32.2192,76.3183
+Baglamukhi temple,Gaggal Airport (DHM),33.8,31.9681,76.205,32.1647,76.2623
+Baglamukhi temple,Galu Devi temple (Triund trailhead),49,31.9681,76.205,32.2546,76.3259
+Baglamukhi temple,Gushaini,205.6,31.9681,76.205,31.6373,77.4276
+Baglamukhi temple,Jalandhar,123.1,31.9681,76.205,31.3256,75.5792
+Baglamukhi temple,Jalori Pass,218.6,31.9681,76.205,31.5372,77.3729
+Baglamukhi temple,Jawali,48,31.9681,76.205,32.1522,76.0185
+Baglamukhi temple,Jayanti Mata temple,24.6,31.9681,76.205,32.094,76.2472
+Baglamukhi temple,Jibhi,205.6,31.9681,76.205,31.5923,77.3526
+Baglamukhi temple,Joginder Nagar,101.4,31.9681,76.205,31.9902,76.793
+Baglamukhi temple,Jwalamukhi temple,24.1,31.9681,76.205,31.8754,76.3245
+Baglamukhi temple,Kalpa,409.4,31.9681,76.205,31.5332,78.2498
+Baglamukhi temple,Kangra Fort,21,31.9681,76.205,32.0884,76.2562
+Baglamukhi temple,Kangra town,23.1,31.9681,76.205,32.1032,76.2724
+Baglamukhi temple,Kasol,232.1,31.9681,76.205,32.0104,77.3166
+Baglamukhi temple,Katra,239.6,31.9681,76.205,32.9916,74.9318
+Baglamukhi temple,Kaza,595.3,31.9681,76.205,32.2244,78.0723
+Baglamukhi temple,Key Monastery,610.5,31.9681,76.205,32.2973,78.0119
+Baglamukhi temple,Keylong,319.9,31.9681,76.205,32.5718,77.0282
+Baglamukhi temple,Khajjiar,149.1,31.9681,76.205,32.5486,76.0597
+Baglamukhi temple,Kullu,209,31.9681,76.205,31.9566,77.1085
+Baglamukhi temple,Losar,374.4,31.9681,76.205,32.4382,77.7501
+Baglamukhi temple,Ludhiana,175.3,31.9681,76.205,30.9122,75.8478
+Baglamukhi temple,Manali,251.1,31.9681,76.205,32.2455,77.1873
+Baglamukhi temple,Mandi,144.3,31.9681,76.205,31.7085,76.9294
+Baglamukhi temple,Manikaran,235.7,31.9681,76.205,32.0273,77.3464
+Baglamukhi temple,Masroor rock-cut temples,28.6,31.9681,76.205,32.0728,76.1373
+Baglamukhi temple,McLeodganj,45.5,31.9681,76.205,32.2353,76.3262
+Baglamukhi temple,Naddi,49,31.9681,76.205,32.2496,76.3078
+Baglamukhi temple,Nagrota Bagwan,40.3,31.9681,76.205,32.0958,76.3792
+Baglamukhi temple,Naina Devi,142.5,31.9681,76.205,31.3082,76.5362
+Baglamukhi temple,Nako,487.2,31.9681,76.205,31.8814,78.6271
+Baglamukhi temple,Nandrool,26.1,31.9681,76.205,32.0836,76.2405
+Baglamukhi temple,Narkanda,337.6,31.9681,76.205,31.2548,77.4613
+Baglamukhi temple,Norbulingka Institute,41.2,31.9681,76.205,32.1982,76.3586
+Baglamukhi temple,Nurpur,79.4,31.9681,76.205,32.2997,75.884
+Baglamukhi temple,Palampur,63.9,31.9681,76.205,32.1093,76.5367
+Baglamukhi temple,Pathankot Cantt station,99.4,31.9681,76.205,32.2594,75.6365
+Baglamukhi temple,Pathankot Junction,95.9,31.9681,76.205,32.2722,75.6478
+Baglamukhi temple,Pong lake at Nagrota Surian,27.7,31.9681,76.205,32.0507,76.0888
+Baglamukhi temple,Prashar Lake,192.6,31.9681,76.205,31.7545,77.1016
+Baglamukhi temple,Rohtang Pass,311.3,31.9681,76.205,32.371,77.2463
+Baglamukhi temple,Sangla,397.7,31.9681,76.205,31.4282,78.2618
+Baglamukhi temple,Sarahan,343.5,31.9681,76.205,31.5093,77.793
+Baglamukhi temple,Sherabling monastery,87.7,31.9681,76.205,32.0517,76.6893
+Baglamukhi temple,Shimla,278.6,31.9681,76.205,31.104,77.1708
+Baglamukhi temple,Sissu,288.3,31.9681,76.205,32.4689,77.1323
+Baglamukhi temple,Solang,262.6,31.9681,76.205,32.3161,77.1566
+Baglamukhi temple,Tabo,549.2,31.9681,76.205,32.094,78.3837
+Baglamukhi temple,Tashi Jong,77.3,31.9681,76.205,32.0742,76.6247
+Baglamukhi temple,Tsuglagkhang (Dalai Lama Temple),45.2,31.9681,76.205,32.2324,76.3244
+Baglamukhi temple,Una,73.9,31.9681,76.205,31.5835,76.2351
+Baglamukhi temple,Una,83.3,31.9681,76.205,31.4685,76.2708
+Baijnath temple,Banjar,134.4,32.0509,76.6456,31.6372,77.3451
+Baijnath temple,Barot,58.7,32.0509,76.6456,32.0377,76.8452
+Baijnath temple,Barshaini,175.4,32.0509,76.6456,32.001,77.4402
+Baijnath temple,Batal,272.9,32.0509,76.6456,32.3586,77.6201
+Baijnath temple,Bathu ki Ladi,105.3,32.0509,76.6456,32.0472,76.0038
+Baijnath temple,Bhagsu,59.1,32.0509,76.6456,32.2475,76.3383
+Baijnath temple,Bharmour,257.2,32.0509,76.6456,32.4417,76.5365
+Baijnath temple,Bhuntar,128.7,32.0509,76.6456,31.8875,77.1436
+Baijnath temple,Billing take-off,26,32.0509,76.6456,32.0584,76.7446
+Baijnath temple,Bir,12.5,32.0509,76.6456,32.0445,76.7255
+Baijnath temple,Brajeshwari Devi temple,50.3,32.0509,76.6456,32.1019,76.27
+Baijnath temple,Chamba,197.3,32.0509,76.6456,32.5565,76.125
+Baijnath temple,Chamunda Devi temple,35,32.0509,76.6456,32.1484,76.4187
+Baijnath temple,Chandigarh,237.7,32.0509,76.6456,30.741,76.7821
+Baijnath temple,Chintpurni,102.6,32.0509,76.6456,31.8068,76.106
+Baijnath temple,Chitkul,357.3,32.0509,76.6456,31.3518,78.4359
+Baijnath temple,Dalhousie,151.1,32.0509,76.6456,32.5436,75.9448
+Baijnath temple,Delhi,500.1,32.0509,76.6456,28.6315,77.2167
+Baijnath temple,Dharamkot,58.3,32.0509,76.6456,32.2455,76.326
+Baijnath temple,Dharamshala,53.2,32.0509,76.6456,32.2192,76.3183
+Baijnath temple,Gaggal Airport (DHM),54,32.0509,76.6456,32.1647,76.2623
+Baijnath temple,Galu Devi temple (Triund trailhead),60.8,32.0509,76.6456,32.2546,76.3259
+Baijnath temple,Gushaini,141.5,32.0509,76.6456,31.6373,77.4276
+Baijnath temple,Jalandhar,190.8,32.0509,76.6456,31.3256,75.5792
+Baijnath temple,Jalori Pass,154.4,32.0509,76.6456,31.5372,77.3729
+Baijnath temple,Jayanti Mata temple,55.9,32.0509,76.6456,32.094,76.2472
+Baijnath temple,Jibhi,141.4,32.0509,76.6456,31.5923,77.3526
+Baijnath temple,Joginder Nagar,21.3,32.0509,76.6456,31.9902,76.793
+Baijnath temple,Jwalamukhi temple,76.5,32.0509,76.6456,31.8754,76.3245
+Baijnath temple,Kalpa,345.3,32.0509,76.6456,31.5332,78.2498
+Baijnath temple,Kangra Fort,53.9,32.0509,76.6456,32.0884,76.2562
+Baijnath temple,Kangra town,50.2,32.0509,76.6456,32.1032,76.2724
+Baijnath temple,Kasol,159.3,32.0509,76.6456,32.0104,77.3166
+Baijnath temple,Katra,274,32.0509,76.6456,32.9916,74.9318
+Baijnath temple,Kaza,531.2,32.0509,76.6456,32.2244,78.0723
+Baijnath temple,Key Monastery,546.4,32.0509,76.6456,32.2973,78.0119
+Baijnath temple,Keylong,246.9,32.0509,76.6456,32.5718,77.0282
+Baijnath temple,Khajjiar,179.3,32.0509,76.6456,32.5486,76.0597
+Baijnath temple,Kullu,137.5,32.0509,76.6456,31.9566,77.1085
+Baijnath temple,Losar,301.4,32.0509,76.6456,32.4382,77.7501
+Baijnath temple,Ludhiana,267.5,32.0509,76.6456,30.9122,75.8478
+Baijnath temple,Manali,178.2,32.0509,76.6456,32.2455,77.1873
+Baijnath temple,Mandi,75.6,32.0509,76.6456,31.7085,76.9294
+Baijnath temple,Manikaran,162.8,32.0509,76.6456,32.0273,77.3464
+Baijnath temple,Masroor rock-cut temples,93,32.0509,76.6456,32.0728,76.1373
+Baijnath temple,McLeodganj,57.1,32.0509,76.6456,32.2353,76.3262
+Baijnath temple,Naddi,60.8,32.0509,76.6456,32.2496,76.3078
+Baijnath temple,Nagrota Bagwan,38.9,32.0509,76.6456,32.0958,76.3792
+Baijnath temple,Naina Devi,180.5,32.0509,76.6456,31.3082,76.5362
+Baijnath temple,Nako,423,32.0509,76.6456,31.8814,78.6271
+Baijnath temple,Nandrool,57.4,32.0509,76.6456,32.0836,76.2405
+Baijnath temple,Narkanda,228.6,32.0509,76.6456,31.2548,77.4613
+Baijnath temple,Norbulingka Institute,46.9,32.0509,76.6456,32.1982,76.3586
+Baijnath temple,Nurpur,103.4,32.0509,76.6456,32.2997,75.884
+Baijnath temple,Palampur,16.4,32.0509,76.6456,32.1093,76.5367
+Baijnath temple,Pathankot Cantt station,132.3,32.0509,76.6456,32.2594,75.6365
+Baijnath temple,Pathankot Junction,128.9,32.0509,76.6456,32.2722,75.6478
+Baijnath temple,Pong lake at Nagrota Surian,100,32.0509,76.6456,32.0507,76.0888
+Baijnath temple,Prashar Lake,121.1,32.0509,76.6456,31.7545,77.1016
+Baijnath temple,Rohtang Pass,238.3,32.0509,76.6456,32.371,77.2463
+Baijnath temple,Sangla,333.6,32.0509,76.6456,31.4282,78.2618
+Baijnath temple,Sarahan,279.4,32.0509,76.6456,31.5093,77.793
+Baijnath temple,Sherabling monastery,7.6,32.0509,76.6456,32.0517,76.6893
+Baijnath temple,Shimla,203.8,32.0509,76.6456,31.104,77.1708
+Baijnath temple,Sissu,215.3,32.0509,76.6456,32.4689,77.1323
+Baijnath temple,Solang,189.6,32.0509,76.6456,32.3161,77.1566
+Baijnath temple,Tabo,485,32.0509,76.6456,32.094,78.3837
+Baijnath temple,Tashi Jong,5.2,32.0509,76.6456,32.0742,76.6247
+Baijnath temple,Tsuglagkhang (Dalai Lama Temple),56.8,32.0509,76.6456,32.2324,76.3244
+Baijnath temple,Una,140.1,32.0509,76.6456,31.5835,76.2351
+Baijnath temple,Una,151,32.0509,76.6456,31.4685,76.2708
+Banjar,Barot,129.1,31.6372,77.3451,32.0377,76.8452
+Banjar,Barshaini,87.9,31.6372,77.3451,32.001,77.4402
+Banjar,Batal,185.6,31.6372,77.3451,32.3586,77.6201
+Banjar,Bathu ki Ladi,315.3,31.6372,77.3451,32.0472,76.0038
+Banjar,Bhagsu,193.5,31.6372,77.3451,32.2475,76.3383
+Banjar,Bharmour,479.8,31.6372,77.3451,32.4417,76.5365
+Banjar,Bhuntar,43.6,31.6372,77.3451,31.8875,77.1436
+Banjar,Billing take-off,140.8,31.6372,77.3451,32.0584,76.7446
+Banjar,Bir,127.4,31.6372,77.3451,32.0445,76.7255
+Banjar,Brajeshwari Devi temple,184.8,31.6372,77.3451,32.1019,76.27
+Banjar,Chamba,420,31.6372,77.3451,32.5565,76.125
+Banjar,Chamunda Devi temple,169.5,31.6372,77.3451,32.1484,76.4187
+Banjar,Chitkul,223.3,31.6372,77.3451,31.3518,78.4359
+Banjar,Dalhousie,373.8,31.6372,77.3451,32.5436,75.9448
+Banjar,Dharamkot,192.8,31.6372,77.3451,32.2455,76.326
+Banjar,Dharamshala,187.6,31.6372,77.3451,32.2192,76.3183
+Banjar,Gaggal Airport (DHM),188.4,31.6372,77.3451,32.1647,76.2623
+Banjar,Galu Devi temple (Triund trailhead),195.3,31.6372,77.3451,32.2546,76.3259
+Banjar,Gushaini,10.2,31.6372,77.3451,31.6373,77.4276
+Banjar,Jalori Pass,20.5,31.6372,77.3451,31.5372,77.3729
+Banjar,Jayanti Mata temple,189.2,31.6372,77.3451,32.094,76.2472
+Banjar,Jibhi,7.5,31.6372,77.3451,31.5923,77.3526
+Banjar,Joginder Nagar,113.5,31.6372,77.3451,31.9902,76.793
+Banjar,Jwalamukhi temple,176.5,31.6372,77.3451,31.8754,76.3245
+Banjar,Kalpa,211.3,31.6372,77.3451,31.5332,78.2498
+Banjar,Kangra Fort,188.4,31.6372,77.3451,32.0884,76.2562
+Banjar,Kangra town,184.6,31.6372,77.3451,32.1032,76.2724
+Banjar,Kasol,71.8,31.6372,77.3451,32.0104,77.3166
+Banjar,Kaza,397.2,31.6372,77.3451,32.2244,78.0723
+Banjar,Key Monastery,412.5,31.6372,77.3451,32.2973,78.0119
+Banjar,Keylong,159.6,31.6372,77.3451,32.5718,77.0282
+Banjar,Khajjiar,401.9,31.6372,77.3451,32.5486,76.0597
+Banjar,Kullu,53.9,31.6372,77.3451,31.9566,77.1085
+Banjar,Losar,214.1,31.6372,77.3451,32.4382,77.7501
+Banjar,Manali,90.9,31.6372,77.3451,32.2455,77.1873
+Banjar,Mandi,60.3,31.6372,77.3451,31.7085,76.9294
+Banjar,Manikaran,75.4,31.6372,77.3451,32.0273,77.3464
+Banjar,Masroor rock-cut temples,220.3,31.6372,77.3451,32.0728,76.1373
+Banjar,McLeodganj,191.5,31.6372,77.3451,32.2353,76.3262
+Banjar,Naddi,195.3,31.6372,77.3451,32.2496,76.3078
+Banjar,Nagrota Bagwan,173.3,31.6372,77.3451,32.0958,76.3792
+Banjar,Nako,289.1,31.6372,77.3451,31.8814,78.6271
+Banjar,Nandrool,190.7,31.6372,77.3451,32.0836,76.2405
+Banjar,Narkanda,94.6,31.6372,77.3451,31.2548,77.4613
+Banjar,Norbulingka Institute,181.3,31.6372,77.3451,32.1982,76.3586
+Banjar,Nurpur,322.1,31.6372,77.3451,32.2997,75.884
+Banjar,Palampur,150.9,31.6372,77.3451,32.1093,76.5367
+Banjar,Pathankot Cantt station,337.1,31.6372,77.3451,32.2594,75.6365
+Banjar,Pathankot Junction,337,31.6372,77.3451,32.2722,75.6478
+Banjar,Pong lake at Nagrota Surian,219.4,31.6372,77.3451,32.0507,76.0888
+Banjar,Prashar Lake,86.5,31.6372,77.3451,31.7545,77.1016
+Banjar,Rohtang Pass,151.1,31.6372,77.3451,32.371,77.2463
+Banjar,Sangla,199.6,31.6372,77.3451,31.4282,78.2618
+Banjar,Sarahan,145.4,31.6372,77.3451,31.5093,77.793
+Banjar,Sherabling monastery,132.8,31.6372,77.3451,32.0517,76.6893
+Banjar,Shimla,155.6,31.6372,77.3451,31.104,77.1708
+Banjar,Sissu,128,31.6372,77.3451,32.4689,77.1323
+Banjar,Solang,102.3,31.6372,77.3451,32.3161,77.1566
+Banjar,Tabo,351.1,31.6372,77.3451,32.094,78.3837
+Banjar,Tashi Jong,139.6,31.6372,77.3451,32.0742,76.6247
+Banjar,Tsuglagkhang (Dalai Lama Temple),191.2,31.6372,77.3451,32.2324,76.3244
+Banjar,Una,209.2,31.6372,77.3451,31.5835,76.2351
+Barot,Barshaini,143.3,32.0377,76.8452,32.001,77.4402
+Barot,Batal,240.7,32.0377,76.8452,32.3586,77.6201
+Barot,Bathu ki Ladi,164,32.0377,76.8452,32.0472,76.0038
+Barot,Bhagsu,117.8,32.0377,76.8452,32.2475,76.3383
+Barot,Bharmour,315.9,32.0377,76.8452,32.4417,76.5365
+Barot,Bhuntar,96.5,32.0377,76.8452,31.8875,77.1436
+Barot,Billing take-off,65.1,32.0377,76.8452,32.0584,76.7446
+Barot,Bir,51.6,32.0377,76.8452,32.0445,76.7255
+Barot,Brajeshwari Devi temple,109,32.0377,76.8452,32.1019,76.27
+Barot,Chamba,256,32.0377,76.8452,32.5565,76.125
+Barot,Chamunda Devi temple,93.7,32.0377,76.8452,32.1484,76.4187
+Barot,Chitkul,352,32.0377,76.8452,31.3518,78.4359
+Barot,Dalhousie,209.8,32.0377,76.8452,32.5436,75.9448
+Barot,Delhi,490.1,32.0377,76.8452,28.6315,77.2167
+Barot,Dharamkot,117,32.0377,76.8452,32.2455,76.326
+Barot,Dharamshala,111.9,32.0377,76.8452,32.2192,76.3183
+Barot,Gaggal Airport (DHM),112.7,32.0377,76.8452,32.1647,76.2623
+Barot,Galu Devi temple (Triund trailhead),119.5,32.0377,76.8452,32.2546,76.3259
+Barot,Gushaini,136.2,32.0377,76.8452,31.6373,77.4276
+Barot,Jalori Pass,149.1,32.0377,76.8452,31.5372,77.3729
+Barot,Jayanti Mata temple,114.6,32.0377,76.8452,32.094,76.2472
+Barot,Jibhi,136.1,32.0377,76.8452,31.5923,77.3526
+Barot,Joginder Nagar,37.7,32.0377,76.8452,31.9902,76.793
+Barot,Jwalamukhi temple,135.2,32.0377,76.8452,31.8754,76.3245
+Barot,Kalpa,340,32.0377,76.8452,31.5332,78.2498
+Barot,Kangra Fort,112.6,32.0377,76.8452,32.0884,76.2562
+Barot,Kangra town,108.9,32.0377,76.8452,32.1032,76.2724
+Barot,Kasol,127.1,32.0377,76.8452,32.0104,77.3166
+Barot,Kaza,525.9,32.0377,76.8452,32.2244,78.0723
+Barot,Key Monastery,541.1,32.0377,76.8452,32.2973,78.0119
+Barot,Keylong,214.7,32.0377,76.8452,32.5718,77.0282
+Barot,Khajjiar,238,32.0377,76.8452,32.5486,76.0597
+Barot,Kullu,105.4,32.0377,76.8452,31.9566,77.1085
+Barot,Losar,269.2,32.0377,76.8452,32.4382,77.7501
+Barot,Manali,146.1,32.0377,76.8452,32.2455,77.1873
+Barot,Mandi,65.3,32.0377,76.8452,31.7085,76.9294
+Barot,Manikaran,130.7,32.0377,76.8452,32.0273,77.3464
+Barot,Masroor rock-cut temples,151.7,32.0377,76.8452,32.0728,76.1373
+Barot,McLeodganj,115.8,32.0377,76.8452,32.2353,76.3262
+Barot,Naddi,119.6,32.0377,76.8452,32.2496,76.3078
+Barot,Nagrota Bagwan,97.6,32.0377,76.8452,32.0958,76.3792
+Barot,Nako,417.7,32.0377,76.8452,31.8814,78.6271
+Barot,Nandrool,116.2,32.0377,76.8452,32.0836,76.2405
+Barot,Narkanda,223.3,32.0377,76.8452,31.2548,77.4613
+Barot,Norbulingka Institute,105.6,32.0377,76.8452,32.1982,76.3586
+Barot,Nurpur,162.1,32.0377,76.8452,32.2997,75.884
+Barot,Palampur,75.1,32.0377,76.8452,32.1093,76.5367
+Barot,Pathankot Cantt station,191,32.0377,76.8452,32.2594,75.6365
+Barot,Pathankot Junction,187.6,32.0377,76.8452,32.2722,75.6478
+Barot,Pong lake at Nagrota Surian,158.7,32.0377,76.8452,32.0507,76.0888
+Barot,Prashar Lake,89,32.0377,76.8452,31.7545,77.1016
+Barot,Rohtang Pass,206.2,32.0377,76.8452,32.371,77.2463
+Barot,Sangla,328.3,32.0377,76.8452,31.4282,78.2618
+Barot,Sarahan,274.1,32.0377,76.8452,31.5093,77.793
+Barot,Sherabling monastery,57.1,32.0377,76.8452,32.0517,76.6893
+Barot,Shimla,193.4,32.0377,76.8452,31.104,77.1708
+Barot,Sissu,183.1,32.0377,76.8452,32.4689,77.1323
+Barot,Solang,157.4,32.0377,76.8452,32.3161,77.1566
+Barot,Tabo,479.7,32.0377,76.8452,32.094,78.3837
+Barot,Tashi Jong,63.9,32.0377,76.8452,32.0742,76.6247
+Barot,Tsuglagkhang (Dalai Lama Temple),115.5,32.0377,76.8452,32.2324,76.3244
+Barot,Una,219.1,32.0377,76.8452,31.5835,76.2351
+Barshaini,Batal,186.6,32.001,77.4402,32.3586,77.6201
+Barshaini,Bathu ki Ladi,363.3,32.001,77.4402,32.0472,76.0038
+Barshaini,Bhagsu,234.5,32.001,77.4402,32.2475,76.3383
+Barshaini,Bharmour,527.8,32.001,77.4402,32.4417,76.5365
+Barshaini,Bhuntar,46.2,32.001,77.4402,31.8875,77.1436
+Barshaini,Billing take-off,181.8,32.001,77.4402,32.0584,76.7446
+Barshaini,Bir,168.3,32.001,77.4402,32.0445,76.7255
+Barshaini,Brajeshwari Devi temple,225.8,32.001,77.4402,32.1019,76.27
+Barshaini,Chamba,467.9,32.001,77.4402,32.5565,76.125
+Barshaini,Chamunda Devi temple,210.5,32.001,77.4402,32.1484,76.4187
+Barshaini,Chitkul,310.8,32.001,77.4402,31.3518,78.4359
+Barshaini,Dalhousie,421.7,32.001,77.4402,32.5436,75.9448
+Barshaini,Dharamkot,233.7,32.001,77.4402,32.2455,76.326
+Barshaini,Dharamshala,228.6,32.001,77.4402,32.2192,76.3183
+Barshaini,Gaggal Airport (DHM),229.4,32.001,77.4402,32.1647,76.2623
+Barshaini,Galu Devi temple (Triund trailhead),236.2,32.001,77.4402,32.2546,76.3259
+Barshaini,Gushaini,95,32.001,77.4402,31.6373,77.4276
+Barshaini,Jalori Pass,107.9,32.001,77.4402,31.5372,77.3729
+Barshaini,Jayanti Mata temple,230.2,32.001,77.4402,32.094,76.2472
+Barshaini,Jibhi,94.9,32.001,77.4402,31.5923,77.3526
+Barshaini,Joginder Nagar,154.4,32.001,77.4402,31.9902,76.793
+Barshaini,Jwalamukhi temple,226.1,32.001,77.4402,31.8754,76.3245
+Barshaini,Kalpa,298.8,32.001,77.4402,31.5332,78.2498
+Barshaini,Kangra Fort,229.3,32.001,77.4402,32.0884,76.2562
+Barshaini,Kangra town,225.6,32.001,77.4402,32.1032,76.2724
+Barshaini,Kasol,16.2,32.001,77.4402,32.0104,77.3166
+Barshaini,Kaza,484.7,32.001,77.4402,32.2244,78.0723
+Barshaini,Key Monastery,261.4,32.001,77.4402,32.2973,78.0119
+Barshaini,Keylong,160.6,32.001,77.4402,32.5718,77.0282
+Barshaini,Khajjiar,449.9,32.001,77.4402,32.5486,76.0597
+Barshaini,Kullu,54.9,32.001,77.4402,31.9566,77.1085
+Barshaini,Losar,215.1,32.001,77.4402,32.4382,77.7501
+Barshaini,Manali,91.9,32.001,77.4402,32.2455,77.1873
+Barshaini,Mandi,103.3,32.001,77.4402,31.7085,76.9294
+Barshaini,Manikaran,12.6,32.001,77.4402,32.0273,77.3464
+Barshaini,Masroor rock-cut temples,270,32.001,77.4402,32.0728,76.1373
+Barshaini,McLeodganj,232.7,32.001,77.4402,32.2353,76.3262
+Barshaini,Naddi,236.2,32.001,77.4402,32.2496,76.3078
+Barshaini,Nagrota Bagwan,214.2,32.001,77.4402,32.0958,76.3792
+Barshaini,Nako,376.5,32.001,77.4402,31.8814,78.6271
+Barshaini,Nandrool,231.7,32.001,77.4402,32.0836,76.2405
+Barshaini,Narkanda,182.1,32.001,77.4402,31.2548,77.4613
+Barshaini,Norbulingka Institute,222.3,32.001,77.4402,32.1982,76.3586
+Barshaini,Nurpur,370.1,32.001,77.4402,32.2997,75.884
+Barshaini,Palampur,191.8,32.001,77.4402,32.1093,76.5367
+Barshaini,Pathankot Cantt station,385.1,32.001,77.4402,32.2594,75.6365
+Barshaini,Pathankot Junction,384.9,32.001,77.4402,32.2722,75.6478
+Barshaini,Pong lake at Nagrota Surian,269.1,32.001,77.4402,32.0507,76.0888
+Barshaini,Prashar Lake,100.6,32.001,77.4402,31.7545,77.1016
+Barshaini,Rohtang Pass,152.1,32.001,77.4402,32.371,77.2463
+Barshaini,Sangla,287.1,32.001,77.4402,31.4282,78.2618
+Barshaini,Sarahan,232.9,32.001,77.4402,31.5093,77.793
+Barshaini,Sherabling monastery,173.8,32.001,77.4402,32.0517,76.6893
+Barshaini,Shimla,231.5,32.001,77.4402,31.104,77.1708
+Barshaini,Sissu,129,32.001,77.4402,32.4689,77.1323
+Barshaini,Solang,103.3,32.001,77.4402,32.3161,77.1566
+Barshaini,Tabo,438.5,32.001,77.4402,32.094,78.3837
+Barshaini,Tashi Jong,180.5,32.001,77.4402,32.0742,76.6247
+Barshaini,Tsuglagkhang (Dalai Lama Temple),232.4,32.001,77.4402,32.2324,76.3244
+Barshaini,Una,257.2,32.001,77.4402,31.5835,76.2351
+Batal,Bathu ki Ladi,460.8,32.3586,77.6201,32.0472,76.0038
+Batal,Bhagsu,331.9,32.3586,77.6201,32.2475,76.3383
+Batal,Bharmour,625.3,32.3586,77.6201,32.4417,76.5365
+Batal,Bhuntar,143.9,32.3586,77.6201,31.8875,77.1436
+Batal,Billing take-off,279.2,32.3586,77.6201,32.0584,76.7446
+Batal,Bir,265.8,32.3586,77.6201,32.0445,76.7255
+Batal,Brajeshwari Devi temple,323.2,32.3586,77.6201,32.1019,76.27
+Batal,Chamba,565.4,32.3586,77.6201,32.5565,76.125
+Batal,Chamunda Devi temple,308,32.3586,77.6201,32.1484,76.4187
+Batal,Chitkul,344.4,32.3586,77.6201,31.3518,78.4359
+Batal,Dalhousie,519.2,32.3586,77.6201,32.5436,75.9448
+Batal,Dharamkot,331.2,32.3586,77.6201,32.2455,76.326
+Batal,Dharamshala,326,32.3586,77.6201,32.2192,76.3183
+Batal,Gaggal Airport (DHM),326.8,32.3586,77.6201,32.1647,76.2623
+Batal,Galu Devi temple (Triund trailhead),333.7,32.3586,77.6201,32.2546,76.3259
+Batal,Gushaini,192.6,32.3586,77.6201,31.6373,77.4276
+Batal,Jalori Pass,205.6,32.3586,77.6201,31.5372,77.3729
+Batal,Jayanti Mata temple,327.6,32.3586,77.6201,32.094,76.2472
+Batal,Jibhi,192.6,32.3586,77.6201,31.5923,77.3526
+Batal,Joginder Nagar,251.9,32.3586,77.6201,31.9902,76.793
+Batal,Jwalamukhi temple,323.8,32.3586,77.6201,31.8754,76.3245
+Batal,Kalpa,302.6,32.3586,77.6201,31.5332,78.2498
+Batal,Kangra Fort,326.8,32.3586,77.6201,32.0884,76.2562
+Batal,Kangra town,323.1,32.3586,77.6201,32.1032,76.2724
+Batal,Kasol,170.5,32.3586,77.6201,32.0104,77.3166
+Batal,Kaza,87.1,32.3586,77.6201,32.2244,78.0723
+Batal,Key Monastery,74.8,32.3586,77.6201,32.2973,78.0119
+Batal,Keylong,98.7,32.3586,77.6201,32.5718,77.0282
+Batal,Khajjiar,547.4,32.3586,77.6201,32.5486,76.0597
+Batal,Kullu,135.5,32.3586,77.6201,31.9566,77.1085
+Batal,Losar,28.5,32.3586,77.6201,32.4382,77.7501
+Batal,Manali,95.5,32.3586,77.6201,32.2455,77.1873
+Batal,Mandi,200.8,32.3586,77.6201,31.7085,76.9294
+Batal,Manikaran,174.1,32.3586,77.6201,32.0273,77.3464
+Batal,Masroor rock-cut temples,367.7,32.3586,77.6201,32.0728,76.1373
+Batal,McLeodganj,330.2,32.3586,77.6201,32.2353,76.3262
+Batal,Naddi,333.7,32.3586,77.6201,32.2496,76.3078
+Batal,Nagrota Bagwan,311.7,32.3586,77.6201,32.0958,76.3792
+Batal,Nako,196.2,32.3586,77.6201,31.8814,78.6271
+Batal,Nandrool,329.2,32.3586,77.6201,32.0836,76.2405
+Batal,Narkanda,279.7,32.3586,77.6201,31.2548,77.4613
+Batal,Norbulingka Institute,319.8,32.3586,77.6201,32.1982,76.3586
+Batal,Nurpur,467.5,32.3586,77.6201,32.2997,75.884
+Batal,Palampur,289.3,32.3586,77.6201,32.1093,76.5367
+Batal,Pathankot Cantt station,482.6,32.3586,77.6201,32.2594,75.6365
+Batal,Pathankot Junction,482.4,32.3586,77.6201,32.2722,75.6478
+Batal,Pong lake at Nagrota Surian,366.7,32.3586,77.6201,32.0507,76.0888
+Batal,Prashar Lake,198.1,32.3586,77.6201,31.7545,77.1016
+Batal,Rohtang Pass,64.3,32.3586,77.6201,32.371,77.2463
+Batal,Sangla,320.7,32.3586,77.6201,31.4282,78.2618
+Batal,Sarahan,330.5,32.3586,77.6201,31.5093,77.793
+Batal,Sherabling monastery,271.3,32.3586,77.6201,32.0517,76.6893
+Batal,Shimla,329,32.3586,77.6201,31.104,77.1708
+Batal,Sissu,67.1,32.3586,77.6201,32.4689,77.1323
+Batal,Solang,83.6,32.3586,77.6201,32.3161,77.1566
+Batal,Tabo,134.3,32.3586,77.6201,32.094,78.3837
+Batal,Tashi Jong,278,32.3586,77.6201,32.0742,76.6247
+Batal,Tsuglagkhang (Dalai Lama Temple),329.9,32.3586,77.6201,32.2324,76.3244
+Batal,Una,354.7,32.3586,77.6201,31.5835,76.2351
+Bathu ki Ladi,Bhagsu,70.3,32.0472,76.0038,32.2475,76.3383
+Bathu ki Ladi,Bharmour,196,32.0472,76.0038,32.4417,76.5365
+Bathu ki Ladi,Bhuntar,316.6,32.0472,76.0038,31.8875,77.1436
+Bathu ki Ladi,Billing take-off,131.3,32.0472,76.0038,32.0584,76.7446
+Bathu ki Ladi,Bir,117.8,32.0472,76.0038,32.0445,76.7255
+Bathu ki Ladi,Brajeshwari Devi temple,60,32.0472,76.0038,32.1019,76.27
+Bathu ki Ladi,Chamba,136.1,32.0472,76.0038,32.5565,76.125
+Bathu ki Ladi,Chamunda Devi temple,72.5,32.0472,76.0038,32.1484,76.4187
+Bathu ki Ladi,Chitkul,538.2,32.0472,76.0038,31.3518,78.4359
+Bathu ki Ladi,Dalhousie,89.9,32.0472,76.0038,32.5436,75.9448
+Bathu ki Ladi,Dharamkot,69.5,32.0472,76.0038,32.2455,76.326
+Bathu ki Ladi,Dharamshala,63.8,32.0472,76.0038,32.2192,76.3183
+Bathu ki Ladi,Gaggal Airport (DHM),51.3,32.0472,76.0038,32.1647,76.2623
+Bathu ki Ladi,Galu Devi temple (Triund trailhead),72,32.0472,76.0038,32.2546,76.3259
+Bathu ki Ladi,Gushaini,322.4,32.0472,76.0038,31.6373,77.4276
+Bathu ki Ladi,Jalori Pass,335.3,32.0472,76.0038,31.5372,77.3729
+Bathu ki Ladi,Jayanti Mata temple,64.9,32.0472,76.0038,32.094,76.2472
+Bathu ki Ladi,Jibhi,322.3,32.0472,76.0038,31.5923,77.3526
+Bathu ki Ladi,Joginder Nagar,126.6,32.0472,76.0038,31.9902,76.793
+Bathu ki Ladi,Jwalamukhi temple,78.1,32.0472,76.0038,31.8754,76.3245
+Bathu ki Ladi,Kalpa,526.2,32.0472,76.0038,31.5332,78.2498
+Bathu ki Ladi,Kangra Fort,62,32.0472,76.0038,32.0884,76.2562
+Bathu ki Ladi,Kangra town,59.7,32.0472,76.0038,32.1032,76.2724
+Bathu ki Ladi,Kasol,347.2,32.0472,76.0038,32.0104,77.3166
+Bathu ki Ladi,Kaza,712.1,32.0472,76.0038,32.2244,78.0723
+Bathu ki Ladi,Key Monastery,727.3,32.0472,76.0038,32.2973,78.0119
+Bathu ki Ladi,Keylong,434.8,32.0472,76.0038,32.5718,77.0282
+Bathu ki Ladi,Khajjiar,118.1,32.0472,76.0038,32.5486,76.0597
+Bathu ki Ladi,Kullu,325.4,32.0472,76.0038,31.9566,77.1085
+Bathu ki Ladi,Losar,489.3,32.0472,76.0038,32.4382,77.7501
+Bathu ki Ladi,Manali,366.1,32.0472,76.0038,32.2455,77.1873
+Bathu ki Ladi,Mandi,261.2,32.0472,76.0038,31.7085,76.9294
+Bathu ki Ladi,Manikaran,350.8,32.0472,76.0038,32.0273,77.3464
+Bathu ki Ladi,Masroor rock-cut temples,41.3,32.0472,76.0038,32.0728,76.1373
+Bathu ki Ladi,McLeodganj,67.6,32.0472,76.0038,32.2353,76.3262
+Bathu ki Ladi,Naddi,72.1,32.0472,76.0038,32.2496,76.3078
+Bathu ki Ladi,Nagrota Bagwan,69.6,32.0472,76.0038,32.0958,76.3792
+Bathu ki Ladi,Nako,603.9,32.0472,76.0038,31.8814,78.6271
+Bathu ki Ladi,Nandrool,66.4,32.0472,76.0038,32.0836,76.2405
+Bathu ki Ladi,Narkanda,376.3,32.0472,76.0038,31.2548,77.4613
+Bathu ki Ladi,Norbulingka Institute,64.4,32.0472,76.0038,32.1982,76.3586
+Bathu ki Ladi,Nurpur,38.3,32.0472,76.0038,32.2997,75.884
+Bathu ki Ladi,Palampur,89.2,32.0472,76.0038,32.1093,76.5367
+Bathu ki Ladi,Pathankot Cantt station,58.2,32.0472,76.0038,32.2594,75.6365
+Bathu ki Ladi,Pathankot Junction,54.8,32.0472,76.0038,32.2722,75.6478
+Bathu ki Ladi,Pong lake at Nagrota Surian,37.2,32.0472,76.0038,32.0507,76.0888
+Bathu ki Ladi,Prashar Lake,309,32.0472,76.0038,31.7545,77.1016
+Bathu ki Ladi,Rohtang Pass,426.2,32.0472,76.0038,32.371,77.2463
+Bathu ki Ladi,Sangla,514.5,32.0472,76.0038,31.4282,78.2618
+Bathu ki Ladi,Sarahan,460.3,32.0472,76.0038,31.5093,77.793
+Bathu ki Ladi,Sherabling monastery,112.9,32.0472,76.0038,32.0517,76.6893
+Bathu ki Ladi,Shimla,317.4,32.0472,76.0038,31.104,77.1708
+Bathu ki Ladi,Sissu,403.2,32.0472,76.0038,32.4689,77.1323
+Bathu ki Ladi,Solang,377.5,32.0472,76.0038,32.3161,77.1566
+Bathu ki Ladi,Tabo,665.9,32.0472,76.0038,32.094,78.3837
+Bathu ki Ladi,Tashi Jong,102.5,32.0472,76.0038,32.0742,76.6247
+Bathu ki Ladi,Tsuglagkhang (Dalai Lama Temple),67.3,32.0472,76.0038,32.2324,76.3244
+Bathu ki Ladi,Una,112.7,32.0472,76.0038,31.5835,76.2351
+Bhagsu,Bharmour,221.5,32.2475,76.3383,32.4417,76.5365
+Bhagsu,Bhuntar,187.7,32.2475,76.3383,31.8875,77.1436
+Bhagsu,Bir,71.6,32.2475,76.3383,32.0445,76.7255
+Bhagsu,Brajeshwari Devi temple,24.8,32.2475,76.3383,32.1019,76.27
+Bhagsu,Chamba,161.7,32.2475,76.3383,32.5565,76.125
+Bhagsu,Chamunda Devi temple,24.3,32.2475,76.3383,32.1484,76.4187
+Bhagsu,Dalhousie,115.5,32.2475,76.3383,32.5436,75.9448
+Bhagsu,Dharamkot,2.1,32.2475,76.3383,32.2455,76.326
+Bhagsu,Dharamshala,6,32.2475,76.3383,32.2192,76.3183
+Bhagsu,Gaggal Airport (DHM),18.3,32.2475,76.3383,32.1647,76.2623
+Bhagsu,Galu Devi temple (Triund trailhead),4.6,32.2475,76.3383,32.2546,76.3259
+Bhagsu,Gushaini,200.6,32.2475,76.3383,31.6373,77.4276
+Bhagsu,Jalori Pass,213.5,32.2475,76.3383,31.5372,77.3729
+Bhagsu,Jayanti Mata temple,30.4,32.2475,76.3383,32.094,76.2472
+Bhagsu,Jibhi,200.5,32.2475,76.3383,31.5923,77.3526
+Bhagsu,Joginder Nagar,80.3,32.2475,76.3383,31.9902,76.793
+Bhagsu,Jwalamukhi temple,60.2,32.2475,76.3383,31.8754,76.3245
+Bhagsu,Kalpa,404.4,32.2475,76.3383,31.5332,78.2498
+Bhagsu,Kangra Fort,28.4,32.2475,76.3383,32.0884,76.2562
+Bhagsu,Kangra town,24.7,32.2475,76.3383,32.1032,76.2724
+Bhagsu,Kasol,218.3,32.2475,76.3383,32.0104,77.3166
+Bhagsu,Kaza,590.3,32.2475,76.3383,32.2244,78.0723
+Bhagsu,Key Monastery,605.5,32.2475,76.3383,32.2973,78.0119
+Bhagsu,Keylong,305.9,32.2475,76.3383,32.5718,77.0282
+Bhagsu,Kullu,196.6,32.2475,76.3383,31.9566,77.1085
+Bhagsu,Losar,360.4,32.2475,76.3383,32.4382,77.7501
+Bhagsu,Manali,237.2,32.2475,76.3383,32.2455,77.1873
+Bhagsu,Mandi,135,32.2475,76.3383,31.7085,76.9294
+Bhagsu,Manikaran,221.9,32.2475,76.3383,32.0273,77.3464
+Bhagsu,Masroor rock-cut temples,60.1,32.2475,76.3383,32.0728,76.1373
+Bhagsu,McLeodganj,3.5,32.2475,76.3383,32.2353,76.3262
+Bhagsu,Nako,482.1,32.2475,76.3383,31.8814,78.6271
+Bhagsu,Nandrool,31.9,32.2475,76.3383,32.0836,76.2405
+Bhagsu,Narkanda,288.4,32.2475,76.3383,31.2548,77.4613
+Bhagsu,Nurpur,67.8,32.2475,76.3383,32.2997,75.884
+Bhagsu,Palampur,42.6,32.2475,76.3383,32.1093,76.5367
+Bhagsu,Pathankot Cantt station,96.6,32.2475,76.3383,32.2594,75.6365
+Bhagsu,Pathankot Junction,93.2,32.2475,76.3383,32.2722,75.6478
+Bhagsu,Prashar Lake,180.2,32.2475,76.3383,31.7545,77.1016
+Bhagsu,Rohtang Pass,297.4,32.2475,76.3383,32.371,77.2463
+Bhagsu,Sangla,392.7,32.2475,76.3383,31.4282,78.2618
+Bhagsu,Sarahan,338.5,32.2475,76.3383,31.5093,77.793
+Bhagsu,Shimla,239,32.2475,76.3383,31.104,77.1708
+Bhagsu,Sissu,274.3,32.2475,76.3383,32.4689,77.1323
+Bhagsu,Solang,248.6,32.2475,76.3383,32.3161,77.1566
+Bhagsu,Tabo,544.1,32.2475,76.3383,32.094,78.3837
+Bharmour,Bhuntar,481.1,32.4417,76.5365,31.8875,77.1436
+Bharmour,Billing take-off,283.2,32.4417,76.5365,32.0584,76.7446
+Bharmour,Bir,269.7,32.4417,76.5365,32.0445,76.7255
+Bharmour,Brajeshwari Devi temple,211.9,32.4417,76.5365,32.1019,76.27
+Bharmour,Chamba,60,32.4417,76.5365,32.5565,76.125
+Bharmour,Chamunda Devi temple,224.3,32.4417,76.5365,32.1484,76.4187
+Bharmour,Chitkul,702.7,32.4417,76.5365,31.3518,78.4359
+Bharmour,Dalhousie,106.1,32.4417,76.5365,32.5436,75.9448
+Bharmour,Dharamkot,220.8,32.4417,76.5365,32.2455,76.326
+Bharmour,Dharamshala,215.6,32.4417,76.5365,32.2192,76.3183
+Bharmour,Gaggal Airport (DHM),203.2,32.4417,76.5365,32.1647,76.2623
+Bharmour,Galu Devi temple (Triund trailhead),223.3,32.4417,76.5365,32.2546,76.3259
+Bharmour,Gushaini,486.9,32.4417,76.5365,31.6373,77.4276
+Bharmour,Jalori Pass,499.8,32.4417,76.5365,31.5372,77.3729
+Bharmour,Jayanti Mata temple,216.7,32.4417,76.5365,32.094,76.2472
+Bharmour,Jibhi,486.8,32.4417,76.5365,31.5923,77.3526
+Bharmour,Joginder Nagar,278.5,32.4417,76.5365,31.9902,76.793
+Bharmour,Jwalamukhi temple,240,32.4417,76.5365,31.8754,76.3245
+Bharmour,Kalpa,690.7,32.4417,76.5365,31.5332,78.2498
+Bharmour,Kangra Fort,213.8,32.4417,76.5365,32.0884,76.2562
+Bharmour,Kangra town,211.6,32.4417,76.5365,32.1032,76.2724
+Bharmour,Kasol,511.7,32.4417,76.5365,32.0104,77.3166
+Bharmour,Kaza,876.6,32.4417,76.5365,32.2244,78.0723
+Bharmour,Key Monastery,891.8,32.4417,76.5365,32.2973,78.0119
+Bharmour,Keylong,599.3,32.4417,76.5365,32.5718,77.0282
+Bharmour,Khajjiar,82.2,32.4417,76.5365,32.5486,76.0597
+Bharmour,Kullu,489.9,32.4417,76.5365,31.9566,77.1085
+Bharmour,Losar,653.8,32.4417,76.5365,32.4382,77.7501
+Bharmour,Manali,530.6,32.4417,76.5365,32.2455,77.1873
+Bharmour,Mandi,425.7,32.4417,76.5365,31.7085,76.9294
+Bharmour,Manikaran,515.2,32.4417,76.5365,32.0273,77.3464
+Bharmour,Masroor rock-cut temples,209.3,32.4417,76.5365,32.0728,76.1373
+Bharmour,McLeodganj,219.5,32.4417,76.5365,32.2353,76.3262
+Bharmour,Naddi,223.3,32.4417,76.5365,32.2496,76.3078
+Bharmour,Nagrota Bagwan,221.5,32.4417,76.5365,32.0958,76.3792
+Bharmour,Nako,768.4,32.4417,76.5365,31.8814,78.6271
+Bharmour,Nandrool,218.3,32.4417,76.5365,32.0836,76.2405
+Bharmour,Narkanda,540.8,32.4417,76.5365,31.2548,77.4613
+Bharmour,Norbulingka Institute,216.3,32.4417,76.5365,32.1982,76.3586
+Bharmour,Nurpur,156.9,32.4417,76.5365,32.2997,75.884
+Bharmour,Palampur,241,32.4417,76.5365,32.1093,76.5367
+Bharmour,Pathankot Cantt station,184.1,32.4417,76.5365,32.2594,75.6365
+Bharmour,Pathankot Junction,181.7,32.4417,76.5365,32.2722,75.6478
+Bharmour,Pong lake at Nagrota Surian,213.6,32.4417,76.5365,32.0507,76.0888
+Bharmour,Prashar Lake,473.5,32.4417,76.5365,31.7545,77.1016
+Bharmour,Rohtang Pass,590.7,32.4417,76.5365,32.371,77.2463
+Bharmour,Sangla,679,32.4417,76.5365,31.4282,78.2618
+Bharmour,Sarahan,624.7,32.4417,76.5365,31.5093,77.793
+Bharmour,Sherabling monastery,264.8,32.4417,76.5365,32.0517,76.6893
+Bharmour,Shimla,481.8,32.4417,76.5365,31.104,77.1708
+Bharmour,Sissu,567.7,32.4417,76.5365,32.4689,77.1323
+Bharmour,Solang,542,32.4417,76.5365,32.3161,77.1566
+Bharmour,Tabo,830.4,32.4417,76.5365,32.094,78.3837
+Bharmour,Tashi Jong,254.4,32.4417,76.5365,32.0742,76.6247
+Bharmour,Tsuglagkhang (Dalai Lama Temple),219.2,32.4417,76.5365,32.2324,76.3244
+Bharmour,Una,277.2,32.4417,76.5365,31.5835,76.2351
+Bhuntar,Billing take-off,135,31.8875,77.1436,32.0584,76.7446
+Bhuntar,Bir,121.6,31.8875,77.1436,32.0445,76.7255
+Bhuntar,Brajeshwari Devi temple,179,31.8875,77.1436,32.1019,76.27
+Bhuntar,Chamba,421.2,31.8875,77.1436,32.5565,76.125
+Bhuntar,Chamunda Devi temple,163.7,31.8875,77.1436,32.1484,76.4187
+Bhuntar,Chitkul,266.5,31.8875,77.1436,31.3518,78.4359
+Bhuntar,Dalhousie,375,31.8875,77.1436,32.5436,75.9448
+Bhuntar,Dharamkot,187,31.8875,77.1436,32.2455,76.326
+Bhuntar,Dharamshala,181.8,31.8875,77.1436,32.2192,76.3183
+Bhuntar,Gaggal Airport (DHM),182.6,31.8875,77.1436,32.1647,76.2623
+Bhuntar,Galu Devi temple (Triund trailhead),189.5,31.8875,77.1436,32.2546,76.3259
+Bhuntar,Gushaini,50.7,31.8875,77.1436,31.6373,77.4276
+Bhuntar,Jalori Pass,63.6,31.8875,77.1436,31.5372,77.3729
+Bhuntar,Jayanti Mata temple,183.4,31.8875,77.1436,32.094,76.2472
+Bhuntar,Jibhi,50.6,31.8875,77.1436,31.5923,77.3526
+Bhuntar,Joginder Nagar,107.7,31.8875,77.1436,31.9902,76.793
+Bhuntar,Jwalamukhi temple,178,31.8875,77.1436,31.8754,76.3245
+Bhuntar,Kalpa,254.5,31.8875,77.1436,31.5332,78.2498
+Bhuntar,Kangra Fort,182.6,31.8875,77.1436,32.0884,76.2562
+Bhuntar,Kangra town,178.8,31.8875,77.1436,32.1032,76.2724
+Bhuntar,Kasol,30.1,31.8875,77.1436,32.0104,77.3166
+Bhuntar,Kaza,440.4,31.8875,77.1436,32.2244,78.0723
+Bhuntar,Key Monastery,218.6,31.8875,77.1436,32.2973,78.0119
+Bhuntar,Keylong,117.9,31.8875,77.1436,32.5718,77.0282
+Bhuntar,Khajjiar,403.2,31.8875,77.1436,32.5486,76.0597
+Bhuntar,Kullu,8.9,31.8875,77.1436,31.9566,77.1085
+Bhuntar,Losar,172.3,31.8875,77.1436,32.4382,77.7501
+Bhuntar,Manali,49.1,31.8875,77.1436,32.2455,77.1873
+Bhuntar,Mandi,56.6,31.8875,77.1436,31.7085,76.9294
+Bhuntar,Manikaran,33.6,31.8875,77.1436,32.0273,77.3464
+Bhuntar,Masroor rock-cut temples,221.9,31.8875,77.1436,32.0728,76.1373
+Bhuntar,McLeodganj,185.7,31.8875,77.1436,32.2353,76.3262
+Bhuntar,Naddi,189.5,31.8875,77.1436,32.2496,76.3078
+Bhuntar,Nagrota Bagwan,167.5,31.8875,77.1436,32.0958,76.3792
+Bhuntar,Nako,332.2,31.8875,77.1436,31.8814,78.6271
+Bhuntar,Nandrool,185,31.8875,77.1436,32.0836,76.2405
+Bhuntar,Narkanda,137.8,31.8875,77.1436,31.2548,77.4613
+Bhuntar,Norbulingka Institute,175.5,31.8875,77.1436,32.1982,76.3586
+Bhuntar,Nurpur,323.3,31.8875,77.1436,32.2997,75.884
+Bhuntar,Palampur,145.1,31.8875,77.1436,32.1093,76.5367
+Bhuntar,Pathankot Cantt station,338.4,31.8875,77.1436,32.2594,75.6365
+Bhuntar,Pathankot Junction,338.2,31.8875,77.1436,32.2722,75.6478
+Bhuntar,Pong lake at Nagrota Surian,221,31.8875,77.1436,32.0507,76.0888
+Bhuntar,Prashar Lake,53.9,31.8875,77.1436,31.7545,77.1016
+Bhuntar,Rohtang Pass,109.3,31.8875,77.1436,32.371,77.2463
+Bhuntar,Sangla,242.8,31.8875,77.1436,31.4282,78.2618
+Bhuntar,Sarahan,188.6,31.8875,77.1436,31.5093,77.793
+Bhuntar,Sherabling monastery,127,31.8875,77.1436,32.0517,76.6893
+Bhuntar,Shimla,184.8,31.8875,77.1436,31.104,77.1708
+Bhuntar,Sissu,86.2,31.8875,77.1436,32.4689,77.1323
+Bhuntar,Solang,60.6,31.8875,77.1436,32.3161,77.1566
+Bhuntar,Tabo,394.2,31.8875,77.1436,32.094,78.3837
+Bhuntar,Tashi Jong,133.8,31.8875,77.1436,32.0742,76.6247
+Bhuntar,Tsuglagkhang (Dalai Lama Temple),185.4,31.8875,77.1436,32.2324,76.3244
+Bhuntar,Una,210.5,31.8875,77.1436,31.5835,76.2351
+Billing take-off,Bir,13.5,32.0584,76.7446,32.0445,76.7255
+Billing take-off,Brajeshwari Devi temple,76.3,32.0584,76.7446,32.1019,76.27
+Billing take-off,Chamba,223.3,32.0584,76.7446,32.5565,76.125
+Billing take-off,Chamunda Devi temple,61,32.0584,76.7446,32.1484,76.4187
+Billing take-off,Dalhousie,177.1,32.0584,76.7446,32.5436,75.9448
+Billing take-off,Dharamkot,84.3,32.0584,76.7446,32.2455,76.326
+Billing take-off,Dharamshala,79.1,32.0584,76.7446,32.2192,76.3183
+Billing take-off,Gaggal Airport (DHM),79.9,32.0584,76.7446,32.1647,76.2623
+Billing take-off,Galu Devi temple (Triund trailhead),86.8,32.0584,76.7446,32.2546,76.3259
+Billing take-off,Gushaini,147.8,32.0584,76.7446,31.6373,77.4276
+Billing take-off,Jalori Pass,160.8,32.0584,76.7446,31.5372,77.3729
+Billing take-off,Jayanti Mata temple,81.9,32.0584,76.7446,32.094,76.2472
+Billing take-off,Jibhi,147.8,32.0584,76.7446,31.5923,77.3526
+Billing take-off,Joginder Nagar,27.6,32.0584,76.7446,31.9902,76.793
+Billing take-off,Jwalamukhi temple,102.5,32.0584,76.7446,31.8754,76.3245
+Billing take-off,Kalpa,351.6,32.0584,76.7446,31.5332,78.2498
+Billing take-off,Kangra Fort,79.9,32.0584,76.7446,32.0884,76.2562
+Billing take-off,Kangra town,76.2,32.0584,76.7446,32.1032,76.2724
+Billing take-off,Kasol,165.6,32.0584,76.7446,32.0104,77.3166
+Billing take-off,Kaza,537.6,32.0584,76.7446,32.2244,78.0723
+Billing take-off,Key Monastery,552.8,32.0584,76.7446,32.2973,78.0119
+Billing take-off,Keylong,253.2,32.0584,76.7446,32.5718,77.0282
+Billing take-off,Kullu,143.9,32.0584,76.7446,31.9566,77.1085
+Billing take-off,Losar,307.7,32.0584,76.7446,32.4382,77.7501
+Billing take-off,Manali,184.5,32.0584,76.7446,32.2455,77.1873
+Billing take-off,Mandi,82,32.0584,76.7446,31.7085,76.9294
+Billing take-off,Manikaran,169.2,32.0584,76.7446,32.0273,77.3464
+Billing take-off,Masroor rock-cut temples,118.9,32.0584,76.7446,32.0728,76.1373
+Billing take-off,McLeodganj,83.1,32.0584,76.7446,32.2353,76.3262
+Billing take-off,Nako,429.4,32.0584,76.7446,31.8814,78.6271
+Billing take-off,Nandrool,83.4,32.0584,76.7446,32.0836,76.2405
+Billing take-off,Narkanda,234.9,32.0584,76.7446,31.2548,77.4613
+Billing take-off,Nurpur,129.4,32.0584,76.7446,32.2997,75.884
+Billing take-off,Palampur,42.4,32.0584,76.7446,32.1093,76.5367
+Billing take-off,Pathankot Cantt station,158.3,32.0584,76.7446,32.2594,75.6365
+Billing take-off,Pathankot Junction,154.9,32.0584,76.7446,32.2722,75.6478
+Billing take-off,Prashar Lake,127.5,32.0584,76.7446,31.7545,77.1016
+Billing take-off,Rohtang Pass,244.7,32.0584,76.7446,32.371,77.2463
+Billing take-off,Sangla,339.9,32.0584,76.7446,31.4282,78.2618
+Billing take-off,Sarahan,285.7,32.0584,76.7446,31.5093,77.793
+Billing take-off,Shimla,210.2,32.0584,76.7446,31.104,77.1708
+Billing take-off,Sissu,221.6,32.0584,76.7446,32.4689,77.1323
+Billing take-off,Solang,195.9,32.0584,76.7446,32.3161,77.1566
+Billing take-off,Tabo,491.4,32.0584,76.7446,32.094,78.3837
+Bir,Brajeshwari Devi temple,62.9,32.0445,76.7255,32.1019,76.27
+Bir,Chamba,209.9,32.0445,76.7255,32.5565,76.125
+Bir,Chamunda Devi temple,47.6,32.0445,76.7255,32.1484,76.4187
+Bir,Chandigarh,231.1,32.0445,76.7255,30.741,76.7821
+Bir,Chitkul,350.2,32.0445,76.7255,31.3518,78.4359
+Bir,Dalhousie,163.7,32.0445,76.7255,32.5436,75.9448
+Bir,Delhi,493.5,32.0445,76.7255,28.6315,77.2167
+Bir,Dharamkot,70.8,32.0445,76.7255,32.2455,76.326
+Bir,Dharamshala,65.7,32.0445,76.7255,32.2192,76.3183
+Bir,Gaggal Airport (DHM),66.5,32.0445,76.7255,32.1647,76.2623
+Bir,Galu Devi temple (Triund trailhead),73.4,32.0445,76.7255,32.2546,76.3259
+Bir,Gushaini,134.4,32.0445,76.7255,31.6373,77.4276
+Bir,Jalandhar,202.2,32.0445,76.7255,31.3256,75.5792
+Bir,Jalori Pass,147.4,32.0445,76.7255,31.5372,77.3729
+Bir,Jayanti Mata temple,68.5,32.0445,76.7255,32.094,76.2472
+Bir,Jibhi,134.4,32.0445,76.7255,31.5923,77.3526
+Bir,Joginder Nagar,14.2,32.0445,76.7255,31.9902,76.793
+Bir,Jwalamukhi temple,89,32.0445,76.7255,31.8754,76.3245
+Bir,Kalpa,338.2,32.0445,76.7255,31.5332,78.2498
+Bir,Kangra Fort,66.5,32.0445,76.7255,32.0884,76.2562
+Bir,Kangra town,62.7,32.0445,76.7255,32.1032,76.2724
+Bir,Kasol,152.2,32.0445,76.7255,32.0104,77.3166
+Bir,Kaza,524.1,32.0445,76.7255,32.2244,78.0723
+Bir,Key Monastery,539.3,32.0445,76.7255,32.2973,78.0119
+Bir,Keylong,239.8,32.0445,76.7255,32.5718,77.0282
+Bir,Khajjiar,191.8,32.0445,76.7255,32.5486,76.0597
+Bir,Kullu,130.4,32.0445,76.7255,31.9566,77.1085
+Bir,Losar,294.3,32.0445,76.7255,32.4382,77.7501
+Bir,Ludhiana,260.9,32.0445,76.7255,30.9122,75.8478
+Bir,Manali,171.1,32.0445,76.7255,32.2455,77.1873
+Bir,Mandi,68.6,32.0445,76.7255,31.7085,76.9294
+Bir,Manikaran,155.8,32.0445,76.7255,32.0273,77.3464
+Bir,Masroor rock-cut temples,105.6,32.0445,76.7255,32.0728,76.1373
+Bir,McLeodganj,69.7,32.0445,76.7255,32.2353,76.3262
+Bir,Naddi,73.4,32.0445,76.7255,32.2496,76.3078
+Bir,Nagrota Bagwan,51.4,32.0445,76.7255,32.0958,76.3792
+Bir,Nako,415.9,32.0445,76.7255,31.8814,78.6271
+Bir,Nandrool,70,32.0445,76.7255,32.0836,76.2405
+Bir,Narkanda,221.5,32.0445,76.7255,31.2548,77.4613
+Bir,Norbulingka Institute,59.4,32.0445,76.7255,32.1982,76.3586
+Bir,Nurpur,116,32.0445,76.7255,32.2997,75.884
+Bir,Palampur,29,32.0445,76.7255,32.1093,76.5367
+Bir,Pathankot Cantt station,144.9,32.0445,76.7255,32.2594,75.6365
+Bir,Pathankot Junction,141.4,32.0445,76.7255,32.2722,75.6478
+Bir,Pong lake at Nagrota Surian,112.6,32.0445,76.7255,32.0507,76.0888
+Bir,Prashar Lake,114,32.0445,76.7255,31.7545,77.1016
+Bir,Rohtang Pass,231.2,32.0445,76.7255,32.371,77.2463
+Bir,Sangla,326.5,32.0445,76.7255,31.4282,78.2618
+Bir,Sarahan,272.3,32.0445,76.7255,31.5093,77.793
+Bir,Sherabling monastery,7.8,32.0445,76.7255,32.0517,76.6893
+Bir,Shimla,196.7,32.0445,76.7255,31.104,77.1708
+Bir,Sissu,208.2,32.0445,76.7255,32.4689,77.1323
+Bir,Solang,182.5,32.0445,76.7255,32.3161,77.1566
+Bir,Tabo,477.9,32.0445,76.7255,32.094,78.3837
+Bir,Tashi Jong,17.7,32.0445,76.7255,32.0742,76.6247
+Bir,Tsuglagkhang (Dalai Lama Temple),69.3,32.0445,76.7255,32.2324,76.3244
+Bir,Una,152.7,32.0445,76.7255,31.5835,76.2351
+Bir,Una,162.4,32.0445,76.7255,31.4685,76.2708
+Brajeshwari Devi temple,Chamba,152,32.1019,76.27,32.5565,76.125
+Brajeshwari Devi temple,Chamunda Devi temple,20.5,32.1019,76.27,32.1484,76.4187
+Brajeshwari Devi temple,Chitkul,407.6,32.1019,76.27,31.3518,78.4359
+Brajeshwari Devi temple,Dalhousie,105.8,32.1019,76.27,32.5436,75.9448
+Brajeshwari Devi temple,Dharamkot,24.1,32.1019,76.27,32.2455,76.326
+Brajeshwari Devi temple,Dharamshala,18.9,32.1019,76.27,32.2192,76.3183
+Brajeshwari Devi temple,Gaggal Airport (DHM),8.7,32.1019,76.27,32.1647,76.2623
+Brajeshwari Devi temple,Galu Devi temple (Triund trailhead),26.6,32.1019,76.27,32.2546,76.3259
+Brajeshwari Devi temple,Gushaini,191.8,32.1019,76.27,31.6373,77.4276
+Brajeshwari Devi temple,Jalori Pass,204.8,32.1019,76.27,31.5372,77.3729
+Brajeshwari Devi temple,Jayanti Mata temple,5.1,32.1019,76.27,32.094,76.2472
+Brajeshwari Devi temple,Jibhi,191.8,32.1019,76.27,31.5923,77.3526
+Brajeshwari Devi temple,Joginder Nagar,71.6,32.1019,76.27,31.9902,76.793
+Brajeshwari Devi temple,Jwalamukhi temple,36.2,32.1019,76.27,31.8754,76.3245
+Brajeshwari Devi temple,Kalpa,395.6,32.1019,76.27,31.5332,78.2498
+Brajeshwari Devi temple,Kangra Fort,2.2,32.1019,76.27,32.0884,76.2562
+Brajeshwari Devi temple,Kangra town,0.6,32.1019,76.27,32.1032,76.2724
+Brajeshwari Devi temple,Kasol,209.6,32.1019,76.27,32.0104,77.3166
+Brajeshwari Devi temple,Kaza,581.5,32.1019,76.27,32.2244,78.0723
+Brajeshwari Devi temple,Key Monastery,596.7,32.1019,76.27,32.2973,78.0119
+Brajeshwari Devi temple,Keylong,297.2,32.1019,76.27,32.5718,77.0282
+Brajeshwari Devi temple,Khajjiar,134,32.1019,76.27,32.5486,76.0597
+Brajeshwari Devi temple,Kullu,187.9,32.1019,76.27,31.9566,77.1085
+Brajeshwari Devi temple,Losar,351.7,32.1019,76.27,32.4382,77.7501
+Brajeshwari Devi temple,Manali,228.5,32.1019,76.27,32.2455,77.1873
+Brajeshwari Devi temple,Mandi,126,32.1019,76.27,31.7085,76.9294
+Brajeshwari Devi temple,Manikaran,213.2,32.1019,76.27,32.0273,77.3464
+Brajeshwari Devi temple,Masroor rock-cut temples,36.1,32.1019,76.27,32.0728,76.1373
+Brajeshwari Devi temple,McLeodganj,22.8,32.1019,76.27,32.2353,76.3262
+Brajeshwari Devi temple,Naddi,26.6,32.1019,76.27,32.2496,76.3078
+Brajeshwari Devi temple,Nagrota Bagwan,14.7,32.1019,76.27,32.0958,76.3792
+Brajeshwari Devi temple,Nako,473.4,32.1019,76.27,31.8814,78.6271
+Brajeshwari Devi temple,Nandrool,6.6,32.1019,76.27,32.0836,76.2405
+Brajeshwari Devi temple,Narkanda,273.3,32.1019,76.27,31.2548,77.4613
+Brajeshwari Devi temple,Norbulingka Institute,18.8,32.1019,76.27,32.1982,76.3586
+Brajeshwari Devi temple,Nurpur,58.1,32.1019,76.27,32.2997,75.884
+Brajeshwari Devi temple,Palampur,34.2,32.1019,76.27,32.1093,76.5367
+Brajeshwari Devi temple,Pathankot Cantt station,87,32.1019,76.27,32.2594,75.6365
+Brajeshwari Devi temple,Pathankot Junction,83.6,32.1019,76.27,32.2722,75.6478
+Brajeshwari Devi temple,Pong lake at Nagrota Surian,43.1,32.1019,76.27,32.0507,76.0888
+Brajeshwari Devi temple,Prashar Lake,171.4,32.1019,76.27,31.7545,77.1016
+Brajeshwari Devi temple,Rohtang Pass,288.7,32.1019,76.27,32.371,77.2463
+Brajeshwari Devi temple,Sangla,383.9,32.1019,76.27,31.4282,78.2618
+Brajeshwari Devi temple,Sarahan,329.7,32.1019,76.27,31.5093,77.793
+Brajeshwari Devi temple,Sherabling monastery,58,32.1019,76.27,32.0517,76.6893
+Brajeshwari Devi temple,Shimla,214.4,32.1019,76.27,31.104,77.1708
+Brajeshwari Devi temple,Sissu,265.6,32.1019,76.27,32.4689,77.1323
+Brajeshwari Devi temple,Solang,239.9,32.1019,76.27,32.3161,77.1566
+Brajeshwari Devi temple,Tabo,535.4,32.1019,76.27,32.094,78.3837
+Brajeshwari Devi temple,Tashi Jong,47.6,32.1019,76.27,32.0742,76.6247
+Brajeshwari Devi temple,Tsuglagkhang (Dalai Lama Temple),22.5,32.1019,76.27,32.2324,76.3244
+Brajeshwari Devi temple,Una,90.3,32.1019,76.27,31.5835,76.2351
+Chamba,Chamunda Devi temple,164.5,32.5565,76.125,32.1484,76.4187
+Chamba,Chandigarh,366.7,32.5565,76.125,30.741,76.7821
+Chamba,Chitkul,642.8,32.5565,76.125,31.3518,78.4359
+Chamba,Dalhousie,46.2,32.5565,76.125,32.5436,75.9448
+Chamba,Dalhousie,53.2,32.5565,76.125,32.5387,75.971
+Chamba,Delhi,622.8,32.5565,76.125,28.6315,77.2167
+Chamba,Dharamkot,160.9,32.5565,76.125,32.2455,76.326
+Chamba,Dharamshala,155.8,32.5565,76.125,32.2192,76.3183
+Chamba,Gaggal Airport (DHM),143.3,32.5565,76.125,32.1647,76.2623
+Chamba,Galu Devi temple (Triund trailhead),163.4,32.5565,76.125,32.2546,76.3259
+Chamba,Gushaini,427,32.5565,76.125,31.6373,77.4276
+Chamba,Jalori Pass,440,32.5565,76.125,31.5372,77.3729
+Chamba,Jayanti Mata temple,156.9,32.5565,76.125,32.094,76.2472
+Chamba,Jibhi,427,32.5565,76.125,31.5923,77.3526
+Chamba,Joginder Nagar,218.6,32.5565,76.125,31.9902,76.793
+Chamba,Jwalamukhi temple,180.1,32.5565,76.125,31.8754,76.3245
+Chamba,Kalpa,630.8,32.5565,76.125,31.5332,78.2498
+Chamba,Kangra Fort,154,32.5565,76.125,32.0884,76.2562
+Chamba,Kangra town,151.7,32.5565,76.125,32.1032,76.2724
+Chamba,Kasol,451.8,32.5565,76.125,32.0104,77.3166
+Chamba,Kaza,816.7,32.5565,76.125,32.2244,78.0723
+Chamba,Key Monastery,831.9,32.5565,76.125,32.2973,78.0119
+Chamba,Keylong,539.4,32.5565,76.125,32.5718,77.0282
+Chamba,Khajjiar,22.3,32.5565,76.125,32.5486,76.0597
+Chamba,Kullu,430.1,32.5565,76.125,31.9566,77.1085
+Chamba,Losar,593.9,32.5565,76.125,32.4382,77.7501
+Chamba,Manali,470.7,32.5565,76.125,32.2455,77.1873
+Chamba,Mandi,365.8,32.5565,76.125,31.7085,76.9294
+Chamba,Manikaran,455.4,32.5565,76.125,32.0273,77.3464
+Chamba,Masroor rock-cut temples,149.4,32.5565,76.125,32.0728,76.1373
+Chamba,McLeodganj,159.6,32.5565,76.125,32.2353,76.3262
+Chamba,Naddi,163.5,32.5565,76.125,32.2496,76.3078
+Chamba,Nagrota Bagwan,161.7,32.5565,76.125,32.0958,76.3792
+Chamba,Nako,708.6,32.5565,76.125,31.8814,78.6271
+Chamba,Nandrool,158.4,32.5565,76.125,32.0836,76.2405
+Chamba,Narkanda,481,32.5565,76.125,31.2548,77.4613
+Chamba,Norbulingka Institute,156.4,32.5565,76.125,32.1982,76.3586
+Chamba,Nurpur,97,32.5565,76.125,32.2997,75.884
+Chamba,Palampur,181.2,32.5565,76.125,32.1093,76.5367
+Chamba,Pathankot Cantt station,124.3,32.5565,76.125,32.2594,75.6365
+Chamba,Pathankot Junction,121.8,32.5565,76.125,32.2722,75.6478
+Chamba,Pong lake at Nagrota Surian,153.7,32.5565,76.125,32.0507,76.0888
+Chamba,Prashar Lake,413.7,32.5565,76.125,31.7545,77.1016
+Chamba,Rohtang Pass,530.9,32.5565,76.125,32.371,77.2463
+Chamba,Sangla,619.1,32.5565,76.125,31.4282,78.2618
+Chamba,Sarahan,564.9,32.5565,76.125,31.5093,77.793
+Chamba,Sherabling monastery,204.9,32.5565,76.125,32.0517,76.6893
+Chamba,Shimla,422,32.5565,76.125,31.104,77.1708
+Chamba,Sissu,507.8,32.5565,76.125,32.4689,77.1323
+Chamba,Solang,482.1,32.5565,76.125,32.3161,77.1566
+Chamba,Tabo,770.6,32.5565,76.125,32.094,78.3837
+Chamba,Tashi Jong,194.6,32.5565,76.125,32.0742,76.6247
+Chamba,Tsuglagkhang (Dalai Lama Temple),159.3,32.5565,76.125,32.2324,76.3244
+Chamba,Una,217.4,32.5565,76.125,31.5835,76.2351
+Chamunda Devi temple,Chandigarh,249.9,32.1484,76.4187,30.741,76.7821
+Chamunda Devi temple,Chintpurni,79.5,32.1484,76.4187,31.8068,76.106
+Chamunda Devi temple,Chitkul,392.3,32.1484,76.4187,31.3518,78.4359
+Chamunda Devi temple,Dalhousie,118.3,32.1484,76.4187,32.5436,75.9448
+Chamunda Devi temple,Delhi,512.4,32.1484,76.4187,28.6315,77.2167
+Chamunda Devi temple,Dharamkot,23.6,32.1484,76.4187,32.2455,76.326
+Chamunda Devi temple,Dharamshala,18.4,32.1484,76.4187,32.2192,76.3183
+Chamunda Devi temple,Gaggal Airport (DHM),21.1,32.1484,76.4187,32.1647,76.2623
+Chamunda Devi temple,Galu Devi temple (Triund trailhead),26.1,32.1484,76.4187,32.2546,76.3259
+Chamunda Devi temple,Gushaini,176.5,32.1484,76.4187,31.6373,77.4276
+Chamunda Devi temple,Jalandhar,167.7,32.1484,76.4187,31.3256,75.5792
+Chamunda Devi temple,Jalori Pass,189.5,32.1484,76.4187,31.5372,77.3729
+Chamunda Devi temple,Jayanti Mata temple,26.1,32.1484,76.4187,32.094,76.2472
+Chamunda Devi temple,Jibhi,176.5,32.1484,76.4187,31.5923,77.3526
+Chamunda Devi temple,Joginder Nagar,56.3,32.1484,76.4187,31.9902,76.793
+Chamunda Devi temple,Jwalamukhi temple,63.2,32.1484,76.4187,31.8754,76.3245
+Chamunda Devi temple,Kalpa,380.3,32.1484,76.4187,31.5332,78.2498
+Chamunda Devi temple,Kangra Fort,24.1,32.1484,76.4187,32.0884,76.2562
+Chamunda Devi temple,Kangra town,20.4,32.1484,76.4187,32.1032,76.2724
+Chamunda Devi temple,Kasol,194.4,32.1484,76.4187,32.0104,77.3166
+Chamunda Devi temple,Katra,240.9,32.1484,76.4187,32.9916,74.9318
+Chamunda Devi temple,Kaza,566.2,32.1484,76.4187,32.2244,78.0723
+Chamunda Devi temple,Key Monastery,581.4,32.1484,76.4187,32.2973,78.0119
+Chamunda Devi temple,Keylong,282,32.1484,76.4187,32.5718,77.0282
+Chamunda Devi temple,Khajjiar,146.4,32.1484,76.4187,32.5486,76.0597
+Chamunda Devi temple,Kullu,172.5,32.1484,76.4187,31.9566,77.1085
+Chamunda Devi temple,Losar,336.5,32.1484,76.4187,32.4382,77.7501
+Chamunda Devi temple,Ludhiana,219.8,32.1484,76.4187,30.9122,75.8478
+Chamunda Devi temple,Manali,213.3,32.1484,76.4187,32.2455,77.1873
+Chamunda Devi temple,Mandi,110.7,32.1484,76.4187,31.7085,76.9294
+Chamunda Devi temple,Manikaran,197.9,32.1484,76.4187,32.0273,77.3464
+Chamunda Devi temple,Masroor rock-cut temples,63.1,32.1484,76.4187,32.0728,76.1373
+Chamunda Devi temple,McLeodganj,22.5,32.1484,76.4187,32.2353,76.3262
+Chamunda Devi temple,Naddi,26.1,32.1484,76.4187,32.2496,76.3078
+Chamunda Devi temple,Nagrota Bagwan,9,32.1484,76.4187,32.0958,76.3792
+Chamunda Devi temple,Naina Devi,187.1,32.1484,76.4187,31.3082,76.5362
+Chamunda Devi temple,Nako,458,32.1484,76.4187,31.8814,78.6271
+Chamunda Devi temple,Nandrool,27.6,32.1484,76.4187,32.0836,76.2405
+Chamunda Devi temple,Narkanda,263.6,32.1484,76.4187,31.2548,77.4613
+Chamunda Devi temple,Norbulingka Institute,12.2,32.1484,76.4187,32.1982,76.3586
+Chamunda Devi temple,Nurpur,70.6,32.1484,76.4187,32.2997,75.884
+Chamunda Devi temple,Palampur,18.6,32.1484,76.4187,32.1093,76.5367
+Chamunda Devi temple,Pathankot Cantt station,99.4,32.1484,76.4187,32.2594,75.6365
+Chamunda Devi temple,Pathankot Junction,96,32.1484,76.4187,32.2722,75.6478
+Chamunda Devi temple,Pong lake at Nagrota Surian,70.1,32.1484,76.4187,32.0507,76.0888
+Chamunda Devi temple,Prashar Lake,156.1,32.1484,76.4187,31.7545,77.1016
+Chamunda Devi temple,Rohtang Pass,273.4,32.1484,76.4187,32.371,77.2463
+Chamunda Devi temple,Sangla,368.6,32.1484,76.4187,31.4282,78.2618
+Chamunda Devi temple,Sarahan,314.4,32.1484,76.4187,31.5093,77.793
+Chamunda Devi temple,Sherabling monastery,42.7,32.1484,76.4187,32.0517,76.6893
+Chamunda Devi temple,Shimla,212.9,32.1484,76.4187,31.104,77.1708
+Chamunda Devi temple,Sissu,250.4,32.1484,76.4187,32.4689,77.1323
+Chamunda Devi temple,Solang,224.7,32.1484,76.4187,32.3161,77.1566
+Chamunda Devi temple,Tabo,520,32.1484,76.4187,32.094,78.3837
+Chamunda Devi temple,Tashi Jong,32.3,32.1484,76.4187,32.0742,76.6247
+Chamunda Devi temple,Tsuglagkhang (Dalai Lama Temple),22.1,32.1484,76.4187,32.2324,76.3244
+Chamunda Devi temple,Una,117.4,32.1484,76.4187,31.5835,76.2351
+Chamunda Devi temple,Una,127.9,32.1484,76.4187,31.4685,76.2708
+Chandigarh,Chintpurni,174.6,30.741,76.7821,31.8068,76.106
+Chandigarh,Dalhousie,328.9,30.741,76.7821,32.5387,75.971
+Chandigarh,Dharamshala,243,30.741,76.7821,32.2192,76.3183
+Chandigarh,Gushaini,225.6,30.741,76.7821,31.6373,77.4276
+Chandigarh,Jwalamukhi temple,201.9,30.741,76.7821,31.8754,76.3245
+Chandigarh,Kangra town,222.6,30.741,76.7821,32.1032,76.2724
+Chandigarh,Kasol,251.9,30.741,76.7821,32.0104,77.3166
+Chandigarh,Kaza,452.3,30.741,76.7821,32.2244,78.0723
+Chandigarh,Khajjiar,348.2,30.741,76.7821,32.5486,76.0597
+Chandigarh,Kullu,229,30.741,76.7821,31.9566,77.1085
+Chandigarh,Manali,270.6,30.741,76.7821,32.2455,77.1873
+Chandigarh,McLeodganj,245.5,30.741,76.7821,32.2353,76.3262
+Chandigarh,Naina Devi,106.1,30.741,76.7821,31.3082,76.5362
+Chandigarh,Palampur,257.6,30.741,76.7821,32.1093,76.5367
+Chandigarh,Shimla,123.2,30.741,76.7821,31.104,77.1708
+Chintpurni,Dehra,19.1,31.8068,76.106,31.8787,76.2258
+Chintpurni,Delhi,437.1,31.8068,76.106,28.6315,77.2167
+Chintpurni,Dharamshala,70.8,31.8068,76.106,32.2192,76.3183
+Chintpurni,Gaggal Airport (DHM),63,31.8068,76.106,32.1647,76.2623
+Chintpurni,Jalandhar,86.1,31.8068,76.106,31.3256,75.5792
+Chintpurni,Jwalamukhi temple,31.4,31.8068,76.106,31.8754,76.3245
+Chintpurni,Kangra town,52.2,31.8068,76.106,32.1032,76.2724
+Chintpurni,Katra,237.6,31.8068,76.106,32.9916,74.9318
+Chintpurni,Ludhiana,139.1,31.8068,76.106,30.9122,75.8478
+Chintpurni,McLeodganj,75.7,31.8068,76.106,32.2353,76.3262
+Chintpurni,Naina Devi,111.8,31.8068,76.106,31.3082,76.5362
+Chintpurni,Palampur,87.2,31.8068,76.106,32.1093,76.5367
+Chintpurni,Pathankot Cantt station,92,31.8068,76.106,32.2594,75.6365
+Chintpurni,Una,52.6,31.8068,76.106,31.4685,76.2708
+Chitkul,Dalhousie,596.6,31.3518,78.4359,32.5436,75.9448
+Chitkul,Dharamkot,414.5,31.3518,78.4359,32.2455,76.326
+Chitkul,Dharamshala,410.5,31.3518,78.4359,32.2192,76.3183
+Chitkul,Gaggal Airport (DHM),411.3,31.3518,78.4359,32.1647,76.2623
+Chitkul,Galu Devi temple (Triund trailhead),418.1,31.3518,78.4359,32.2546,76.3259
+Chitkul,Gushaini,233.1,31.3518,78.4359,31.6373,77.4276
+Chitkul,Jalori Pass,202.8,31.3518,78.4359,31.5372,77.3729
+Chitkul,Jayanti Mata temple,412.1,31.3518,78.4359,32.094,76.2472
+Chitkul,Jibhi,215.9,31.3518,78.4359,31.5923,77.3526
+Chitkul,Joginder Nagar,336.3,31.3518,78.4359,31.9902,76.793
+Chitkul,Jwalamukhi temple,399.3,31.3518,78.4359,31.8754,76.3245
+Chitkul,Kalpa,71.2,31.3518,78.4359,31.5332,78.2498
+Chitkul,Kangra Fort,411.2,31.3518,78.4359,32.0884,76.2562
+Chitkul,Kangra town,407.5,31.3518,78.4359,32.1032,76.2724
+Chitkul,Kasol,294.7,31.3518,78.4359,32.0104,77.3166
+Chitkul,Kaza,257.2,31.3518,78.4359,32.2244,78.0723
+Chitkul,Key Monastery,272.4,31.3518,78.4359,32.2973,78.0119
+Chitkul,Keylong,382.5,31.3518,78.4359,32.5718,77.0282
+Chitkul,Kullu,276.8,31.3518,78.4359,31.9566,77.1085
+Chitkul,Losar,315.9,31.3518,78.4359,32.4382,77.7501
+Chitkul,Manali,313.7,31.3518,78.4359,32.2455,77.1873
+Chitkul,Mandi,283.2,31.3518,78.4359,31.7085,76.9294
+Chitkul,Manikaran,298.2,31.3518,78.4359,32.0273,77.3464
+Chitkul,Masroor rock-cut temples,443.2,31.3518,78.4359,32.0728,76.1373
+Chitkul,McLeodganj,414.4,31.3518,78.4359,32.2353,76.3262
+Chitkul,Nako,149,31.3518,78.4359,31.8814,78.6271
+Chitkul,Nandrool,413.6,31.3518,78.4359,32.0836,76.2405
+Chitkul,Narkanda,179.9,31.3518,78.4359,31.2548,77.4613
+Chitkul,Nurpur,544.9,31.3518,78.4359,32.2997,75.884
+Chitkul,Palampur,373.7,31.3518,78.4359,32.1093,76.5367
+Chitkul,Pathankot Cantt station,560,31.3518,78.4359,32.2594,75.6365
+Chitkul,Pathankot Junction,559.8,31.3518,78.4359,32.2722,75.6478
+Chitkul,Prashar Lake,309.3,31.3518,78.4359,31.7545,77.1016
+Chitkul,Rohtang Pass,373.9,31.3518,78.4359,32.371,77.2463
+Chitkul,Sangla,23.7,31.3518,78.4359,31.4282,78.2618
+Chitkul,Sarahan,108.2,31.3518,78.4359,31.5093,77.793
+Chitkul,Shimla,241,31.3518,78.4359,31.104,77.1708
+Chitkul,Sissu,350.8,31.3518,78.4359,32.4689,77.1323
+Chitkul,Solang,325.2,31.3518,78.4359,32.3161,77.1566
+Chitkul,Tabo,211,31.3518,78.4359,32.094,78.3837
+Dalhousie,Delhi,585,32.5387,75.971,28.6315,77.2167
+Dalhousie,Dharamkot,114.7,32.5436,75.9448,32.2455,76.326
+Dalhousie,Dharamshala,109.6,32.5436,75.9448,32.2192,76.3183
+Dalhousie,Dharamshala,118.5,32.5387,75.971,32.2192,76.3183
+Dalhousie,Gaggal Airport (DHM),97.1,32.5436,75.9448,32.1647,76.2623
+Dalhousie,Gaggal Airport (DHM),105.9,32.5387,75.971,32.1647,76.2623
+Dalhousie,Galu Devi temple (Triund trailhead),117.2,32.5436,75.9448,32.2546,76.3259
+Dalhousie,Gushaini,380.8,32.5436,75.9448,31.6373,77.4276
+Dalhousie,Jalandhar,197.2,32.5387,75.971,31.3256,75.5792
+Dalhousie,Jalori Pass,393.8,32.5436,75.9448,31.5372,77.3729
+Dalhousie,Jayanti Mata temple,110.7,32.5436,75.9448,32.094,76.2472
+Dalhousie,Jibhi,380.8,32.5436,75.9448,31.5923,77.3526
+Dalhousie,Joginder Nagar,172.4,32.5436,75.9448,31.9902,76.793
+Dalhousie,Jwalamukhi temple,133.9,32.5436,75.9448,31.8754,76.3245
+Dalhousie,Kalpa,584.6,32.5436,75.9448,31.5332,78.2498
+Dalhousie,Kangra Fort,107.8,32.5436,75.9448,32.0884,76.2562
+Dalhousie,Kangra town,105.5,32.5436,75.9448,32.1032,76.2724
+Dalhousie,Kangra town,114.6,32.5387,75.971,32.1032,76.2724
+Dalhousie,Kasol,405.6,32.5436,75.9448,32.0104,77.3166
+Dalhousie,Kaza,770.5,32.5436,75.9448,32.2244,78.0723
+Dalhousie,Key Monastery,785.7,32.5436,75.9448,32.2973,78.0119
+Dalhousie,Keylong,493.2,32.5436,75.9448,32.5718,77.0282
+Dalhousie,Khajjiar,28.2,32.5436,75.9448,32.5486,76.0597
+Dalhousie,Khajjiar,19.9,32.5387,75.971,32.5486,76.0597
+Dalhousie,Kullu,383.9,32.5436,75.9448,31.9566,77.1085
+Dalhousie,Losar,547.7,32.5436,75.9448,32.4382,77.7501
+Dalhousie,Ludhiana,255.4,32.5387,75.971,30.9122,75.8478
+Dalhousie,Manali,424.5,32.5436,75.9448,32.2455,77.1873
+Dalhousie,Mandi,319.6,32.5436,75.9448,31.7085,76.9294
+Dalhousie,Manikaran,409.2,32.5436,75.9448,32.0273,77.3464
+Dalhousie,Masroor rock-cut temples,103.2,32.5436,75.9448,32.0728,76.1373
+Dalhousie,McLeodganj,113.4,32.5436,75.9448,32.2353,76.3262
+Dalhousie,McLeodganj,123.4,32.5387,75.971,32.2353,76.3262
+Dalhousie,Naddi,117.3,32.5436,75.9448,32.2496,76.3078
+Dalhousie,Nagrota Bagwan,115.5,32.5436,75.9448,32.0958,76.3792
+Dalhousie,Nako,662.4,32.5436,75.9448,31.8814,78.6271
+Dalhousie,Nandrool,112.2,32.5436,75.9448,32.0836,76.2405
+Dalhousie,Narkanda,434.8,32.5436,75.9448,31.2548,77.4613
+Dalhousie,Norbulingka Institute,110.2,32.5436,75.9448,32.1982,76.3586
+Dalhousie,Nurpur,50.8,32.5436,75.9448,32.2997,75.884
+Dalhousie,Palampur,135,32.5436,75.9448,32.1093,76.5367
+Dalhousie,Palampur,143.5,32.5387,75.971,32.1093,76.5367
+Dalhousie,Pathankot Cantt station,78.1,32.5436,75.9448,32.2594,75.6365
+Dalhousie,Pathankot Cantt station,87.5,32.5387,75.971,32.2594,75.6365
+Dalhousie,Pathankot Junction,75.6,32.5436,75.9448,32.2722,75.6478
+Dalhousie,Pong lake at Nagrota Surian,107.5,32.5436,75.9448,32.0507,76.0888
+Dalhousie,Prashar Lake,367.5,32.5436,75.9448,31.7545,77.1016
+Dalhousie,Rohtang Pass,484.7,32.5436,75.9448,32.371,77.2463
+Dalhousie,Sangla,572.9,32.5436,75.9448,31.4282,78.2618
+Dalhousie,Sarahan,518.7,32.5436,75.9448,31.5093,77.793
+Dalhousie,Sherabling monastery,158.7,32.5436,75.9448,32.0517,76.6893
+Dalhousie,Shimla,375.8,32.5436,75.9448,31.104,77.1708
+Dalhousie,Sissu,461.6,32.5436,75.9448,32.4689,77.1323
+Dalhousie,Solang,435.9,32.5436,75.9448,32.3161,77.1566
+Dalhousie,Tabo,724.3,32.5436,75.9448,32.094,78.3837
+Dalhousie,Tashi Jong,148.4,32.5436,75.9448,32.0742,76.6247
+Dalhousie,Tsuglagkhang (Dalai Lama Temple),113.1,32.5436,75.9448,32.2324,76.3244
+Dalhousie,Una,171.2,32.5436,75.9448,31.5835,76.2351
+Dehra,Jwalamukhi temple,12.4,31.8787,76.2258,31.8754,76.3245
+Dehra,Kangra town,33.1,31.8787,76.2258,32.1032,76.2724
+Dehra,Nurpur,84.5,31.8787,76.2258,32.2997,75.884
+Delhi,Dharamshala,505.5,28.6315,77.2167,32.2192,76.3183
+Delhi,Gushaini,488,28.6315,77.2167,31.6373,77.4276
+Delhi,Jwalamukhi temple,464.4,28.6315,77.2167,31.8754,76.3245
+Delhi,Kangra town,485.1,28.6315,77.2167,32.1032,76.2724
+Delhi,Kasol,514.4,28.6315,77.2167,32.0104,77.3166
+Delhi,Kaza,714.8,28.6315,77.2167,32.2244,78.0723
+Delhi,Khajjiar,604.3,28.6315,77.2167,32.5486,76.0597
+Delhi,Kullu,491.4,28.6315,77.2167,31.9566,77.1085
+Delhi,Manali,533.1,28.6315,77.2167,32.2455,77.1873
+Delhi,McLeodganj,508,28.6315,77.2167,32.2353,76.3262
+Delhi,Naina Devi,368.6,28.6315,77.2167,31.3082,76.5362
+Delhi,Palampur,520.1,28.6315,77.2167,32.1093,76.5367
+Delhi,Shimla,382.4,28.6315,77.2167,31.104,77.1708
+Dharamkot,Dharamshala,5.2,32.2455,76.326,32.2192,76.3183
+Dharamkot,Gaggal Airport (DHM),17.6,32.2455,76.326,32.1647,76.2623
+Dharamkot,Galu Devi temple (Triund trailhead),2.6,32.2455,76.326,32.2546,76.3259
+Dharamkot,Gushaini,199.8,32.2455,76.326,31.6373,77.4276
+Dharamkot,Jalori Pass,212.8,32.2455,76.326,31.5372,77.3729
+Dharamkot,Jayanti Mata temple,29.7,32.2455,76.326,32.094,76.2472
+Dharamkot,Jibhi,199.8,32.2455,76.326,31.5923,77.3526
+Dharamkot,Joginder Nagar,79.6,32.2455,76.326,31.9902,76.793
+Dharamkot,Jwalamukhi temple,59.4,32.2455,76.326,31.8754,76.3245
+Dharamkot,Kalpa,403.6,32.2455,76.326,31.5332,78.2498
+Dharamkot,Kangra Fort,27.7,32.2455,76.326,32.0884,76.2562
+Dharamkot,Kangra town,23.9,32.2455,76.326,32.1032,76.2724
+Dharamkot,Kasol,217.6,32.2455,76.326,32.0104,77.3166
+Dharamkot,Kaza,589.5,32.2455,76.326,32.2244,78.0723
+Dharamkot,Key Monastery,604.7,32.2455,76.326,32.2973,78.0119
+Dharamkot,Keylong,305.2,32.2455,76.326,32.5718,77.0282
+Dharamkot,Khajjiar,142.9,32.2455,76.326,32.5486,76.0597
+Dharamkot,Kullu,195.8,32.2455,76.326,31.9566,77.1085
+Dharamkot,Losar,359.7,32.2455,76.326,32.4382,77.7501
+Dharamkot,Manali,236.5,32.2455,76.326,32.2455,77.1873
+Dharamkot,Mandi,134.2,32.2455,76.326,31.7085,76.9294
+Dharamkot,Manikaran,221.1,32.2455,76.326,32.0273,77.3464
+Dharamkot,Masroor rock-cut temples,59.4,32.2455,76.326,32.0728,76.1373
+Dharamkot,McLeodganj,2.8,32.2455,76.326,32.2353,76.3262
+Dharamkot,Naddi,4.2,32.2455,76.326,32.2496,76.3078
+Dharamkot,Nagrota Bagwan,29.1,32.2455,76.326,32.0958,76.3792
+Dharamkot,Nako,481.4,32.2455,76.326,31.8814,78.6271
+Dharamkot,Nandrool,31.2,32.2455,76.326,32.0836,76.2405
+Dharamkot,Narkanda,287.6,32.2455,76.326,31.2548,77.4613
+Dharamkot,Norbulingka Institute,12.1,32.2455,76.326,32.1982,76.3586
+Dharamkot,Nurpur,67,32.2455,76.326,32.2997,75.884
+Dharamkot,Palampur,41.9,32.2455,76.326,32.1093,76.5367
+Dharamkot,Pathankot Cantt station,95.9,32.2455,76.326,32.2594,75.6365
+Dharamkot,Pathankot Junction,92.5,32.2455,76.326,32.2722,75.6478
+Dharamkot,Pong lake at Nagrota Surian,66.4,32.2455,76.326,32.0507,76.0888
+Dharamkot,Prashar Lake,179.4,32.2455,76.326,31.7545,77.1016
+Dharamkot,Rohtang Pass,296.6,32.2455,76.326,32.371,77.2463
+Dharamkot,Sangla,391.9,32.2455,76.326,31.4282,78.2618
+Dharamkot,Sarahan,337.7,32.2455,76.326,31.5093,77.793
+Dharamkot,Sherabling monastery,65.9,32.2455,76.326,32.0517,76.6893
+Dharamkot,Shimla,238.3,32.2455,76.326,31.104,77.1708
+Dharamkot,Sissu,273.6,32.2455,76.326,32.4689,77.1323
+Dharamkot,Solang,247.9,32.2455,76.326,32.3161,77.1566
+Dharamkot,Tabo,543.4,32.2455,76.326,32.094,78.3837
+Dharamkot,Tashi Jong,55.5,32.2455,76.326,32.0742,76.6247
+Dharamkot,Tsuglagkhang (Dalai Lama Temple),2.5,32.2455,76.326,32.2324,76.3244
+Dharamkot,Una,113.6,32.2455,76.326,31.5835,76.2351
+Dharamshala,Gaggal Airport (DHM),12.4,32.2192,76.3183,32.1647,76.2623
+Dharamshala,Galu Devi temple (Triund trailhead),7.7,32.2192,76.3183,32.2546,76.3259
+Dharamshala,Gushaini,194.7,32.2192,76.3183,31.6373,77.4276
+Dharamshala,Jalandhar,160.8,32.2192,76.3183,31.3256,75.5792
+Dharamshala,Jalori Pass,207.6,32.2192,76.3183,31.5372,77.3729
+Dharamshala,Jammu,191.2,32.2192,76.3183,32.7266,74.857
+Dharamshala,Jayanti Mata temple,24.5,32.2192,76.3183,32.094,76.2472
+Dharamshala,Jibhi,194.6,32.2192,76.3183,31.5923,77.3526
+Dharamshala,Joginder Nagar,74.4,32.2192,76.3183,31.9902,76.793
+Dharamshala,Jwalamukhi temple,54.3,32.2192,76.3183,31.8754,76.3245
+Dharamshala,Kalpa,398.5,32.2192,76.3183,31.5332,78.2498
+Dharamshala,Kangra Fort,22.5,32.2192,76.3183,32.0884,76.2562
+Dharamshala,Kangra town,18.8,32.2192,76.3183,32.1032,76.2724
+Dharamshala,Kasol,212.4,32.2192,76.3183,32.0104,77.3166
+Dharamshala,Katra,232.4,32.2192,76.3183,32.9916,74.9318
+Dharamshala,Kaza,584.4,32.2192,76.3183,32.2244,78.0723
+Dharamshala,Key Monastery,599.6,32.2192,76.3183,32.2973,78.0119
+Dharamshala,Keylong,300,32.2192,76.3183,32.5718,77.0282
+Dharamshala,Khajjiar,137.7,32.2192,76.3183,32.5486,76.0597
+Dharamshala,Kullu,190.7,32.2192,76.3183,31.9566,77.1085
+Dharamshala,Losar,354.5,32.2192,76.3183,32.4382,77.7501
+Dharamshala,Ludhiana,212.9,32.2192,76.3183,30.9122,75.8478
+Dharamshala,Manali,231.3,32.2192,76.3183,32.2455,77.1873
+Dharamshala,Mandi,128.9,32.2192,76.3183,31.7085,76.9294
+Dharamshala,Manikaran,216,32.2192,76.3183,32.0273,77.3464
+Dharamshala,Masroor rock-cut temples,54.2,32.2192,76.3183,32.0728,76.1373
+Dharamshala,McLeodganj,3.9,32.2192,76.3183,32.2353,76.3262
+Dharamshala,Naddi,7.8,32.2192,76.3183,32.2496,76.3078
+Dharamshala,Nagrota Bagwan,23.9,32.2192,76.3183,32.0958,76.3792
+Dharamshala,Naina Devi,178.4,32.2192,76.3183,31.3082,76.5362
+Dharamshala,Nako,476.2,32.2192,76.3183,31.8814,78.6271
+Dharamshala,Nandrool,26,32.2192,76.3183,32.0836,76.2405
+Dharamshala,Narkanda,281.8,32.2192,76.3183,31.2548,77.4613
+Dharamshala,Norbulingka Institute,6.9,32.2192,76.3183,32.1982,76.3586
+Dharamshala,Nurpur,61.9,32.2192,76.3183,32.2997,75.884
+Dharamshala,Palampur,36.7,32.2192,76.3183,32.1093,76.5367
+Dharamshala,Pathankot Cantt station,90.7,32.2192,76.3183,32.2594,75.6365
+Dharamshala,Pathankot Junction,87.3,32.2192,76.3183,32.2722,75.6478
+Dharamshala,Pong Dam,88.2,32.2192,76.3183,31.9709,75.9459
+Dharamshala,Pong lake at Nagrota Surian,61.2,32.2192,76.3183,32.0507,76.0888
+Dharamshala,Prashar Lake,174.3,32.2192,76.3183,31.7545,77.1016
+Dharamshala,Rohtang Pass,291.5,32.2192,76.3183,32.371,77.2463
+Dharamshala,Sangla,386.8,32.2192,76.3183,31.4282,78.2618
+Dharamshala,Sarahan,332.6,32.2192,76.3183,31.5093,77.793
+Dharamshala,Sherabling monastery,60.8,32.2192,76.3183,32.0517,76.6893
+Dharamshala,Shimla,232.5,32.2192,76.3183,31.104,77.1708
+Dharamshala,Sissu,268.4,32.2192,76.3183,32.4689,77.1323
+Dharamshala,Solang,242.7,32.2192,76.3183,32.3161,77.1566
+Dharamshala,Tabo,538.2,32.2192,76.3183,32.094,78.3837
+Dharamshala,Tashi Jong,50.4,32.2192,76.3183,32.0742,76.6247
+Dharamshala,Tsuglagkhang (Dalai Lama Temple),3.6,32.2192,76.3183,32.2324,76.3244
+Dharamshala,Una,108.4,32.2192,76.3183,31.5835,76.2351
+Dharamshala,Una,121,32.2192,76.3183,31.4685,76.2708
+Gaggal Airport (DHM),Galu Devi temple (Triund trailhead),20.1,32.1647,76.2623,32.2546,76.3259
+Gaggal Airport (DHM),Gushaini,195.5,32.1647,76.2623,31.6373,77.4276
+Gaggal Airport (DHM),Jalori Pass,208.4,32.1647,76.2623,31.5372,77.3729
+Gaggal Airport (DHM),Jayanti Mata temple,13.5,32.1647,76.2623,32.094,76.2472
+Gaggal Airport (DHM),Jibhi,195.4,32.1647,76.2623,31.5923,77.3526
+Gaggal Airport (DHM),Joginder Nagar,75.3,32.1647,76.2623,31.9902,76.793
+Gaggal Airport (DHM),Jwalamukhi temple,46.8,32.1647,76.2623,31.8754,76.3245
+Gaggal Airport (DHM),Kalpa,399.2,32.1647,76.2623,31.5332,78.2498
+Gaggal Airport (DHM),Kangra Fort,10.6,32.1647,76.2623,32.0884,76.2562
+Gaggal Airport (DHM),Kangra town,8.4,32.1647,76.2623,32.1032,76.2724
+Gaggal Airport (DHM),Kasol,213.2,32.1647,76.2623,32.0104,77.3166
+Gaggal Airport (DHM),Kaza,585.2,32.1647,76.2623,32.2244,78.0723
+Gaggal Airport (DHM),Key Monastery,600.4,32.1647,76.2623,32.2973,78.0119
+Gaggal Airport (DHM),Keylong,300.8,32.1647,76.2623,32.5718,77.0282
+Gaggal Airport (DHM),Khajjiar,125.3,32.1647,76.2623,32.5486,76.0597
+Gaggal Airport (DHM),Kullu,191.5,32.1647,76.2623,31.9566,77.1085
+Gaggal Airport (DHM),Losar,355.3,32.1647,76.2623,32.4382,77.7501
+Gaggal Airport (DHM),Manali,232.2,32.1647,76.2623,32.2455,77.1873
+Gaggal Airport (DHM),Mandi,129.6,32.1647,76.2623,31.7085,76.9294
+Gaggal Airport (DHM),Manikaran,216.8,32.1647,76.2623,32.0273,77.3464
+Gaggal Airport (DHM),Masroor rock-cut temples,30.3,32.1647,76.2623,32.0728,76.1373
+Gaggal Airport (DHM),McLeodganj,16.3,32.1647,76.2623,32.2353,76.3262
+Gaggal Airport (DHM),Naddi,20.1,32.1647,76.2623,32.2496,76.3078
+Gaggal Airport (DHM),Nagrota Bagwan,18.3,32.1647,76.2623,32.0958,76.3792
+Gaggal Airport (DHM),Naina Devi,170.6,32.1647,76.2623,31.3082,76.5362
+Gaggal Airport (DHM),Nako,477,32.1647,76.2623,31.8814,78.6271
+Gaggal Airport (DHM),Nandrool,15.1,32.1647,76.2623,32.0836,76.2405
+Gaggal Airport (DHM),Narkanda,282.6,32.1647,76.2623,31.2548,77.4613
+Gaggal Airport (DHM),Norbulingka Institute,13.1,32.1647,76.2623,32.1982,76.3586
+Gaggal Airport (DHM),Nurpur,49.4,32.1647,76.2623,32.2997,75.884
+Gaggal Airport (DHM),Palampur,37.8,32.1647,76.2623,32.1093,76.5367
+Gaggal Airport (DHM),Pathankot Cantt station,78.3,32.1647,76.2623,32.2594,75.6365
+Gaggal Airport (DHM),Pathankot Junction,74.9,32.1647,76.2623,32.2722,75.6478
+Gaggal Airport (DHM),Pong lake at Nagrota Surian,53.7,32.1647,76.2623,32.0507,76.0888
+Gaggal Airport (DHM),Prashar Lake,175.1,32.1647,76.2623,31.7545,77.1016
+Gaggal Airport (DHM),Rohtang Pass,292.3,32.1647,76.2623,32.371,77.2463
+Gaggal Airport (DHM),Sangla,387.5,32.1647,76.2623,31.4282,78.2618
+Gaggal Airport (DHM),Sarahan,333.3,32.1647,76.2623,31.5093,77.793
+Gaggal Airport (DHM),Sherabling monastery,61.6,32.1647,76.2623,32.0517,76.6893
+Gaggal Airport (DHM),Shimla,224.9,32.1647,76.2623,31.104,77.1708
+Gaggal Airport (DHM),Sissu,269.2,32.1647,76.2623,32.4689,77.1323
+Gaggal Airport (DHM),Solang,243.6,32.1647,76.2623,32.3161,77.1566
+Gaggal Airport (DHM),Tabo,539,32.1647,76.2623,32.094,78.3837
+Gaggal Airport (DHM),Tashi Jong,51.2,32.1647,76.2623,32.0742,76.6247
+Gaggal Airport (DHM),Tsuglagkhang (Dalai Lama Temple),15.9,32.1647,76.2623,32.2324,76.3244
+Gaggal Airport (DHM),Una,100.9,32.1647,76.2623,31.5835,76.2351
+Galu Devi temple (Triund trailhead),Gushaini,202.3,32.2546,76.3259,31.6373,77.4276
+Galu Devi temple (Triund trailhead),Jalori Pass,215.3,32.2546,76.3259,31.5372,77.3729
+Galu Devi temple (Triund trailhead),Jayanti Mata temple,32.2,32.2546,76.3259,32.094,76.2472
+Galu Devi temple (Triund trailhead),Jibhi,202.3,32.2546,76.3259,31.5923,77.3526
+Galu Devi temple (Triund trailhead),Joginder Nagar,82.1,32.2546,76.3259,31.9902,76.793
+Galu Devi temple (Triund trailhead),Jwalamukhi temple,62,32.2546,76.3259,31.8754,76.3245
+Galu Devi temple (Triund trailhead),Kalpa,406.1,32.2546,76.3259,31.5332,78.2498
+Galu Devi temple (Triund trailhead),Kangra Fort,30.2,32.2546,76.3259,32.0884,76.2562
+Galu Devi temple (Triund trailhead),Kangra town,26.4,32.2546,76.3259,32.1032,76.2724
+Galu Devi temple (Triund trailhead),Kasol,220.1,32.2546,76.3259,32.0104,77.3166
+Galu Devi temple (Triund trailhead),Kaza,592,32.2546,76.3259,32.2244,78.0723
+Galu Devi temple (Triund trailhead),Key Monastery,607.3,32.2546,76.3259,32.2973,78.0119
+Galu Devi temple (Triund trailhead),Keylong,307.7,32.2546,76.3259,32.5718,77.0282
+Galu Devi temple (Triund trailhead),Khajjiar,145.4,32.2546,76.3259,32.5486,76.0597
+Galu Devi temple (Triund trailhead),Kullu,198.3,32.2546,76.3259,31.9566,77.1085
+Galu Devi temple (Triund trailhead),Losar,362.2,32.2546,76.3259,32.4382,77.7501
+Galu Devi temple (Triund trailhead),Manali,239,32.2546,76.3259,32.2455,77.1873
+Galu Devi temple (Triund trailhead),Mandi,136.7,32.2546,76.3259,31.7085,76.9294
+Galu Devi temple (Triund trailhead),Manikaran,223.7,32.2546,76.3259,32.0273,77.3464
+Galu Devi temple (Triund trailhead),Masroor rock-cut temples,61.9,32.2546,76.3259,32.0728,76.1373
+Galu Devi temple (Triund trailhead),McLeodganj,5.3,32.2546,76.3259,32.2353,76.3262
+Galu Devi temple (Triund trailhead),Naddi,6.7,32.2546,76.3259,32.2496,76.3078
+Galu Devi temple (Triund trailhead),Nagrota Bagwan,31.6,32.2546,76.3259,32.0958,76.3792
+Galu Devi temple (Triund trailhead),Nako,483.9,32.2546,76.3259,31.8814,78.6271
+Galu Devi temple (Triund trailhead),Nandrool,33.7,32.2546,76.3259,32.0836,76.2405
+Galu Devi temple (Triund trailhead),Narkanda,290.1,32.2546,76.3259,31.2548,77.4613
+Galu Devi temple (Triund trailhead),Norbulingka Institute,14.6,32.2546,76.3259,32.1982,76.3586
+Galu Devi temple (Triund trailhead),Nurpur,69.5,32.2546,76.3259,32.2997,75.884
+Galu Devi temple (Triund trailhead),Palampur,44.4,32.2546,76.3259,32.1093,76.5367
+Galu Devi temple (Triund trailhead),Pathankot Cantt station,98.4,32.2546,76.3259,32.2594,75.6365
+Galu Devi temple (Triund trailhead),Pathankot Junction,95,32.2546,76.3259,32.2722,75.6478
+Galu Devi temple (Triund trailhead),Pong lake at Nagrota Surian,68.9,32.2546,76.3259,32.0507,76.0888
+Galu Devi temple (Triund trailhead),Prashar Lake,181.9,32.2546,76.3259,31.7545,77.1016
+Galu Devi temple (Triund trailhead),Rohtang Pass,299.1,32.2546,76.3259,32.371,77.2463
+Galu Devi temple (Triund trailhead),Sangla,394.4,32.2546,76.3259,31.4282,78.2618
+Galu Devi temple (Triund trailhead),Sarahan,340.2,32.2546,76.3259,31.5093,77.793
+Galu Devi temple (Triund trailhead),Sherabling monastery,68.4,32.2546,76.3259,32.0517,76.6893
+Galu Devi temple (Triund trailhead),Shimla,240.8,32.2546,76.3259,31.104,77.1708
+Galu Devi temple (Triund trailhead),Sissu,276.1,32.2546,76.3259,32.4689,77.1323
+Galu Devi temple (Triund trailhead),Solang,250.4,32.2546,76.3259,32.3161,77.1566
+Galu Devi temple (Triund trailhead),Tabo,545.9,32.2546,76.3259,32.094,78.3837
+Galu Devi temple (Triund trailhead),Tashi Jong,58.1,32.2546,76.3259,32.0742,76.6247
+Galu Devi temple (Triund trailhead),Tsuglagkhang (Dalai Lama Temple),5,32.2546,76.3259,32.2324,76.3244
+Galu Devi temple (Triund trailhead),Una,116.1,32.2546,76.3259,31.5835,76.2351
+Gushaini,Jalori Pass,30.2,31.6373,77.4276,31.5372,77.3729
+Gushaini,Jayanti Mata temple,196.3,31.6373,77.4276,32.094,76.2472
+Gushaini,Jibhi,17.2,31.6373,77.4276,31.5923,77.3526
+Gushaini,Joginder Nagar,120.5,31.6373,77.4276,31.9902,76.793
+Gushaini,Jwalamukhi temple,183.5,31.6373,77.4276,31.8754,76.3245
+Gushaini,Kalpa,221.1,31.6373,77.4276,31.5332,78.2498
+Gushaini,Kangra Fort,195.4,31.6373,77.4276,32.0884,76.2562
+Gushaini,Kangra town,191.7,31.6373,77.4276,32.1032,76.2724
+Gushaini,Kasol,78.9,31.6373,77.4276,32.0104,77.3166
+Gushaini,Kaza,407,31.6373,77.4276,32.2244,78.0723
+Gushaini,Key Monastery,422.2,31.6373,77.4276,32.2973,78.0119
+Gushaini,Keylong,166.6,31.6373,77.4276,32.5718,77.0282
+Gushaini,Khajjiar,409,31.6373,77.4276,32.5486,76.0597
+Gushaini,Kullu,61,31.6373,77.4276,31.9566,77.1085
+Gushaini,Losar,221.1,31.6373,77.4276,32.4382,77.7501
+Gushaini,Manali,97.9,31.6373,77.4276,32.2455,77.1873
+Gushaini,Mandi,67.4,31.6373,77.4276,31.7085,76.9294
+Gushaini,Manikaran,82.4,31.6373,77.4276,32.0273,77.3464
+Gushaini,Masroor rock-cut temples,227.4,31.6373,77.4276,32.0728,76.1373
+Gushaini,McLeodganj,198.6,31.6373,77.4276,32.2353,76.3262
+Gushaini,Naddi,202.4,31.6373,77.4276,32.2496,76.3078
+Gushaini,Nagrota Bagwan,180.3,31.6373,77.4276,32.0958,76.3792
+Gushaini,Nako,298.8,31.6373,77.4276,31.8814,78.6271
+Gushaini,Nandrool,197.8,31.6373,77.4276,32.0836,76.2405
+Gushaini,Narkanda,104.4,31.6373,77.4276,31.2548,77.4613
+Gushaini,Norbulingka Institute,188.3,31.6373,77.4276,32.1982,76.3586
+Gushaini,Nurpur,329.1,31.6373,77.4276,32.2997,75.884
+Gushaini,Palampur,157.9,31.6373,77.4276,32.1093,76.5367
+Gushaini,Pathankot Cantt station,344.2,31.6373,77.4276,32.2594,75.6365
+Gushaini,Pathankot Junction,344,31.6373,77.4276,32.2722,75.6478
+Gushaini,Pong lake at Nagrota Surian,226.5,31.6373,77.4276,32.0507,76.0888
+Gushaini,Prashar Lake,93.5,31.6373,77.4276,31.7545,77.1016
+Gushaini,Rohtang Pass,158.1,31.6373,77.4276,32.371,77.2463
+Gushaini,Sangla,209.4,31.6373,77.4276,31.4282,78.2618
+Gushaini,Sarahan,155.1,31.6373,77.4276,31.5093,77.793
+Gushaini,Sherabling monastery,139.8,31.6373,77.4276,32.0517,76.6893
+Gushaini,Shimla,165.3,31.6373,77.4276,31.104,77.1708
+Gushaini,Sissu,135,31.6373,77.4276,32.4689,77.1323
+Gushaini,Solang,109.4,31.6373,77.4276,32.3161,77.1566
+Gushaini,Tabo,360.8,31.6373,77.4276,32.094,78.3837
+Gushaini,Tashi Jong,146.6,31.6373,77.4276,32.0742,76.6247
+Gushaini,Tsuglagkhang (Dalai Lama Temple),198.2,31.6373,77.4276,32.2324,76.3244
+Gushaini,Una,216.3,31.6373,77.4276,31.5835,76.2351
+Jalandhar,Jwalamukhi temple,119.7,31.3256,75.5792,31.8754,76.3245
+Jalandhar,Kangra town,140.4,31.3256,75.5792,32.1032,76.2724
+Jalandhar,Khajjiar,216.5,31.3256,75.5792,32.5486,76.0597
+Jalandhar,Manali,312.6,31.3256,75.5792,32.2455,77.1873
+Jalandhar,McLeodganj,163.3,31.3256,75.5792,32.2353,76.3262
+Jalandhar,Naina Devi,127.5,31.3256,75.5792,31.3082,76.5362
+Jalandhar,Palampur,175.4,31.3256,75.5792,32.1093,76.5367
+Jalandhar,Shimla,262.5,31.3256,75.5792,31.104,77.1708
+Jalori Pass,Jayanti Mata temple,209.2,31.5372,77.3729,32.094,76.2472
+Jalori Pass,Jibhi,13,31.5372,77.3729,31.5923,77.3526
+Jalori Pass,Joginder Nagar,133.5,31.5372,77.3729,31.9902,76.793
+Jalori Pass,Jwalamukhi temple,196.5,31.5372,77.3729,31.8754,76.3245
+Jalori Pass,Kalpa,190.8,31.5372,77.3729,31.5332,78.2498
+Jalori Pass,Kangra Fort,208.4,31.5372,77.3729,32.0884,76.2562
+Jalori Pass,Kangra town,204.6,31.5372,77.3729,32.1032,76.2724
+Jalori Pass,Kasol,91.8,31.5372,77.3729,32.0104,77.3166
+Jalori Pass,Kaza,376.8,31.5372,77.3729,32.2244,78.0723
+Jalori Pass,Key Monastery,392,31.5372,77.3729,32.2973,78.0119
+Jalori Pass,Keylong,179.6,31.5372,77.3729,32.5718,77.0282
+Jalori Pass,Khajjiar,421.9,31.5372,77.3729,32.5486,76.0597
+Jalori Pass,Kullu,73.9,31.5372,77.3729,31.9566,77.1085
+Jalori Pass,Losar,234.1,31.5372,77.3729,32.4382,77.7501
+Jalori Pass,Manali,110.9,31.5372,77.3729,32.2455,77.1873
+Jalori Pass,Mandi,80.3,31.5372,77.3729,31.7085,76.9294
+Jalori Pass,Manikaran,95.4,31.5372,77.3729,32.0273,77.3464
+Jalori Pass,Masroor rock-cut temples,240.4,31.5372,77.3729,32.0728,76.1373
+Jalori Pass,McLeodganj,211.5,31.5372,77.3729,32.2353,76.3262
+Jalori Pass,Naddi,215.3,31.5372,77.3729,32.2496,76.3078
+Jalori Pass,Nagrota Bagwan,193.3,31.5372,77.3729,32.0958,76.3792
+Jalori Pass,Nako,268.6,31.5372,77.3729,31.8814,78.6271
+Jalori Pass,Nandrool,210.7,31.5372,77.3729,32.0836,76.2405
+Jalori Pass,Narkanda,74.1,31.5372,77.3729,31.2548,77.4613
+Jalori Pass,Norbulingka Institute,201.3,31.5372,77.3729,32.1982,76.3586
+Jalori Pass,Nurpur,342.1,31.5372,77.3729,32.2997,75.884
+Jalori Pass,Palampur,170.9,31.5372,77.3729,32.1093,76.5367
+Jalori Pass,Pathankot Cantt station,357.1,31.5372,77.3729,32.2594,75.6365
+Jalori Pass,Pathankot Junction,357,31.5372,77.3729,32.2722,75.6478
+Jalori Pass,Pong lake at Nagrota Surian,239.4,31.5372,77.3729,32.0507,76.0888
+Jalori Pass,Prashar Lake,106.5,31.5372,77.3729,31.7545,77.1016
+Jalori Pass,Rohtang Pass,171.1,31.5372,77.3729,32.371,77.2463
+Jalori Pass,Sangla,179.1,31.5372,77.3729,31.4282,78.2618
+Jalori Pass,Sarahan,124.9,31.5372,77.3729,31.5093,77.793
+Jalori Pass,Sherabling monastery,152.8,31.5372,77.3729,32.0517,76.6893
+Jalori Pass,Shimla,135.1,31.5372,77.3729,31.104,77.1708
+Jalori Pass,Sissu,148,31.5372,77.3729,32.4689,77.1323
+Jalori Pass,Solang,122.3,31.5372,77.3729,32.3161,77.1566
+Jalori Pass,Tabo,330.6,31.5372,77.3729,32.094,78.3837
+Jalori Pass,Tashi Jong,159.6,31.5372,77.3729,32.0742,76.6247
+Jalori Pass,Tsuglagkhang (Dalai Lama Temple),211.2,31.5372,77.3729,32.2324,76.3244
+Jalori Pass,Una,229.2,31.5372,77.3729,31.5835,76.2351
+Jammu,Kangra town,187.3,32.7266,74.857,32.1032,76.2724
+Jammu,Pathankot Cantt station,108.1,32.7266,74.857,32.2594,75.6365
+Jawali,Kangra town,49.6,32.1522,76.0185,32.1032,76.2724
+Jayanti Mata temple,Jibhi,196.2,32.094,76.2472,31.5923,77.3526
+Jayanti Mata temple,Joginder Nagar,77.2,32.094,76.2472,31.9902,76.793
+Jayanti Mata temple,Jwalamukhi temple,37.5,32.094,76.2472,31.8754,76.3245
+Jayanti Mata temple,Kalpa,400.1,32.094,76.2472,31.5332,78.2498
+Jayanti Mata temple,Kangra Fort,3.8,32.094,76.2472,32.0884,76.2562
+Jayanti Mata temple,Kangra town,5.8,32.094,76.2472,32.1032,76.2724
+Jayanti Mata temple,Kasol,214.1,32.094,76.2472,32.0104,77.3166
+Jayanti Mata temple,Kaza,586,32.094,76.2472,32.2244,78.0723
+Jayanti Mata temple,Key Monastery,601.2,32.094,76.2472,32.2973,78.0119
+Jayanti Mata temple,Keylong,301.6,32.094,76.2472,32.5718,77.0282
+Jayanti Mata temple,Khajjiar,138.8,32.094,76.2472,32.5486,76.0597
+Jayanti Mata temple,Kullu,192.3,32.094,76.2472,31.9566,77.1085
+Jayanti Mata temple,Losar,356.1,32.094,76.2472,32.4382,77.7501
+Jayanti Mata temple,Manali,233,32.094,76.2472,32.2455,77.1873
+Jayanti Mata temple,Mandi,130.4,32.094,76.2472,31.7085,76.9294
+Jayanti Mata temple,Manikaran,217.6,32.094,76.2472,32.0273,77.3464
+Jayanti Mata temple,Masroor rock-cut temples,37.4,32.094,76.2472,32.0728,76.1373
+Jayanti Mata temple,McLeodganj,28.4,32.094,76.2472,32.2353,76.3262
+Jayanti Mata temple,Naddi,32.2,32.094,76.2472,32.2496,76.3078
+Jayanti Mata temple,Nagrota Bagwan,20.3,32.094,76.2472,32.0958,76.3792
+Jayanti Mata temple,Nako,477.8,32.094,76.2472,31.8814,78.6271
+Jayanti Mata temple,Nandrool,3.1,32.094,76.2472,32.0836,76.2405
+Jayanti Mata temple,Narkanda,274.7,32.094,76.2472,31.2548,77.4613
+Jayanti Mata temple,Norbulingka Institute,24.4,32.094,76.2472,32.1982,76.3586
+Jayanti Mata temple,Nurpur,63,32.094,76.2472,32.2997,75.884
+Jayanti Mata temple,Palampur,39.8,32.094,76.2472,32.1093,76.5367
+Jayanti Mata temple,Pathankot Cantt station,91.9,32.094,76.2472,32.2594,75.6365
+Jayanti Mata temple,Pathankot Junction,88.4,32.094,76.2472,32.2722,75.6478
+Jayanti Mata temple,Pong lake at Nagrota Surian,44.4,32.094,76.2472,32.0507,76.0888
+Jayanti Mata temple,Prashar Lake,175.9,32.094,76.2472,31.7545,77.1016
+Jayanti Mata temple,Rohtang Pass,293.1,32.094,76.2472,32.371,77.2463
+Jayanti Mata temple,Sangla,388.4,32.094,76.2472,31.4282,78.2618
+Jayanti Mata temple,Sarahan,334.1,32.094,76.2472,31.5093,77.793
+Jayanti Mata temple,Sherabling monastery,63.6,32.094,76.2472,32.0517,76.6893
+Jayanti Mata temple,Shimla,215.7,32.094,76.2472,31.104,77.1708
+Jayanti Mata temple,Sissu,270,32.094,76.2472,32.4689,77.1323
+Jayanti Mata temple,Solang,244.4,32.094,76.2472,32.3161,77.1566
+Jayanti Mata temple,Tabo,539.8,32.094,76.2472,32.094,78.3837
+Jayanti Mata temple,Tashi Jong,53.2,32.094,76.2472,32.0742,76.6247
+Jayanti Mata temple,Tsuglagkhang (Dalai Lama Temple),28.1,32.094,76.2472,32.2324,76.3244
+Jayanti Mata temple,Una,91.7,32.094,76.2472,31.5835,76.2351
+Jibhi,Joginder Nagar,120.5,31.5923,77.3526,31.9902,76.793
+Jibhi,Jwalamukhi temple,183.5,31.5923,77.3526,31.8754,76.3245
+Jibhi,Kalpa,203.8,31.5923,77.3526,31.5332,78.2498
+Jibhi,Kangra Fort,195.4,31.5923,77.3526,32.0884,76.2562
+Jibhi,Kangra town,191.6,31.5923,77.3526,32.1032,76.2724
+Jibhi,Kasol,78.8,31.5923,77.3526,32.0104,77.3166
+Jibhi,Kaza,389.8,31.5923,77.3526,32.2244,78.0723
+Jibhi,Key Monastery,405,31.5923,77.3526,32.2973,78.0119
+Jibhi,Keylong,166.6,31.5923,77.3526,32.5718,77.0282
+Jibhi,Khajjiar,408.9,31.5923,77.3526,32.5486,76.0597
+Jibhi,Kullu,60.9,31.5923,77.3526,31.9566,77.1085
+Jibhi,Losar,221.1,31.5923,77.3526,32.4382,77.7501
+Jibhi,Manali,97.9,31.5923,77.3526,32.2455,77.1873
+Jibhi,Mandi,67.3,31.5923,77.3526,31.7085,76.9294
+Jibhi,Manikaran,82.4,31.5923,77.3526,32.0273,77.3464
+Jibhi,Masroor rock-cut temples,227.4,31.5923,77.3526,32.0728,76.1373
+Jibhi,McLeodganj,198.5,31.5923,77.3526,32.2353,76.3262
+Jibhi,Naddi,202.3,31.5923,77.3526,32.2496,76.3078
+Jibhi,Nagrota Bagwan,180.3,31.5923,77.3526,32.0958,76.3792
+Jibhi,Nako,281.6,31.5923,77.3526,31.8814,78.6271
+Jibhi,Nandrool,197.7,31.5923,77.3526,32.0836,76.2405
+Jibhi,Narkanda,87.1,31.5923,77.3526,31.2548,77.4613
+Jibhi,Norbulingka Institute,188.3,31.5923,77.3526,32.1982,76.3586
+Jibhi,Nurpur,329.1,31.5923,77.3526,32.2997,75.884
+Jibhi,Palampur,157.9,31.5923,77.3526,32.1093,76.5367
+Jibhi,Pathankot Cantt station,344.1,31.5923,77.3526,32.2594,75.6365
+Jibhi,Pathankot Junction,344,31.5923,77.3526,32.2722,75.6478
+Jibhi,Pong lake at Nagrota Surian,226.4,31.5923,77.3526,32.0507,76.0888
+Jibhi,Prashar Lake,93.5,31.5923,77.3526,31.7545,77.1016
+Jibhi,Rohtang Pass,158.1,31.5923,77.3526,32.371,77.2463
+Jibhi,Sangla,192.1,31.5923,77.3526,31.4282,78.2618
+Jibhi,Sarahan,137.9,31.5923,77.3526,31.5093,77.793
+Jibhi,Sherabling monastery,139.8,31.5923,77.3526,32.0517,76.6893
+Jibhi,Shimla,148.1,31.5923,77.3526,31.104,77.1708
+Jibhi,Sissu,135,31.5923,77.3526,32.4689,77.1323
+Jibhi,Solang,109.3,31.5923,77.3526,32.3161,77.1566
+Jibhi,Tabo,343.6,31.5923,77.3526,32.094,78.3837
+Jibhi,Tashi Jong,146.6,31.5923,77.3526,32.0742,76.6247
+Jibhi,Tsuglagkhang (Dalai Lama Temple),198.2,31.5923,77.3526,32.2324,76.3244
+Jibhi,Una,216.2,31.5923,77.3526,31.5835,76.2351
+Joginder Nagar,Jwalamukhi temple,97.8,31.9902,76.793,31.8754,76.3245
+Joginder Nagar,Kalpa,324.3,31.9902,76.793,31.5332,78.2498
+Joginder Nagar,Kangra Fort,75.2,31.9902,76.793,32.0884,76.2562
+Joginder Nagar,Kangra town,71.5,31.9902,76.793,32.1032,76.2724
+Joginder Nagar,Kasol,138.3,31.9902,76.793,32.0104,77.3166
+Joginder Nagar,Kaza,510.2,31.9902,76.793,32.2244,78.0723
+Joginder Nagar,Key Monastery,525.4,31.9902,76.793,32.2973,78.0119
+Joginder Nagar,Keylong,225.9,31.9902,76.793,32.5718,77.0282
+Joginder Nagar,Khajjiar,200.6,31.9902,76.793,32.5486,76.0597
+Joginder Nagar,Kullu,116.5,31.9902,76.793,31.9566,77.1085
+Joginder Nagar,Losar,280.4,31.9902,76.793,32.4382,77.7501
+Joginder Nagar,Manali,157.2,31.9902,76.793,32.2455,77.1873
+Joginder Nagar,Mandi,54.7,31.9902,76.793,31.7085,76.9294
+Joginder Nagar,Manikaran,141.9,31.9902,76.793,32.0273,77.3464
+Joginder Nagar,Masroor rock-cut temples,114.3,31.9902,76.793,32.0728,76.1373
+Joginder Nagar,McLeodganj,78.4,31.9902,76.793,32.2353,76.3262
+Joginder Nagar,Naddi,82.1,31.9902,76.793,32.2496,76.3078
+Joginder Nagar,Nagrota Bagwan,60.1,31.9902,76.793,32.0958,76.3792
+Joginder Nagar,Nako,402.1,31.9902,76.793,31.8814,78.6271
+Joginder Nagar,Nandrool,78.7,31.9902,76.793,32.0836,76.2405
+Joginder Nagar,Narkanda,207.6,31.9902,76.793,31.2548,77.4613
+Joginder Nagar,Norbulingka Institute,68.1,31.9902,76.793,32.1982,76.3586
+Joginder Nagar,Nurpur,124.7,31.9902,76.793,32.2997,75.884
+Joginder Nagar,Palampur,37.7,31.9902,76.793,32.1093,76.5367
+Joginder Nagar,Pathankot Cantt station,153.6,31.9902,76.793,32.2594,75.6365
+Joginder Nagar,Pathankot Junction,150.2,31.9902,76.793,32.2722,75.6478
+Joginder Nagar,Pong lake at Nagrota Surian,121.2,31.9902,76.793,32.0507,76.0888
+Joginder Nagar,Prashar Lake,100.1,31.9902,76.793,31.7545,77.1016
+Joginder Nagar,Rohtang Pass,217.3,31.9902,76.793,32.371,77.2463
+Joginder Nagar,Sangla,312.6,31.9902,76.793,31.4282,78.2618
+Joginder Nagar,Sarahan,258.4,31.9902,76.793,31.5093,77.793
+Joginder Nagar,Sherabling monastery,19.6,31.9902,76.793,32.0517,76.6893
+Joginder Nagar,Shimla,182.8,31.9902,76.793,31.104,77.1708
+Joginder Nagar,Sissu,194.3,31.9902,76.793,32.4689,77.1323
+Joginder Nagar,Solang,168.6,31.9902,76.793,32.3161,77.1566
+Joginder Nagar,Tabo,464,31.9902,76.793,32.094,78.3837
+Joginder Nagar,Tashi Jong,26.4,31.9902,76.793,32.0742,76.6247
+Joginder Nagar,Tsuglagkhang (Dalai Lama Temple),78,31.9902,76.793,32.2324,76.3244
+Joginder Nagar,Una,185.2,31.9902,76.793,31.5835,76.2351
+Jwalamukhi temple,Kalpa,387.3,31.8754,76.3245,31.5332,78.2498
+Jwalamukhi temple,Kangra Fort,34,31.8754,76.3245,32.0884,76.2562
+Jwalamukhi temple,Kangra town,36.1,31.8754,76.3245,32.1032,76.2724
+Jwalamukhi temple,Kasol,210,31.8754,76.3245,32.0104,77.3166
+Jwalamukhi temple,Katra,258.2,31.8754,76.3245,32.9916,74.9318
+Jwalamukhi temple,Kaza,573.2,31.8754,76.3245,32.2244,78.0723
+Jwalamukhi temple,Key Monastery,588.5,31.8754,76.3245,32.2973,78.0119
+Jwalamukhi temple,Keylong,297.8,31.8754,76.3245,32.5718,77.0282
+Jwalamukhi temple,Khajjiar,162.1,31.8754,76.3245,32.5486,76.0597
+Jwalamukhi temple,Kullu,186.9,31.8754,76.3245,31.9566,77.1085
+Jwalamukhi temple,Losar,352.3,31.8754,76.3245,32.4382,77.7501
+Jwalamukhi temple,Ludhiana,171.8,31.8754,76.3245,30.9122,75.8478
+Jwalamukhi temple,Manali,229,31.8754,76.3245,32.2455,77.1873
+Jwalamukhi temple,Mandi,122.2,31.8754,76.3245,31.7085,76.9294
+Jwalamukhi temple,Manikaran,213.6,31.8754,76.3245,32.0273,77.3464
+Jwalamukhi temple,Masroor rock-cut temples,43.7,31.8754,76.3245,32.0728,76.1373
+Jwalamukhi temple,McLeodganj,58.2,31.8754,76.3245,32.2353,76.3262
+Jwalamukhi temple,Naddi,62,31.8754,76.3245,32.2496,76.3078
+Jwalamukhi temple,Nagrota Bagwan,53.3,31.8754,76.3245,32.0958,76.3792
+Jwalamukhi temple,Naina Devi,139.1,31.8754,76.3245,31.3082,76.5362
+Jwalamukhi temple,Nako,465.1,31.8754,76.3245,31.8814,78.6271
+Jwalamukhi temple,Nandrool,39.1,31.8754,76.3245,32.0836,76.2405
+Jwalamukhi temple,Narkanda,239.1,31.8754,76.3245,31.2548,77.4613
+Jwalamukhi temple,Norbulingka Institute,54.2,31.8754,76.3245,32.1982,76.3586
+Jwalamukhi temple,Nurpur,96.7,31.8754,76.3245,32.2997,75.884
+Jwalamukhi temple,Palampur,61.3,31.8754,76.3245,32.1093,76.5367
+Jwalamukhi temple,Pathankot Cantt station,116.6,31.8754,76.3245,32.2594,75.6365
+Jwalamukhi temple,Pathankot Junction,113.2,31.8754,76.3245,32.2722,75.6478
+Jwalamukhi temple,Pong lake at Nagrota Surian,44.9,31.8754,76.3245,32.0507,76.0888
+Jwalamukhi temple,Prashar Lake,170.5,31.8754,76.3245,31.7545,77.1016
+Jwalamukhi temple,Rohtang Pass,289.2,31.8754,76.3245,32.371,77.2463
+Jwalamukhi temple,Sangla,375.6,31.8754,76.3245,31.4282,78.2618
+Jwalamukhi temple,Sarahan,321.4,31.8754,76.3245,31.5093,77.793
+Jwalamukhi temple,Sherabling monastery,84.1,31.8754,76.3245,32.0517,76.6893
+Jwalamukhi temple,Shimla,180.1,31.8754,76.3245,31.104,77.1708
+Jwalamukhi temple,Sissu,266.2,31.8754,76.3245,32.4689,77.1323
+Jwalamukhi temple,Solang,240.5,31.8754,76.3245,32.3161,77.1566
+Jwalamukhi temple,Tabo,527.1,31.8754,76.3245,32.094,78.3837
+Jwalamukhi temple,Tashi Jong,73.7,31.8754,76.3245,32.0742,76.6247
+Jwalamukhi temple,Tsuglagkhang (Dalai Lama Temple),57.9,31.8754,76.3245,32.2324,76.3244
+Jwalamukhi temple,Una,69.2,31.8754,76.3245,31.5835,76.2351
+Jwalamukhi temple,Una,79.9,31.8754,76.3245,31.4685,76.2708
+Kalpa,Kangra Fort,399.2,31.5332,78.2498,32.0884,76.2562
+Kalpa,Kangra town,395.4,31.5332,78.2498,32.1032,76.2724
+Kalpa,Kasol,282.6,31.5332,78.2498,32.0104,77.3166
+Kalpa,Kaza,215.4,31.5332,78.2498,32.2244,78.0723
+Kalpa,Key Monastery,230.6,31.5332,78.2498,32.2973,78.0119
+Kalpa,Keylong,370.4,31.5332,78.2498,32.5718,77.0282
+Kalpa,Khajjiar,612.8,31.5332,78.2498,32.5486,76.0597
+Kalpa,Kullu,264.7,31.5332,78.2498,31.9566,77.1085
+Kalpa,Losar,274.1,31.5332,78.2498,32.4382,77.7501
+Kalpa,Manali,301.7,31.5332,78.2498,32.2455,77.1873
+Kalpa,Mandi,271.2,31.5332,78.2498,31.7085,76.9294
+Kalpa,Manikaran,286.2,31.5332,78.2498,32.0273,77.3464
+Kalpa,Masroor rock-cut temples,431.2,31.5332,78.2498,32.0728,76.1373
+Kalpa,McLeodganj,402.4,31.5332,78.2498,32.2353,76.3262
+Kalpa,Naddi,406.1,31.5332,78.2498,32.2496,76.3078
+Kalpa,Nagrota Bagwan,384.1,31.5332,78.2498,32.0958,76.3792
+Kalpa,Nako,107.2,31.5332,78.2498,31.8814,78.6271
+Kalpa,Nandrool,401.6,31.5332,78.2498,32.0836,76.2405
+Kalpa,Narkanda,167.9,31.5332,78.2498,31.2548,77.4613
+Kalpa,Norbulingka Institute,392.1,31.5332,78.2498,32.1982,76.3586
+Kalpa,Nurpur,532.9,31.5332,78.2498,32.2997,75.884
+Kalpa,Palampur,361.7,31.5332,78.2498,32.1093,76.5367
+Kalpa,Pathankot Cantt station,547.9,31.5332,78.2498,32.2594,75.6365
+Kalpa,Pathankot Junction,547.8,31.5332,78.2498,32.2722,75.6478
+Kalpa,Pong lake at Nagrota Surian,430.2,31.5332,78.2498,32.0507,76.0888
+Kalpa,Prashar Lake,297.3,31.5332,78.2498,31.7545,77.1016
+Kalpa,Rohtang Pass,361.9,31.5332,78.2498,32.371,77.2463
+Kalpa,Sangla,47.5,31.5332,78.2498,31.4282,78.2618
+Kalpa,Sarahan,96.2,31.5332,78.2498,31.5093,77.793
+Kalpa,Sherabling monastery,343.6,31.5332,78.2498,32.0517,76.6893
+Kalpa,Shimla,228.9,31.5332,78.2498,31.104,77.1708
+Kalpa,Sissu,338.8,31.5332,78.2498,32.4689,77.1323
+Kalpa,Solang,313.1,31.5332,78.2498,32.3161,77.1566
+Kalpa,Tabo,169.2,31.5332,78.2498,32.094,78.3837
+Kalpa,Tashi Jong,350.4,31.5332,78.2498,32.0742,76.6247
+Kalpa,Tsuglagkhang (Dalai Lama Temple),402,31.5332,78.2498,32.2324,76.3244
+Kalpa,Una,420,31.5332,78.2498,31.5835,76.2351
+Kangra Fort,Kangra town,2.9,32.0884,76.2562,32.1032,76.2724
+Kangra Fort,Kasol,213.2,32.0884,76.2562,32.0104,77.3166
+Kangra Fort,Kaza,585.1,32.0884,76.2562,32.2244,78.0723
+Kangra Fort,Key Monastery,600.3,32.0884,76.2562,32.2973,78.0119
+Kangra Fort,Keylong,300.8,32.0884,76.2562,32.5718,77.0282
+Kangra Fort,Khajjiar,135.9,32.0884,76.2562,32.5486,76.0597
+Kangra Fort,Kullu,191.5,32.0884,76.2562,31.9566,77.1085
+Kangra Fort,Losar,355.3,32.0884,76.2562,32.4382,77.7501
+Kangra Fort,Manali,232.1,32.0884,76.2562,32.2455,77.1873
+Kangra Fort,Mandi,129.6,32.0884,76.2562,31.7085,76.9294
+Kangra Fort,Manikaran,216.8,32.0884,76.2562,32.0273,77.3464
+Kangra Fort,Masroor rock-cut temples,33.9,32.0884,76.2562,32.0728,76.1373
+Kangra Fort,McLeodganj,26.4,32.0884,76.2562,32.2353,76.3262
+Kangra Fort,Naddi,30.2,32.0884,76.2562,32.2496,76.3078
+Kangra Fort,Nagrota Bagwan,18.3,32.0884,76.2562,32.0958,76.3792
+Kangra Fort,Nako,477,32.0884,76.2562,31.8814,78.6271
+Kangra Fort,Nandrool,5.3,32.0884,76.2562,32.0836,76.2405
+Kangra Fort,Narkanda,271.1,32.0884,76.2562,31.2548,77.4613
+Kangra Fort,Norbulingka Institute,22.4,32.0884,76.2562,32.1982,76.3586
+Kangra Fort,Nurpur,60.1,32.0884,76.2562,32.2997,75.884
+Kangra Fort,Palampur,37.8,32.0884,76.2562,32.1093,76.5367
+Kangra Fort,Pathankot Cantt station,89,32.0884,76.2562,32.2594,75.6365
+Kangra Fort,Pathankot Junction,85.5,32.0884,76.2562,32.2722,75.6478
+Kangra Fort,Pong lake at Nagrota Surian,40.9,32.0884,76.2562,32.0507,76.0888
+Kangra Fort,Prashar Lake,175,32.0884,76.2562,31.7545,77.1016
+Kangra Fort,Rohtang Pass,292.2,32.0884,76.2562,32.371,77.2463
+Kangra Fort,Sangla,387.5,32.0884,76.2562,31.4282,78.2618
+Kangra Fort,Sarahan,333.3,32.0884,76.2562,31.5093,77.793
+Kangra Fort,Sherabling monastery,61.5,32.0884,76.2562,32.0517,76.6893
+Kangra Fort,Shimla,212.2,32.0884,76.2562,31.104,77.1708
+Kangra Fort,Sissu,269.2,32.0884,76.2562,32.4689,77.1323
+Kangra Fort,Solang,243.5,32.0884,76.2562,32.3161,77.1566
+Kangra Fort,Tabo,539,32.0884,76.2562,32.094,78.3837
+Kangra Fort,Tashi Jong,51.2,32.0884,76.2562,32.0742,76.6247
+Kangra Fort,Tsuglagkhang (Dalai Lama Temple),26,32.0884,76.2562,32.2324,76.3244
+Kangra Fort,Una,88.1,32.0884,76.2562,31.5835,76.2351
+Kangra town,Kasol,209.5,32.1032,76.2724,32.0104,77.3166
+Kangra town,Katra,228.5,32.1032,76.2724,32.9916,74.9318
+Kangra town,Kaza,581.4,32.1032,76.2724,32.2244,78.0723
+Kangra town,Key Monastery,596.6,32.1032,76.2724,32.2973,78.0119
+Kangra town,Keylong,297.1,32.1032,76.2724,32.5718,77.0282
+Kangra town,Khajjiar,133.7,32.1032,76.2724,32.5486,76.0597
+Kangra town,Kullu,187.7,32.1032,76.2724,31.9566,77.1085
+Kangra town,Losar,351.6,32.1032,76.2724,32.4382,77.7501
+Kangra town,Ludhiana,192.5,32.1032,76.2724,30.9122,75.8478
+Kangra town,Manali,228.4,32.1032,76.2724,32.2455,77.1873
+Kangra town,Mandi,125.8,32.1032,76.2724,31.7085,76.9294
+Kangra town,Manikaran,213,32.1032,76.2724,32.0273,77.3464
+Kangra town,Masroor rock-cut temples,36,32.1032,76.2724,32.0728,76.1373
+Kangra town,McLeodganj,22.6,32.1032,76.2724,32.2353,76.3262
+Kangra town,Naddi,26.4,32.1032,76.2724,32.2496,76.3078
+Kangra town,Nagrota Bagwan,14.5,32.1032,76.2724,32.0958,76.3792
+Kangra town,Naina Devi,159.8,32.1032,76.2724,31.3082,76.5362
+Kangra town,Nako,473.2,32.1032,76.2724,31.8814,78.6271
+Kangra town,Nandrool,7.4,32.1032,76.2724,32.0836,76.2405
+Kangra town,Narkanda,273.2,32.1032,76.2724,31.2548,77.4613
+Kangra town,Norbulingka Institute,18.6,32.1032,76.2724,32.1982,76.3586
+Kangra town,Nurpur,57.8,32.1032,76.2724,32.2997,75.884
+Kangra town,Palampur,34,32.1032,76.2724,32.1093,76.5367
+Kangra town,Pathankot Cantt station,86.7,32.1032,76.2724,32.2594,75.6365
+Kangra town,Pathankot Junction,83.3,32.1032,76.2724,32.2722,75.6478
+Kangra town,Pong Dam,84.3,32.1032,76.2724,31.9709,75.9459
+Kangra town,Pong lake at Nagrota Surian,43,32.1032,76.2724,32.0507,76.0888
+Kangra town,Prashar Lake,171.3,32.1032,76.2724,31.7545,77.1016
+Kangra town,Rohtang Pass,288.5,32.1032,76.2724,32.371,77.2463
+Kangra town,Sangla,383.8,32.1032,76.2724,31.4282,78.2618
+Kangra town,Sarahan,329.5,32.1032,76.2724,31.5093,77.793
+Kangra town,Sherabling monastery,57.8,32.1032,76.2724,32.0517,76.6893
+Kangra town,Shimla,214.2,32.1032,76.2724,31.104,77.1708
+Kangra town,Sissu,265.5,32.1032,76.2724,32.4689,77.1323
+Kangra town,Solang,239.8,32.1032,76.2724,32.3161,77.1566
+Kangra town,Tabo,535.2,32.1032,76.2724,32.094,78.3837
+Kangra town,Tashi Jong,47.4,32.1032,76.2724,32.0742,76.6247
+Kangra town,Tsuglagkhang (Dalai Lama Temple),22.3,32.1032,76.2724,32.2324,76.3244
+Kangra town,Una,90.2,32.1032,76.2724,31.5835,76.2351
+Kangra town,Una,100.6,32.1032,76.2724,31.4685,76.2708
+Kasol,Kaza,468.6,32.0104,77.3166,32.2244,78.0723
+Kasol,Key Monastery,245.2,32.0104,77.3166,32.2973,78.0119
+Kasol,Keylong,144.5,32.0104,77.3166,32.5718,77.0282
+Kasol,Khajjiar,433.8,32.0104,77.3166,32.5486,76.0597
+Kasol,Kullu,38.8,32.0104,77.3166,31.9566,77.1085
+Kasol,Losar,199,32.0104,77.3166,32.4382,77.7501
+Kasol,Manali,75.7,32.0104,77.3166,32.2455,77.1873
+Kasol,Mandi,87.2,32.0104,77.3166,31.7085,76.9294
+Kasol,Manikaran,3.7,32.0104,77.3166,32.0273,77.3464
+Kasol,Masroor rock-cut temples,253.9,32.0104,77.3166,32.0728,76.1373
+Kasol,McLeodganj,216.6,32.0104,77.3166,32.2353,76.3262
+Kasol,Naddi,220.1,32.0104,77.3166,32.2496,76.3078
+Kasol,Nagrota Bagwan,198.1,32.0104,77.3166,32.0958,76.3792
+Kasol,Nako,360.4,32.0104,77.3166,31.8814,78.6271
+Kasol,Nandrool,215.6,32.0104,77.3166,32.0836,76.2405
+Kasol,Narkanda,166,32.0104,77.3166,31.2548,77.4613
+Kasol,Norbulingka Institute,206.2,32.0104,77.3166,32.1982,76.3586
+Kasol,Nurpur,353.9,32.0104,77.3166,32.2997,75.884
+Kasol,Palampur,175.7,32.0104,77.3166,32.1093,76.5367
+Kasol,Pathankot Cantt station,369,32.0104,77.3166,32.2594,75.6365
+Kasol,Pathankot Junction,368.8,32.0104,77.3166,32.2722,75.6478
+Kasol,Pong lake at Nagrota Surian,252.9,32.0104,77.3166,32.0507,76.0888
+Kasol,Prashar Lake,84.5,32.0104,77.3166,31.7545,77.1016
+Kasol,Rohtang Pass,135.9,32.0104,77.3166,32.371,77.2463
+Kasol,Sangla,270.9,32.0104,77.3166,31.4282,78.2618
+Kasol,Sarahan,216.7,32.0104,77.3166,31.5093,77.793
+Kasol,Sherabling monastery,157.7,32.0104,77.3166,32.0517,76.6893
+Kasol,Shimla,215.4,32.0104,77.3166,31.104,77.1708
+Kasol,Sissu,112.9,32.0104,77.3166,32.4689,77.1323
+Kasol,Solang,87.2,32.0104,77.3166,32.3161,77.1566
+Kasol,Tabo,422.4,32.0104,77.3166,32.094,78.3837
+Kasol,Tashi Jong,164.4,32.0104,77.3166,32.0742,76.6247
+Kasol,Tsuglagkhang (Dalai Lama Temple),216.3,32.0104,77.3166,32.2324,76.3244
+Kasol,Una,241.1,32.0104,77.3166,31.5835,76.2351
+Katra,Naina Devi,351.5,32.9916,74.9318,31.3082,76.5362
+Katra,Pathankot Cantt station,149.3,32.9916,74.9318,32.2594,75.6365
+Kaza,Key Monastery,15.1,32.2244,78.0723,32.2973,78.0119
+Kaza,Keylong,185.9,32.2244,78.0723,32.5718,77.0282
+Kaza,Khajjiar,798.7,32.2244,78.0723,32.5486,76.0597
+Kaza,Kullu,450.7,32.2244,78.0723,31.9566,77.1085
+Kaza,Losar,58.6,32.2244,78.0723,32.4382,77.7501
+Kaza,Manali,182.6,32.2244,78.0723,32.2455,77.1873
+Kaza,Mandi,457.1,32.2244,78.0723,31.7085,76.9294
+Kaza,Manikaran,472.1,32.2244,78.0723,32.0273,77.3464
+Kaza,Masroor rock-cut temples,617.1,32.2244,78.0723,32.0728,76.1373
+Kaza,McLeodganj,588.3,32.2244,78.0723,32.2353,76.3262
+Kaza,Naddi,592.1,32.2244,78.0723,32.2496,76.3078
+Kaza,Nagrota Bagwan,570.1,32.2244,78.0723,32.0958,76.3792
+Kaza,Nako,109,32.2244,78.0723,31.8814,78.6271
+Kaza,Nandrool,587.5,32.2244,78.0723,32.0836,76.2405
+Kaza,Narkanda,353.8,32.2244,78.0723,31.2548,77.4613
+Kaza,Norbulingka Institute,578.1,32.2244,78.0723,32.1982,76.3586
+Kaza,Nurpur,718.9,32.2244,78.0723,32.2997,75.884
+Kaza,Palampur,547.6,32.2244,78.0723,32.1093,76.5367
+Kaza,Pathankot Cantt station,733.9,32.2244,78.0723,32.2594,75.6365
+Kaza,Pathankot Junction,733.7,32.2244,78.0723,32.2722,75.6478
+Kaza,Pong lake at Nagrota Surian,616.2,32.2244,78.0723,32.0507,76.0888
+Kaza,Prashar Lake,483.3,32.2244,78.0723,31.7545,77.1016
+Kaza,Rohtang Pass,151.5,32.2244,78.0723,32.371,77.2463
+Kaza,Sangla,233.5,32.2244,78.0723,31.4282,78.2618
+Kaza,Sarahan,282.1,32.2244,78.0723,31.5093,77.793
+Kaza,Sherabling monastery,529.6,32.2244,78.0723,32.0517,76.6893
+Kaza,Shimla,414.9,32.2244,78.0723,31.104,77.1708
+Kaza,Sissu,154.2,32.2244,78.0723,32.4689,77.1323
+Kaza,Solang,170.7,32.2244,78.0723,32.3161,77.1566
+Kaza,Tabo,47.1,32.2244,78.0723,32.094,78.3837
+Kaza,Tashi Jong,536.4,32.2244,78.0723,32.0742,76.6247
+Kaza,Tsuglagkhang (Dalai Lama Temple),588,32.2244,78.0723,32.2324,76.3244
+Kaza,Una,606,32.2244,78.0723,31.5835,76.2351
+Key Monastery,Keylong,173.5,32.2973,78.0119,32.5718,77.0282
+Key Monastery,Khajjiar,813.9,32.2973,78.0119,32.5486,76.0597
+Key Monastery,Kullu,210.3,32.2973,78.0119,31.9566,77.1085
+Key Monastery,Losar,46.3,32.2973,78.0119,32.4382,77.7501
+Key Monastery,Manali,170.3,32.2973,78.0119,32.2455,77.1873
+Key Monastery,Mandi,472.3,32.2973,78.0119,31.7085,76.9294
+Key Monastery,Manikaran,248.8,32.2973,78.0119,32.0273,77.3464
+Key Monastery,Masroor rock-cut temples,632.3,32.2973,78.0119,32.0728,76.1373
+Key Monastery,McLeodganj,603.5,32.2973,78.0119,32.2353,76.3262
+Key Monastery,Naddi,607.3,32.2973,78.0119,32.2496,76.3078
+Key Monastery,Nagrota Bagwan,585.3,32.2973,78.0119,32.0958,76.3792
+Key Monastery,Nako,124.2,32.2973,78.0119,31.8814,78.6271
+Key Monastery,Nandrool,602.7,32.2973,78.0119,32.0836,76.2405
+Key Monastery,Narkanda,369,32.2973,78.0119,31.2548,77.4613
+Key Monastery,Norbulingka Institute,593.3,32.2973,78.0119,32.1982,76.3586
+Key Monastery,Nurpur,734.1,32.2973,78.0119,32.2997,75.884
+Key Monastery,Palampur,562.8,32.2973,78.0119,32.1093,76.5367
+Key Monastery,Pathankot Cantt station,749.1,32.2973,78.0119,32.2594,75.6365
+Key Monastery,Pathankot Junction,748.9,32.2973,78.0119,32.2722,75.6478
+Key Monastery,Pong lake at Nagrota Surian,631.4,32.2973,78.0119,32.0507,76.0888
+Key Monastery,Prashar Lake,498.5,32.2973,78.0119,31.7545,77.1016
+Key Monastery,Rohtang Pass,139.1,32.2973,78.0119,32.371,77.2463
+Key Monastery,Sangla,248.7,32.2973,78.0119,31.4282,78.2618
+Key Monastery,Sarahan,297.3,32.2973,78.0119,31.5093,77.793
+Key Monastery,Sherabling monastery,544.8,32.2973,78.0119,32.0517,76.6893
+Key Monastery,Shimla,430.1,32.2973,78.0119,31.104,77.1708
+Key Monastery,Sissu,141.9,32.2973,78.0119,32.4689,77.1323
+Key Monastery,Solang,158.4,32.2973,78.0119,32.3161,77.1566
+Key Monastery,Tabo,62.3,32.2973,78.0119,32.094,78.3837
+Key Monastery,Tashi Jong,551.6,32.2973,78.0119,32.0742,76.6247
+Key Monastery,Tsuglagkhang (Dalai Lama Temple),603.2,32.2973,78.0119,32.2324,76.3244
+Key Monastery,Una,621.2,32.2973,78.0119,31.5835,76.2351
+Keylong,Khajjiar,521.4,32.5718,77.0282,32.5486,76.0597
+Keylong,Kullu,109.5,32.5718,77.0282,31.9566,77.1085
+Keylong,Losar,127.2,32.5718,77.0282,32.4382,77.7501
+Keylong,Manali,69.5,32.5718,77.0282,32.2455,77.1873
+Keylong,Mandi,174.8,32.5718,77.0282,31.7085,76.9294
+Keylong,Manikaran,148.1,32.5718,77.0282,32.0273,77.3464
+Keylong,Masroor rock-cut temples,341.7,32.5718,77.0282,32.0728,76.1373
+Keylong,McLeodganj,304.2,32.5718,77.0282,32.2353,76.3262
+Keylong,Naddi,307.7,32.5718,77.0282,32.2496,76.3078
+Keylong,Nagrota Bagwan,285.7,32.5718,77.0282,32.0958,76.3792
+Keylong,Nako,448.2,32.5718,77.0282,31.8814,78.6271
+Keylong,Nandrool,303.2,32.5718,77.0282,32.0836,76.2405
+Keylong,Narkanda,253.7,32.5718,77.0282,31.2548,77.4613
+Keylong,Norbulingka Institute,293.8,32.5718,77.0282,32.1982,76.3586
+Keylong,Nurpur,441.5,32.5718,77.0282,32.2997,75.884
+Keylong,Palampur,263.3,32.5718,77.0282,32.1093,76.5367
+Keylong,Pathankot Cantt station,456.6,32.5718,77.0282,32.2594,75.6365
+Keylong,Pathankot Junction,456.4,32.5718,77.0282,32.2722,75.6478
+Keylong,Pong lake at Nagrota Surian,340.7,32.5718,77.0282,32.0507,76.0888
+Keylong,Prashar Lake,172.1,32.5718,77.0282,31.7545,77.1016
+Keylong,Rohtang Pass,64.2,32.5718,77.0282,32.371,77.2463
+Keylong,Sangla,358.7,32.5718,77.0282,31.4282,78.2618
+Keylong,Sarahan,304.5,32.5718,77.0282,31.5093,77.793
+Keylong,Sherabling monastery,245.3,32.5718,77.0282,32.0517,76.6893
+Keylong,Shimla,303,32.5718,77.0282,31.104,77.1708
+Keylong,Sissu,31.6,32.5718,77.0282,32.4689,77.1323
+Keylong,Solang,57.6,32.5718,77.0282,32.3161,77.1566
+Keylong,Tabo,233,32.5718,77.0282,32.094,78.3837
+Keylong,Tashi Jong,252,32.5718,77.0282,32.0742,76.6247
+Keylong,Tsuglagkhang (Dalai Lama Temple),303.9,32.5718,77.0282,32.2324,76.3244
+Keylong,Una,328.7,32.5718,77.0282,31.5835,76.2351
+Khajjiar,Kullu,412,32.5486,76.0597,31.9566,77.1085
+Khajjiar,Losar,575.9,32.5486,76.0597,32.4382,77.7501
+Khajjiar,Ludhiana,274.7,32.5486,76.0597,30.9122,75.8478
+Khajjiar,Manali,452.7,32.5486,76.0597,32.2455,77.1873
+Khajjiar,Mandi,347.8,32.5486,76.0597,31.7085,76.9294
+Khajjiar,Manikaran,437.3,32.5486,76.0597,32.0273,77.3464
+Khajjiar,Masroor rock-cut temples,131.4,32.5486,76.0597,32.0728,76.1373
+Khajjiar,McLeodganj,141.6,32.5486,76.0597,32.2353,76.3262
+Khajjiar,Nako,690.5,32.5486,76.0597,31.8814,78.6271
+Khajjiar,Nandrool,140.4,32.5486,76.0597,32.0836,76.2405
+Khajjiar,Narkanda,462.9,32.5486,76.0597,31.2548,77.4613
+Khajjiar,Nurpur,79,32.5486,76.0597,32.2997,75.884
+Khajjiar,Palampur,163.1,32.5486,76.0597,32.1093,76.5367
+Khajjiar,Pathankot Cantt station,106.2,32.5486,76.0597,32.2594,75.6365
+Khajjiar,Pathankot Junction,103.8,32.5486,76.0597,32.2722,75.6478
+Khajjiar,Prashar Lake,395.6,32.5486,76.0597,31.7545,77.1016
+Khajjiar,Rohtang Pass,512.8,32.5486,76.0597,32.371,77.2463
+Khajjiar,Sangla,601.1,32.5486,76.0597,31.4282,78.2618
+Khajjiar,Sarahan,546.8,32.5486,76.0597,31.5093,77.793
+Khajjiar,Shimla,403.9,32.5486,76.0597,31.104,77.1708
+Khajjiar,Sissu,489.8,32.5486,76.0597,32.4689,77.1323
+Khajjiar,Solang,464.1,32.5486,76.0597,32.3161,77.1566
+Khajjiar,Tabo,752.5,32.5486,76.0597,32.094,78.3837
+Kullu,Losar,164,31.9566,77.1085,32.4382,77.7501
+Kullu,Manali,40.8,31.9566,77.1085,32.2455,77.1873
+Kullu,Mandi,65.4,31.9566,77.1085,31.7085,76.9294
+Kullu,Manikaran,42.4,31.9566,77.1085,32.0273,77.3464
+Kullu,Masroor rock-cut temples,230.8,31.9566,77.1085,32.0728,76.1373
+Kullu,McLeodganj,194.6,31.9566,77.1085,32.2353,76.3262
+Kullu,Naddi,198.4,31.9566,77.1085,32.2496,76.3078
+Kullu,Nagrota Bagwan,176.4,31.9566,77.1085,32.0958,76.3792
+Kullu,Nako,342.5,31.9566,77.1085,31.8814,78.6271
+Kullu,Nandrool,193.8,31.9566,77.1085,32.0836,76.2405
+Kullu,Narkanda,148.1,31.9566,77.1085,31.2548,77.4613
+Kullu,Norbulingka Institute,184.4,31.9566,77.1085,32.1982,76.3586
+Kullu,Nurpur,332.2,31.9566,77.1085,32.2997,75.884
+Kullu,Palampur,154,31.9566,77.1085,32.1093,76.5367
+Kullu,Pathankot Cantt station,347.2,31.9566,77.1085,32.2594,75.6365
+Kullu,Pathankot Junction,347.1,31.9566,77.1085,32.2722,75.6478
+Kullu,Pong lake at Nagrota Surian,229.8,31.9566,77.1085,32.0507,76.0888
+Kullu,Prashar Lake,62.8,31.9566,77.1085,31.7545,77.1016
+Kullu,Rohtang Pass,101,31.9566,77.1085,32.371,77.2463
+Kullu,Sangla,253.1,31.9566,77.1085,31.4282,78.2618
+Kullu,Sarahan,198.8,31.9566,77.1085,31.5093,77.793
+Kullu,Sherabling monastery,135.9,31.9566,77.1085,32.0517,76.6893
+Kullu,Shimla,193.6,31.9566,77.1085,31.104,77.1708
+Kullu,Sissu,77.9,31.9566,77.1085,32.4689,77.1323
+Kullu,Solang,52.2,31.9566,77.1085,32.3161,77.1566
+Kullu,Tabo,404.5,31.9566,77.1085,32.094,78.3837
+Kullu,Tashi Jong,142.7,31.9566,77.1085,32.0742,76.6247
+Kullu,Tsuglagkhang (Dalai Lama Temple),194.3,31.9566,77.1085,32.2324,76.3244
+Kullu,Una,219.3,31.9566,77.1085,31.5835,76.2351
+Losar,Manali,124,32.4382,77.7501,32.2455,77.1873
+Losar,Mandi,229.3,32.4382,77.7501,31.7085,76.9294
+Losar,Manikaran,202.5,32.4382,77.7501,32.0273,77.3464
+Losar,Masroor rock-cut temples,396.1,32.4382,77.7501,32.0728,76.1373
+Losar,McLeodganj,358.7,32.4382,77.7501,32.2353,76.3262
+Losar,Naddi,362.2,32.4382,77.7501,32.2496,76.3078
+Losar,Nagrota Bagwan,340.2,32.4382,77.7501,32.0958,76.3792
+Losar,Nako,167.8,32.4382,77.7501,31.8814,78.6271
+Losar,Nandrool,357.6,32.4382,77.7501,32.0836,76.2405
+Losar,Narkanda,308.2,32.4382,77.7501,31.2548,77.4613
+Losar,Norbulingka Institute,348.3,32.4382,77.7501,32.1982,76.3586
+Losar,Nurpur,496,32.4382,77.7501,32.2997,75.884
+Losar,Palampur,317.8,32.4382,77.7501,32.1093,76.5367
+Losar,Pathankot Cantt station,511,32.4382,77.7501,32.2594,75.6365
+Losar,Pathankot Junction,510.9,32.4382,77.7501,32.2722,75.6478
+Losar,Pong lake at Nagrota Surian,395.2,32.4382,77.7501,32.0507,76.0888
+Losar,Prashar Lake,226.6,32.4382,77.7501,31.7545,77.1016
+Losar,Rohtang Pass,92.8,32.4382,77.7501,32.371,77.2463
+Losar,Sangla,292.2,32.4382,77.7501,31.4282,78.2618
+Losar,Sarahan,340.8,32.4382,77.7501,31.5093,77.793
+Losar,Sherabling monastery,299.7,32.4382,77.7501,32.0517,76.6893
+Losar,Shimla,357.4,32.4382,77.7501,31.104,77.1708
+Losar,Sissu,95.6,32.4382,77.7501,32.4689,77.1323
+Losar,Solang,112.1,32.4382,77.7501,32.3161,77.1566
+Losar,Tabo,105.8,32.4382,77.7501,32.094,78.3837
+Losar,Tashi Jong,306.5,32.4382,77.7501,32.0742,76.6247
+Losar,Tsuglagkhang (Dalai Lama Temple),358.4,32.4382,77.7501,32.2324,76.3244
+Losar,Una,383.2,32.4382,77.7501,31.5835,76.2351
+Ludhiana,Manali,300.5,30.9122,75.8478,32.2455,77.1873
+Ludhiana,McLeodganj,215.4,30.9122,75.8478,32.2353,76.3262
+Ludhiana,Naina Devi,136,30.9122,75.8478,31.3082,76.5362
+Ludhiana,Palampur,227.5,30.9122,75.8478,32.1093,76.5367
+Ludhiana,Shimla,223.2,30.9122,75.8478,31.104,77.1708
+Manali,Mandi,106.1,32.2455,77.1873,31.7085,76.9294
+Manali,Manikaran,79.3,32.2455,77.1873,32.0273,77.3464
+Manali,Masroor rock-cut temples,272.9,32.2455,77.1873,32.0728,76.1373
+Manali,McLeodganj,235.5,32.2455,77.1873,32.2353,76.3262
+Manali,Naddi,239,32.2455,77.1873,32.2496,76.3078
+Manali,Nagrota Bagwan,217,32.2455,77.1873,32.0958,76.3792
+Manali,Nako,379.4,32.2455,77.1873,31.8814,78.6271
+Manali,Nandrool,234.5,32.2455,77.1873,32.0836,76.2405
+Manali,Narkanda,185,32.2455,77.1873,31.2548,77.4613
+Manali,Norbulingka Institute,225.1,32.2455,77.1873,32.1982,76.3586
+Manali,Nurpur,372.9,32.2455,77.1873,32.2997,75.884
+Manali,Palampur,194.6,32.2455,77.1873,32.1093,76.5367
+Manali,Pathankot Cantt station,387.9,32.2455,77.1873,32.2594,75.6365
+Manali,Pathankot Junction,387.7,32.2455,77.1873,32.2722,75.6478
+Manali,Pong lake at Nagrota Surian,272,32.2455,77.1873,32.0507,76.0888
+Manali,Prashar Lake,103.4,32.2455,77.1873,31.7545,77.1016
+Manali,Rohtang Pass,61,32.2455,77.1873,32.371,77.2463
+Manali,Sangla,290,32.2455,77.1873,31.4282,78.2618
+Manali,Sarahan,235.8,32.2455,77.1873,31.5093,77.793
+Manali,Sherabling monastery,176.6,32.2455,77.1873,32.0517,76.6893
+Manali,Shimla,234.3,32.2455,77.1873,31.104,77.1708
+Manali,Sissu,37.9,32.2455,77.1873,32.4689,77.1323
+Manali,Solang,12.2,32.2455,77.1873,32.3161,77.1566
+Manali,Tabo,441.4,32.2455,77.1873,32.094,78.3837
+Manali,Tashi Jong,183.3,32.2455,77.1873,32.0742,76.6247
+Manali,Tsuglagkhang (Dalai Lama Temple),235.2,32.2455,77.1873,32.2324,76.3244
+Manali,Una,260,32.2455,77.1873,31.5835,76.2351
+Mandi,Manikaran,90.8,31.7085,76.9294,32.0273,77.3464
+Mandi,Masroor rock-cut temples,166.1,31.7085,76.9294,32.0728,76.1373
+Mandi,McLeodganj,132.7,31.7085,76.9294,32.2353,76.3262
+Mandi,Naddi,136.8,31.7085,76.9294,32.2496,76.3078
+Mandi,Nagrota Bagwan,114.5,31.7085,76.9294,32.0958,76.3792
+Mandi,Nako,348.9,31.7085,76.9294,31.8814,78.6271
+Mandi,Nandrool,131.9,31.7085,76.9294,32.0836,76.2405
+Mandi,Narkanda,154.5,31.7085,76.9294,31.2548,77.4613
+Mandi,Norbulingka Institute,122.5,31.7085,76.9294,32.1982,76.3586
+Mandi,Nurpur,268,31.7085,76.9294,32.2997,75.884
+Mandi,Palampur,92.1,31.7085,76.9294,32.1093,76.5367
+Mandi,Pathankot Cantt station,282.9,31.7085,76.9294,32.2594,75.6365
+Mandi,Pathankot Junction,282.9,31.7085,76.9294,32.2722,75.6478
+Mandi,Pong lake at Nagrota Surian,165.1,31.7085,76.9294,32.0507,76.0888
+Mandi,Prashar Lake,49,31.7085,76.9294,31.7545,77.1016
+Mandi,Rohtang Pass,166.2,31.7085,76.9294,32.371,77.2463
+Mandi,Sangla,259.5,31.7085,76.9294,31.4282,78.2618
+Mandi,Sarahan,205.2,31.7085,76.9294,31.5093,77.793
+Mandi,Sherabling monastery,74,31.7085,76.9294,32.0517,76.6893
+Mandi,Shimla,129.3,31.7085,76.9294,31.104,77.1708
+Mandi,Sissu,143.2,31.7085,76.9294,32.4689,77.1323
+Mandi,Solang,117.5,31.7085,76.9294,32.3161,77.1566
+Mandi,Tabo,410.9,31.7085,76.9294,32.094,78.3837
+Mandi,Tashi Jong,80.8,31.7085,76.9294,32.0742,76.6247
+Mandi,Tsuglagkhang (Dalai Lama Temple),132.4,31.7085,76.9294,32.2324,76.3244
+Mandi,Una,155.1,31.7085,76.9294,31.5835,76.2351
+Manikaran,Masroor rock-cut temples,257.4,32.0273,77.3464,32.0728,76.1373
+Manikaran,McLeodganj,220.2,32.0273,77.3464,32.2353,76.3262
+Manikaran,Naddi,223.7,32.0273,77.3464,32.2496,76.3078
+Manikaran,Nagrota Bagwan,201.7,32.0273,77.3464,32.0958,76.3792
+Manikaran,Nako,364,32.0273,77.3464,31.8814,78.6271
+Manikaran,Nandrool,219.1,32.0273,77.3464,32.0836,76.2405
+Manikaran,Narkanda,169.5,32.0273,77.3464,31.2548,77.4613
+Manikaran,Norbulingka Institute,209.8,32.0273,77.3464,32.1982,76.3586
+Manikaran,Nurpur,357.5,32.0273,77.3464,32.2997,75.884
+Manikaran,Palampur,179.3,32.0273,77.3464,32.1093,76.5367
+Manikaran,Pathankot Cantt station,372.5,32.0273,77.3464,32.2594,75.6365
+Manikaran,Pathankot Junction,372.4,32.0273,77.3464,32.2722,75.6478
+Manikaran,Pong lake at Nagrota Surian,256.5,32.0273,77.3464,32.0507,76.0888
+Manikaran,Prashar Lake,88.1,32.0273,77.3464,31.7545,77.1016
+Manikaran,Rohtang Pass,139.5,32.0273,77.3464,32.371,77.2463
+Manikaran,Sangla,274.5,32.0273,77.3464,31.4282,78.2618
+Manikaran,Sarahan,220.3,32.0273,77.3464,31.5093,77.793
+Manikaran,Sherabling monastery,161.2,32.0273,77.3464,32.0517,76.6893
+Manikaran,Shimla,218.9,32.0273,77.3464,31.104,77.1708
+Manikaran,Sissu,116.4,32.0273,77.3464,32.4689,77.1323
+Manikaran,Solang,90.8,32.0273,77.3464,32.3161,77.1566
+Manikaran,Tabo,426,32.0273,77.3464,32.094,78.3837
+Manikaran,Tashi Jong,168,32.0273,77.3464,32.0742,76.6247
+Manikaran,Tsuglagkhang (Dalai Lama Temple),219.9,32.0273,77.3464,32.2324,76.3244
+Manikaran,Una,244.6,32.0273,77.3464,31.5835,76.2351
+Masroor rock-cut temples,McLeodganj,58.4,32.0728,76.1373,32.2353,76.3262
+Masroor rock-cut temples,Naddi,61.9,32.0728,76.1373,32.2496,76.3078
+Masroor rock-cut temples,Nagrota Bagwan,53.2,32.0728,76.1373,32.0958,76.3792
+Masroor rock-cut temples,Nako,508.9,32.0728,76.1373,31.8814,78.6271
+Masroor rock-cut temples,Nandrool,28.2,32.0728,76.1373,32.0836,76.2405
+Masroor rock-cut temples,Narkanda,354.2,32.0728,76.1373,31.2548,77.4613
+Masroor rock-cut temples,Norbulingka Institute,54.1,32.0728,76.1373,32.1982,76.3586
+Masroor rock-cut temples,Nurpur,55.5,32.0728,76.1373,32.2997,75.884
+Masroor rock-cut temples,Palampur,76.8,32.0728,76.1373,32.1093,76.5367
+Masroor rock-cut temples,Pathankot Cantt station,79.9,32.0728,76.1373,32.2594,75.6365
+Masroor rock-cut temples,Pathankot Junction,76.5,32.0728,76.1373,32.2722,75.6478
+Masroor rock-cut temples,Pong lake at Nagrota Surian,12.3,32.0728,76.1373,32.0507,76.0888
+Masroor rock-cut temples,Prashar Lake,214.3,32.0728,76.1373,31.7545,77.1016
+Masroor rock-cut temples,Rohtang Pass,333.1,32.0728,76.1373,32.371,77.2463
+Masroor rock-cut temples,Sangla,419.5,32.0728,76.1373,31.4282,78.2618
+Masroor rock-cut temples,Sarahan,365.3,32.0728,76.1373,31.5093,77.793
+Masroor rock-cut temples,Sherabling monastery,100.6,32.0728,76.1373,32.0517,76.6893
+Masroor rock-cut temples,Shimla,295.2,32.0728,76.1373,31.104,77.1708
+Masroor rock-cut temples,Sissu,310.1,32.0728,76.1373,32.4689,77.1323
+Masroor rock-cut temples,Solang,284.4,32.0728,76.1373,32.3161,77.1566
+Masroor rock-cut temples,Tabo,570.9,32.0728,76.1373,32.094,78.3837
+Masroor rock-cut temples,Tashi Jong,90.2,32.0728,76.1373,32.0742,76.6247
+Masroor rock-cut temples,Tsuglagkhang (Dalai Lama Temple),58.1,32.0728,76.1373,32.2324,76.3244
+Masroor rock-cut temples,Una,90.6,32.0728,76.1373,31.5835,76.2351
+McLeodganj,Naddi,5.3,32.2353,76.3262,32.2496,76.3078
+McLeodganj,Nagrota Bagwan,28.1,32.2353,76.3262,32.0958,76.3792
+McLeodganj,Naina Devi,183.3,32.2353,76.3262,31.3082,76.5362
+McLeodganj,Nako,480.1,32.2353,76.3262,31.8814,78.6271
+McLeodganj,Nandrool,29.9,32.2353,76.3262,32.0836,76.2405
+McLeodganj,Narkanda,285.7,32.2353,76.3262,31.2548,77.4613
+McLeodganj,Norbulingka Institute,10.9,32.2353,76.3262,32.1982,76.3586
+McLeodganj,Nurpur,65.7,32.2353,76.3262,32.2997,75.884
+McLeodganj,Palampur,40.7,32.2353,76.3262,32.1093,76.5367
+McLeodganj,Pathankot Cantt station,94.7,32.2353,76.3262,32.2594,75.6365
+McLeodganj,Pathankot Junction,91.2,32.2353,76.3262,32.2722,75.6478
+McLeodganj,Pong lake at Nagrota Surian,65.4,32.2353,76.3262,32.0507,76.0888
+McLeodganj,Prashar Lake,178.2,32.2353,76.3262,31.7545,77.1016
+McLeodganj,Rohtang Pass,295.7,32.2353,76.3262,32.371,77.2463
+McLeodganj,Sangla,390.7,32.2353,76.3262,31.4282,78.2618
+McLeodganj,Sarahan,336.4,32.2353,76.3262,31.5093,77.793
+McLeodganj,Sherabling monastery,64.7,32.2353,76.3262,32.0517,76.6893
+McLeodganj,Shimla,236.3,32.2353,76.3262,31.104,77.1708
+McLeodganj,Sissu,272.6,32.2353,76.3262,32.4689,77.1323
+McLeodganj,Solang,246.9,32.2353,76.3262,32.3161,77.1566
+McLeodganj,Tabo,542.1,32.2353,76.3262,32.094,78.3837
+McLeodganj,Tashi Jong,54.3,32.2353,76.3262,32.0742,76.6247
+McLeodganj,Tsuglagkhang (Dalai Lama Temple),0.5,32.2353,76.3262,32.2324,76.3244
+McLeodganj,Una,112.3,32.2353,76.3262,31.5835,76.2351
+McLeodganj,Una,123.4,32.2353,76.3262,31.4685,76.2708
+Naddi,Nako,483.9,32.2496,76.3078,31.8814,78.6271
+Naddi,Nandrool,33.7,32.2496,76.3078,32.0836,76.2405
+Naddi,Narkanda,290.1,32.2496,76.3078,31.2548,77.4613
+Naddi,Nurpur,69.6,32.2496,76.3078,32.2997,75.884
+Naddi,Palampur,44.4,32.2496,76.3078,32.1093,76.5367
+Naddi,Pathankot Cantt station,98.4,32.2496,76.3078,32.2594,75.6365
+Naddi,Pathankot Junction,95,32.2496,76.3078,32.2722,75.6478
+Naddi,Prashar Lake,182,32.2496,76.3078,31.7545,77.1016
+Naddi,Rohtang Pass,299.2,32.2496,76.3078,32.371,77.2463
+Naddi,Sangla,394.4,32.2496,76.3078,31.4282,78.2618
+Naddi,Sarahan,340.2,32.2496,76.3078,31.5093,77.793
+Naddi,Shimla,240.8,32.2496,76.3078,31.104,77.1708
+Naddi,Sissu,276.1,32.2496,76.3078,32.4689,77.1323
+Naddi,Solang,250.4,32.2496,76.3078,32.3161,77.1566
+Naddi,Tabo,545.9,32.2496,76.3078,32.094,78.3837
+Nagrota Bagwan,Nako,461.9,32.0958,76.3792,31.8814,78.6271
+Nagrota Bagwan,Nandrool,21.8,32.0958,76.3792,32.0836,76.2405
+Nagrota Bagwan,Narkanda,267.4,32.0958,76.3792,31.2548,77.4613
+Nagrota Bagwan,Nurpur,67.8,32.0958,76.3792,32.2997,75.884
+Nagrota Bagwan,Palampur,22.7,32.0958,76.3792,32.1093,76.5367
+Nagrota Bagwan,Pathankot Cantt station,96.6,32.0958,76.3792,32.2594,75.6365
+Nagrota Bagwan,Pathankot Junction,93.2,32.0958,76.3792,32.2722,75.6478
+Nagrota Bagwan,Prashar Lake,160,32.0958,76.3792,31.7545,77.1016
+Nagrota Bagwan,Rohtang Pass,277.2,32.0958,76.3792,32.371,77.2463
+Nagrota Bagwan,Sangla,372.4,32.0958,76.3792,31.4282,78.2618
+Nagrota Bagwan,Sarahan,318.2,32.0958,76.3792,31.5093,77.793
+Nagrota Bagwan,Shimla,213.2,32.0958,76.3792,31.104,77.1708
+Nagrota Bagwan,Sissu,254.1,32.0958,76.3792,32.4689,77.1323
+Nagrota Bagwan,Solang,228.4,32.0958,76.3792,32.3161,77.1566
+Nagrota Bagwan,Tabo,523.9,32.0958,76.3792,32.094,78.3837
+Naina Devi,Palampur,194.9,31.3082,76.5362,32.1093,76.5367
+Naina Devi,Pathankot Cantt station,205.5,31.3082,76.5362,32.2594,75.6365
+Naina Devi,Una,59.6,31.3082,76.5362,31.4685,76.2708
+Nako,Nandrool,479.3,31.8814,78.6271,32.0836,76.2405
+Nako,Narkanda,245.6,31.8814,78.6271,31.2548,77.4613
+Nako,Norbulingka Institute,469.9,31.8814,78.6271,32.1982,76.3586
+Nako,Nurpur,610.7,31.8814,78.6271,32.2997,75.884
+Nako,Palampur,439.5,31.8814,78.6271,32.1093,76.5367
+Nako,Pathankot Cantt station,625.7,31.8814,78.6271,32.2594,75.6365
+Nako,Pathankot Junction,625.5,31.8814,78.6271,32.2722,75.6478
+Nako,Pong lake at Nagrota Surian,508,31.8814,78.6271,32.0507,76.0888
+Nako,Prashar Lake,375.1,31.8814,78.6271,31.7545,77.1016
+Nako,Rohtang Pass,439.6,31.8814,78.6271,32.371,77.2463
+Nako,Sangla,125.3,31.8814,78.6271,31.4282,78.2618
+Nako,Sarahan,173.9,31.8814,78.6271,31.5093,77.793
+Nako,Sherabling monastery,421.4,31.8814,78.6271,32.0517,76.6893
+Nako,Shimla,306.7,31.8814,78.6271,31.104,77.1708
+Nako,Sissu,416.6,31.8814,78.6271,32.4689,77.1323
+Nako,Solang,390.9,31.8814,78.6271,32.3161,77.1566
+Nako,Tabo,62.9,31.8814,78.6271,32.094,78.3837
+Nako,Tashi Jong,428.2,31.8814,78.6271,32.0742,76.6247
+Nako,Tsuglagkhang (Dalai Lama Temple),479.8,31.8814,78.6271,32.2324,76.3244
+Nako,Una,497.8,31.8814,78.6271,31.5835,76.2351
+Nandrool,Narkanda,276.2,32.0836,76.2405,31.2548,77.4613
+Nandrool,Norbulingka Institute,25.9,32.0836,76.2405,32.1982,76.3586
+Nandrool,Nurpur,64.5,32.0836,76.2405,32.2997,75.884
+Nandrool,Palampur,41.3,32.0836,76.2405,32.1093,76.5367
+Nandrool,Pathankot Cantt station,93.4,32.0836,76.2405,32.2594,75.6365
+Nandrool,Pathankot Junction,90,32.0836,76.2405,32.2722,75.6478
+Nandrool,Pong lake at Nagrota Surian,35.2,32.0836,76.2405,32.0507,76.0888
+Nandrool,Prashar Lake,177.4,32.0836,76.2405,31.7545,77.1016
+Nandrool,Rohtang Pass,294.6,32.0836,76.2405,32.371,77.2463
+Nandrool,Sangla,389.9,32.0836,76.2405,31.4282,78.2618
+Nandrool,Sarahan,335.7,32.0836,76.2405,31.5093,77.793
+Nandrool,Sherabling monastery,65.1,32.0836,76.2405,32.0517,76.6893
+Nandrool,Shimla,217.2,32.0836,76.2405,31.104,77.1708
+Nandrool,Sissu,271.5,32.0836,76.2405,32.4689,77.1323
+Nandrool,Solang,245.9,32.0836,76.2405,32.3161,77.1566
+Nandrool,Tabo,541.3,32.0836,76.2405,32.094,78.3837
+Nandrool,Tashi Jong,54.7,32.0836,76.2405,32.0742,76.6247
+Nandrool,Tsuglagkhang (Dalai Lama Temple),29.6,32.0836,76.2405,32.2324,76.3244
+Nandrool,Una,93.2,32.0836,76.2405,31.5835,76.2351
+Narkanda,Norbulingka Institute,275.4,31.2548,77.4613,32.1982,76.3586
+Narkanda,Nurpur,383.1,31.2548,77.4613,32.2997,75.884
+Narkanda,Palampur,245,31.2548,77.4613,32.1093,76.5367
+Narkanda,Pathankot Cantt station,398.1,31.2548,77.4613,32.2594,75.6365
+Narkanda,Pathankot Junction,397.9,31.2548,77.4613,32.2722,75.6478
+Narkanda,Pong lake at Nagrota Surian,353.3,31.2548,77.4613,32.0507,76.0888
+Narkanda,Prashar Lake,180.6,31.2548,77.4613,31.7545,77.1016
+Narkanda,Rohtang Pass,245.2,31.2548,77.4613,32.371,77.2463
+Narkanda,Sangla,156.2,31.2548,77.4613,31.4282,78.2618
+Narkanda,Sarahan,102,31.2548,77.4613,31.5093,77.793
+Narkanda,Sherabling monastery,226.9,31.2548,77.4613,32.0517,76.6893
+Narkanda,Shimla,61.1,31.2548,77.4613,31.104,77.1708
+Narkanda,Sissu,222.1,31.2548,77.4613,32.4689,77.1323
+Narkanda,Solang,196.5,31.2548,77.4613,32.3161,77.1566
+Narkanda,Tabo,307.6,31.2548,77.4613,32.094,78.3837
+Narkanda,Tashi Jong,233.7,31.2548,77.4613,32.0742,76.6247
+Narkanda,Tsuglagkhang (Dalai Lama Temple),285.3,31.2548,77.4613,32.2324,76.3244
+Narkanda,Una,270.2,31.2548,77.4613,31.5835,76.2351
+Norbulingka Institute,Nurpur,62.5,32.1982,76.3586,32.2997,75.884
+Norbulingka Institute,Palampur,30.4,32.1982,76.3586,32.1093,76.5367
+Norbulingka Institute,Pathankot Cantt station,91.4,32.1982,76.3586,32.2594,75.6365
+Norbulingka Institute,Pathankot Junction,88,32.1982,76.3586,32.2722,75.6478
+Norbulingka Institute,Prashar Lake,168,32.1982,76.3586,31.7545,77.1016
+Norbulingka Institute,Rohtang Pass,285.3,32.1982,76.3586,32.371,77.2463
+Norbulingka Institute,Sangla,380.4,32.1982,76.3586,31.4282,78.2618
+Norbulingka Institute,Sarahan,326.2,32.1982,76.3586,31.5093,77.793
+Norbulingka Institute,Shimla,232.3,32.1982,76.3586,31.104,77.1708
+Norbulingka Institute,Sissu,262.2,32.1982,76.3586,32.4689,77.1323
+Norbulingka Institute,Solang,236.5,32.1982,76.3586,32.3161,77.1566
+Norbulingka Institute,Tabo,531.9,32.1982,76.3586,32.094,78.3837
+Nurpur,Palampur,87.3,32.2997,75.884,32.1093,76.5367
+Nurpur,Pathankot Cantt station,28,32.2997,75.884,32.2594,75.6365
+Nurpur,Pathankot Junction,24.6,32.2997,75.884,32.2722,75.6478
+Nurpur,Pong lake at Nagrota Surian,55.8,32.2997,75.884,32.0507,76.0888
+Nurpur,Prashar Lake,315.8,32.2997,75.884,31.7545,77.1016
+Nurpur,Rohtang Pass,433,32.2997,75.884,32.371,77.2463
+Nurpur,Sangla,521.2,32.2997,75.884,31.4282,78.2618
+Nurpur,Sarahan,467,32.2997,75.884,31.5093,77.793
+Nurpur,Sherabling monastery,111,32.2997,75.884,32.0517,76.6893
+Nurpur,Shimla,324.1,32.2997,75.884,31.104,77.1708
+Nurpur,Sissu,409.9,32.2997,75.884,32.4689,77.1323
+Nurpur,Solang,384.3,32.2997,75.884,32.3161,77.1566
+Nurpur,Tabo,672.7,32.2997,75.884,32.094,78.3837
+Nurpur,Tashi Jong,100.7,32.2997,75.884,32.0742,76.6247
+Nurpur,Tsuglagkhang (Dalai Lama Temple),65.4,32.2997,75.884,32.2324,76.3244
+Nurpur,Una,119.5,32.2997,75.884,31.5835,76.2351
+Palampur,Pathankot Cantt station,116.1,32.1093,76.5367,32.2594,75.6365
+Palampur,Pathankot Junction,112.7,32.1093,76.5367,32.2722,75.6478
+Palampur,Pong lake at Nagrota Surian,83.8,32.1093,76.5367,32.0507,76.0888
+Palampur,Prashar Lake,137.5,32.1093,76.5367,31.7545,77.1016
+Palampur,Rohtang Pass,254.8,32.1093,76.5367,32.371,77.2463
+Palampur,Sangla,350,32.1093,76.5367,31.4282,78.2618
+Palampur,Sarahan,295.8,32.1093,76.5367,31.5093,77.793
+Palampur,Sherabling monastery,24.1,32.1093,76.5367,32.0517,76.6893
+Palampur,Shimla,207,32.1093,76.5367,31.104,77.1708
+Palampur,Sissu,231.7,32.1093,76.5367,32.4689,77.1323
+Palampur,Solang,206,32.1093,76.5367,32.3161,77.1566
+Palampur,Tabo,501.5,32.1093,76.5367,32.094,78.3837
+Palampur,Tashi Jong,13.7,32.1093,76.5367,32.0742,76.6247
+Palampur,Tsuglagkhang (Dalai Lama Temple),40.3,32.1093,76.5367,32.2324,76.3244
+Palampur,Una,124.9,32.1093,76.5367,31.5835,76.2351
+Palampur,Una,135.6,32.1093,76.5367,31.4685,76.2708
+Pathankot Cantt station,Pathankot Junction,3.4,32.2594,75.6365,32.2722,75.6478
+Pathankot Cantt station,Pong Dam,69,32.2594,75.6365,31.9709,75.9459
+Pathankot Cantt station,Pong lake at Nagrota Surian,75.8,32.2594,75.6365,32.0507,76.0888
+Pathankot Cantt station,Prashar Lake,330.8,32.2594,75.6365,31.7545,77.1016
+Pathankot Cantt station,Rohtang Pass,448,32.2594,75.6365,32.371,77.2463
+Pathankot Cantt station,Sangla,536.2,32.2594,75.6365,31.4282,78.2618
+Pathankot Cantt station,Sarahan,482,32.2594,75.6365,31.5093,77.793
+Pathankot Cantt station,Sherabling monastery,139.9,32.2594,75.6365,32.0517,76.6893
+Pathankot Cantt station,Shimla,339.1,32.2594,75.6365,31.104,77.1708
+Pathankot Cantt station,Sissu,424.9,32.2594,75.6365,32.4689,77.1323
+Pathankot Cantt station,Solang,399.3,32.2594,75.6365,32.3161,77.1566
+Pathankot Cantt station,Tabo,687.7,32.2594,75.6365,32.094,78.3837
+Pathankot Cantt station,Tashi Jong,129.5,32.2594,75.6365,32.0742,76.6247
+Pathankot Cantt station,Tsuglagkhang (Dalai Lama Temple),94.3,32.2594,75.6365,32.2324,76.3244
+Pathankot Cantt station,Una,119.5,32.2594,75.6365,31.5835,76.2351
+Pathankot Junction,Pong lake at Nagrota Surian,72.4,32.2722,75.6478,32.0507,76.0888
+Pathankot Junction,Prashar Lake,330.6,32.2722,75.6478,31.7545,77.1016
+Pathankot Junction,Rohtang Pass,447.9,32.2722,75.6478,32.371,77.2463
+Pathankot Junction,Sangla,536.1,32.2722,75.6478,31.4282,78.2618
+Pathankot Junction,Sarahan,481.9,32.2722,75.6478,31.5093,77.793
+Pathankot Junction,Sherabling monastery,136.5,32.2722,75.6478,32.0517,76.6893
+Pathankot Junction,Shimla,339,32.2722,75.6478,31.104,77.1708
+Pathankot Junction,Sissu,424.8,32.2722,75.6478,32.4689,77.1323
+Pathankot Junction,Solang,399.1,32.2722,75.6478,32.3161,77.1566
+Pathankot Junction,Tabo,687.5,32.2722,75.6478,32.094,78.3837
+Pathankot Junction,Tashi Jong,126.1,32.2722,75.6478,32.0742,76.6247
+Pathankot Junction,Tsuglagkhang (Dalai Lama Temple),90.9,32.2722,75.6478,32.2324,76.3244
+Pathankot Junction,Una,119.4,32.2722,75.6478,31.5835,76.2351
+Pong lake at Nagrota Surian,Prashar Lake,213.4,32.0507,76.0888,31.7545,77.1016
+Pong lake at Nagrota Surian,Rohtang Pass,332.2,32.0507,76.0888,32.371,77.2463
+Pong lake at Nagrota Surian,Sangla,418.5,32.0507,76.0888,31.4282,78.2618
+Pong lake at Nagrota Surian,Sarahan,364.3,32.0507,76.0888,31.5093,77.793
+Pong lake at Nagrota Surian,Shimla,294.3,32.0507,76.0888,31.104,77.1708
+Pong lake at Nagrota Surian,Sissu,309.1,32.0507,76.0888,32.4689,77.1323
+Pong lake at Nagrota Surian,Solang,283.4,32.0507,76.0888,32.3161,77.1566
+Pong lake at Nagrota Surian,Tabo,570,32.0507,76.0888,32.094,78.3837
+Prashar Lake,Rohtang Pass,163.6,31.7545,77.1016,32.371,77.2463
+Prashar Lake,Sangla,285.6,31.7545,77.1016,31.4282,78.2618
+Prashar Lake,Sarahan,231.4,31.7545,77.1016,31.5093,77.793
+Prashar Lake,Sherabling monastery,119.5,31.7545,77.1016,32.0517,76.6893
+Prashar Lake,Shimla,177.2,31.7545,77.1016,31.104,77.1708
+Prashar Lake,Sissu,140.5,31.7545,77.1016,32.4689,77.1323
+Prashar Lake,Solang,114.8,31.7545,77.1016,32.3161,77.1566
+Prashar Lake,Tabo,437.1,31.7545,77.1016,32.094,78.3837
+Prashar Lake,Tashi Jong,126.3,31.7545,77.1016,32.0742,76.6247
+Prashar Lake,Tsuglagkhang (Dalai Lama Temple),177.9,31.7545,77.1016,32.2324,76.3244
+Prashar Lake,Una,202.9,31.7545,77.1016,31.5835,76.2351
+Rohtang Pass,Sangla,350.2,32.371,77.2463,31.4282,78.2618
+Rohtang Pass,Sarahan,296,32.371,77.2463,31.5093,77.793
+Rohtang Pass,Sherabling monastery,236.7,32.371,77.2463,32.0517,76.6893
+Rohtang Pass,Shimla,294.4,32.371,77.2463,31.104,77.1708
+Rohtang Pass,Sissu,32.6,32.371,77.2463,32.4689,77.1323
+Rohtang Pass,Solang,49.1,32.371,77.2463,32.3161,77.1566
+Rohtang Pass,Tabo,198.6,32.371,77.2463,32.094,78.3837
+Rohtang Pass,Tashi Jong,243.5,32.371,77.2463,32.0742,76.6247
+Rohtang Pass,Tsuglagkhang (Dalai Lama Temple),295.4,32.371,77.2463,32.2324,76.3244
+Rohtang Pass,Una,320.1,32.371,77.2463,31.5835,76.2351
+Sangla,Sarahan,84.5,31.4282,78.2618,31.5093,77.793
+Sangla,Sherabling monastery,331.9,31.4282,78.2618,32.0517,76.6893
+Sangla,Shimla,217.2,31.4282,78.2618,31.104,77.1708
+Sangla,Sissu,327.1,31.4282,78.2618,32.4689,77.1323
+Sangla,Solang,301.4,31.4282,78.2618,32.3161,77.1566
+Sangla,Tabo,187.3,31.4282,78.2618,32.094,78.3837
+Sangla,Tashi Jong,338.7,31.4282,78.2618,32.0742,76.6247
+Sangla,Tsuglagkhang (Dalai Lama Temple),390.3,31.4282,78.2618,32.2324,76.3244
+Sangla,Una,408.4,31.4282,78.2618,31.5835,76.2351
+Sarahan,Sherabling monastery,277.7,31.5093,77.793,32.0517,76.6893
+Sarahan,Shimla,163,31.5093,77.793,31.104,77.1708
+Sarahan,Sissu,272.9,31.5093,77.793,32.4689,77.1323
+Sarahan,Solang,247.2,31.5093,77.793,32.3161,77.1566
+Sarahan,Tabo,235.9,31.5093,77.793,32.094,78.3837
+Sarahan,Tashi Jong,284.5,31.5093,77.793,32.0742,76.6247
+Sarahan,Tsuglagkhang (Dalai Lama Temple),336.1,31.5093,77.793,32.2324,76.3244
+Sarahan,Una,354.1,31.5093,77.793,31.5835,76.2351
+Sherabling monastery,Shimla,202.2,32.0517,76.6893,31.104,77.1708
+Sherabling monastery,Sissu,213.6,32.0517,76.6893,32.4689,77.1323
+Sherabling monastery,Solang,188,32.0517,76.6893,32.3161,77.1566
+Sherabling monastery,Tabo,483.4,32.0517,76.6893,32.094,78.3837
+Shimla,Sissu,271.3,31.104,77.1708,32.4689,77.1323
+Shimla,Solang,245.7,31.104,77.1708,32.3161,77.1566
+Shimla,Tabo,368.7,31.104,77.1708,32.094,78.3837
+Shimla,Tashi Jong,209,31.104,77.1708,32.0742,76.6247
+Shimla,Tsuglagkhang (Dalai Lama Temple),236,31.104,77.1708,32.2324,76.3244
+Shimla,Una,211.2,31.104,77.1708,31.5835,76.2351
+Sissu,Solang,26,32.4689,77.1323,32.3161,77.1566
+Sissu,Tabo,201.4,32.4689,77.1323,32.094,78.3837
+Sissu,Tashi Jong,220.4,32.4689,77.1323,32.0742,76.6247
+Sissu,Tsuglagkhang (Dalai Lama Temple),272.3,32.4689,77.1323,32.2324,76.3244
+Sissu,Una,297.1,32.4689,77.1323,31.5835,76.2351
+Solang,Tabo,452.9,32.3161,77.1566,32.094,78.3837
+Solang,Tashi Jong,194.7,32.3161,77.1566,32.0742,76.6247
+Solang,Tsuglagkhang (Dalai Lama Temple),246.6,32.3161,77.1566,32.2324,76.3244
+Solang,Una,271.4,32.3161,77.1566,31.5835,76.2351
+Tabo,Tashi Jong,490.2,32.094,78.3837,32.0742,76.6247
+Tabo,Tsuglagkhang (Dalai Lama Temple),541.8,32.094,78.3837,32.2324,76.3244
+Tabo,Una,559.8,32.094,78.3837,31.5835,76.2351

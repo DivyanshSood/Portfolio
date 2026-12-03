@@ -1,0 +1,144 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/brand/PageHero.astro";
+import Section from "../../components/brand/Section.astro";
+import Rows from "../../components/brand/Rows.astro";
+import Cards from "../../components/brand/Cards.astro";
+import Steps from "../../components/brand/Steps.astro";
+import ResultGrid from "../../components/brand/ResultGrid.astro";
+import Faq from "../../components/brand/Faq.astro";
+import EndCta from "../../components/brand/EndCta.astro";
+import { SITE, CALENDLY_URL } from "../../lib/site.mjs";
+import { TOPICS } from "../../lib/entity.mjs";
+import { GBP_LINE, FIRST_MONTH, SHIVA_CITATION, fmt } from "../../lib/visibility.mjs";
+
+const canonical = `${SITE}/services/google-business-profile-setup/`;
+
+const offers = [
+  { t: "Set up new, or fix the one you have", d: "Most businesses already have a profile, often made by a relative, an old agency or Google itself from a map pin. I find it, get you ownership, and clean it up. If there isn’t one, I create it and see verification through with you, which is usually a short video of your premises, vehicle or signboard." },
+  { t: "The right category and services", d: "The primary category is the biggest single choice on the profile: “Taxi service” and “Travel agency” show up for different searches. I pick it from what you actually earn from, add the secondary categories, and list every service and route with a plain description." },
+  { t: "Facts that match your website, word for word", d: "Name, phone, address or service area, hours and website link, written once and kept identical on the profile, on the site and in the site’s structured data. Google, Bing and AI assistants trust a business whose facts agree everywhere. Mismatches are one of the most common reasons a listing underperforms." },
+  { t: "Photos, review link and the first reviews", d: "Real photos of your cars, rooms or shop (never stock), a short review link and a printable QR card for the desk or dashboard, and a simple routine for asking happy customers. No fake or bought reviews, ever." },
+  { t: "Bing Places and Apple Business Connect too", d: "ChatGPT’s search runs on Bing’s index, and iPhones use Apple Maps. Bing Places can import your Google profile in a few minutes, so I set both up with the same facts." },
+];
+
+const how = [
+  { n: "01", t: "Find what exists", d: "Search your name, phone and address on Google Maps and Bing for duplicate or abandoned listings, and check who owns them." },
+  { n: "02", t: "Claim and verify", d: "Get ownership into your Google account (not mine), then verify. You stay the owner; I’m added as a manager while I work." },
+  { n: "03", t: "Write it properly", d: "Category, services, description within 750 characters, hours, area, photos, and the link to the page on your site that matches what people searched for." },
+  { n: "04", t: "Tie it to the website", d: "The site gets matching LocalBusiness schema, the same phone and hours, a map link, and pages for the places and routes you serve, so the profile and the site support each other." },
+];
+
+const faqs = [
+  { q: "Do I need a website if I have a Google Business Profile?", a: "You can get calls from a profile alone, but it caps how far you can rank: one listing can only show for searches near you, and it can’t hold a page for every route, room or service. A website gives Google and AI assistants the detail to recommend you for specific searches, and the profile and site make each other stronger. I wrote this up in full in the post on Google Business Profile vs a website." },
+  { q: "Will you own my Business Profile?", a: "No. The profile is owned by your Google account. I work as a manager while setting it up and you can remove me any time. If an old agency or relative owns your current listing, I help you request ownership." },
+  { q: "How long does verification take?", a: "Usually a few days. Most new profiles in India are verified by a short recorded video showing the business location, your equipment or vehicle, and proof you manage it. Service-area businesses like taxis can hide their home address." },
+  { q: "Can you get me more Google reviews?", a: "I set up the review link, a QR card and a message you can send after each trip or stay, so asking takes ten seconds. The reviews themselves have to come from real customers. Buying or swapping reviews breaks Google’s rules and can get the profile suspended." },
+  { q: "Does a Business Profile help with ChatGPT?", a: `Indirectly, yes. AI assistants recommend businesses whose facts they can confirm across several sources, and your profile, Bing Places and your website are three of the main ones. After I built ${SHIVA_CITATION.name}’s site, a caller told the owner he had found the business through ChatGPT.` },
+  { q: "Is this included with a website?", a: "Yes. Every local business website I build includes setting up or fixing the Google Business Profile. If you only need the profile, that’s available on its own too." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${canonical}#service`,
+      name: "Google Business Profile setup and optimisation",
+      serviceType: "Google Business Profile setup",
+      provider: { "@id": `${SITE}/#studio` },
+      areaServed: [
+        { "@type": "State", name: "Himachal Pradesh", containedInPlace: { "@type": "Country", name: "India" } },
+        { "@type": "State", name: "Punjab", containedInPlace: { "@type": "Country", name: "India" } },
+        { "@type": "Country", name: "India" },
+      ],
+      description: "Setting up or fixing a local business’s Google Business Profile: ownership and verification, category and services, photos, review link, and facts that match the website and Bing Places exactly.",
+      url: canonical,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Google Business Profile setup",
+        itemListElement: offers.map((o) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: o.t, description: o.d } })),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Services", item: `${SITE}/services/` },
+        { "@type": "ListItem", position: 3, name: "Google Business Profile setup", item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Base
+  title="Google Business Profile Setup in Himachal — Divyansh Sood"
+  description="Google Business Profile set up or fixed for taxis, hotels, travel agencies and shops in Himachal: verification, category, photos, reviews, facts matching your site."
+  canonical={canonical}
+  keywords="google business profile setup himachal, google my business setup kangra, google business profile optimization, gbp setup dharamshala, google maps listing for taxi, bing places setup"
+  ogTitle="Google Business Profile setup"
+  ogDescription="A Business Profile that’s verified, complete and matches your website, so Google, Bing and AI assistants trust it."
+  topics={[TOPICS.gbp, TOPICS.localSeo, TOPICS.himachal]}
+  jsonld={jsonld}
+>
+  <main>
+    <PageHero
+      display="On the map, and believed."
+      h1="Google Business Profile setup and optimisation"
+      size="case"
+      kicker="Services · Local SEO · Google Maps · Himachal"
+      lead={`${GBP_LINE} The profile, the website and Bing Places carry the same facts, so Google shows you in the map pack and AI assistants can confirm you’re real before they recommend you.`}
+    >
+      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
+      <a class="btn btn--ink" href="/website-audit/">Free audit of your listing</a>
+      <Fragment slot="notes"><span>You stay the owner</span><span>Google + Bing + Apple Maps</span></Fragment>
+    </PageHero>
+
+    <Section n={1} term="Setup" note="What's in the work" title="What I set up">
+      <Rows items={offers} />
+    </Section>
+
+    <Section n={2} term="Telemetry" note="Profile + site, together" title="What it does with a website behind it">
+      <ResultGrid stats={[
+        ...FIRST_MONTH.map((r) => ({ v: fmt(r.impressions), l: `Google impressions, ${r.name}, ${r.window.toLowerCase()}`, src: r.src })),
+        { v: "1 call", l: "from someone who found Shiva Tour and Travel on ChatGPT", src: SHIVA_CITATION.src },
+      ]} />
+      <p class="gb-note">These are Himachal travel sites I built, and setting up or fixing the Business Profile is part of every local build. Search Console counts organic results only, so none of these impressions were paid for. <a href="/results/">All results →</a></p>
+    </Section>
+
+    <Section n={3} term="Race weekend" note="The process" title="How it runs" tint>
+      <Steps items={how} hot={2} />
+    </Section>
+
+    <Section n={4} term="Journal" note="Free tools and reading" title="Do some of it yourself">
+      <Cards items={[
+        { tag: "Free tool", d: `Write a profile description within Google’s 750 characters, with checks for what gets rejected. <a href="/tools/google-business-profile-description-checker/">Business Profile description checker →</a>` },
+        { tag: "Free tool", d: `A printable QR card that opens your review form, for the desk, rooms or the back of a taxi seat. <a href="/tools/google-review-qr-code-generator/">Google review QR card →</a>` },
+        { tag: "Free tool", d: `LocalBusiness JSON-LD for your site that matches the profile. <a href="/tools/local-business-schema-generator/">Local business schema generator →</a>` },
+        { tag: "Profile or website?", d: `What a profile can and can’t do on its own. <a href="/blog/google-business-profile-vs-website-himachal/">Google Business Profile vs a website →</a>` },
+        { tag: "Ranking on Maps", d: `The seven things that decide the map pack in Himachal, in order of impact. <a href="/blog/rank-on-google-maps-himachal/">How to rank on Google Maps →</a>` },
+        { tag: "Being named by AI", d: `How a two-car Kangra taxi business came up in ChatGPT, and the steps behind it. <a href="/blog/how-a-kangra-taxi-got-cited-by-chatgpt/">Read the story →</a>` },
+      ]} />
+    </Section>
+
+    <Section bare>
+      <Faq faqs={faqs} label="(05) Before you ask" />
+    </Section>
+
+    <EndCta
+      title="Not showing on Google Maps?"
+      text="Send me your business name and town. I’ll tell you what’s wrong with the listing, free, whether or not you hire me."
+      primary={{ href: "/website-audit/", label: "Get the free audit →" }}
+      secondary={{ href: CALENDLY_URL, label: "Book a call →" }}
+    />
+  </main>
+</Base>
+
+<style>
+  .gb-note{margin:18px 0 0;font-size:15px;line-height:1.5;color:var(--g3e);max-width:68ch}
+</style>

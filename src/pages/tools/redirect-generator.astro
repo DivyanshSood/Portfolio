@@ -3,31 +3,33 @@ import Tool from "../../layouts/Tool.astro";
 import { TOPICS } from "../../lib/entity.mjs";
 
 const faqs = [
-  { q: "301 or 308?", a: "Both are permanent redirects, and Google treats them the same way for rankings. 301 is the traditional choice; 308 also guarantees the request method is kept, which only matters for forms and APIs. Vercel’s “permanent: true” sends a 308. For moving pages, either is fine." },
+  { q: "301 or 308?", a: "Both are permanent redirects, and Google treats them the same way for rankings. 301 is the traditional choice; 308 also guarantees the request method is kept, which only matters for forms and APIs. Vercel’s “permanent: true” sends a 308, and Cloudflare Pages accepts both in its _redirects file. For moving pages, either is fine." },
   { q: "What is a redirect chain and why does it matter?", a: "A chain is when /a redirects to /b, which redirects to /c. Each hop adds a delay, and search engines may stop following after several. This tool spots chains and points every old URL straight at its final destination." },
-  { q: "Where do the rules go?", a: "Vercel: the redirects array in vercel.json. Netlify: a _redirects file in the publish folder. Apache: the site’s .htaccess file. Nginx: inside the server block of the site’s config, then reload Nginx. If you’re not sure which you have, your developer or hosting panel will tell you." },
+  { q: "Where do the rules go?", a: "Vercel: the redirects array in vercel.json. Netlify and Cloudflare Pages: a _redirects file in the publish folder (Cloudflare Pages allows up to 2,000 static rules). Apache: the site’s .htaccess file. Nginx: inside the server block of the site’s config, then reload Nginx. If you’re not sure which you have, your developer or hosting panel will tell you." },
+  { q: "Should I add lastmod, priority and changefreq?", a: "Add lastmod only if it’s true: the date the page’s content last really changed. Google uses lastmod when it’s consistently accurate and ignores it otherwise. Google ignores priority and changefreq entirely, so this generator leaves them out." },
+  { q: "Where do I put the file?", a: "At your site’s root (yoursite.com/sitemap.xml). Add a Sitemap: line to robots.txt and submit it in Google Search Console and Bing Webmaster Tools." },
   { q: "Is my URL list stored?", a: "No. Everything runs in your browser." },
 ];
 ---
 
 <Tool
   slug="redirect-generator"
-  title="Redirect Map Generator: Vercel, Netlify, Apache, Nginx"
-  description="Turn a list of old and new URLs into 301 redirect rules for Vercel, Netlify, Apache .htaccess or Nginx, with checks for chains, loops and duplicates. Free."
-  keywords="redirect generator, 301 redirect generator, htaccess redirect generator, nginx redirect, vercel redirects, netlify redirects, redirect map, website migration redirects"
-  ogTitle="Redirect map generator"
-  ogDescription="Old and new URLs into 301 rules for Vercel, Netlify, Apache or Nginx, with chain and loop checks. Free."
+  title="Website Migration Kit: 301 Redirects + XML Sitemap"
+  description="Moving a site? Turn old→new URLs into 301 rules for Cloudflare Pages, Vercel, Netlify, Apache or Nginx, then build the new sitemap.xml. Chain and loop checks. Free."
+  keywords="website migration checklist, redirect generator, xml sitemap generator, sitemap.xml generator, cloudflare pages redirects, 301 redirect generator, htaccess redirect generator, nginx redirect, vercel redirects, netlify redirects, redirect map, website migration redirects"
+  ogTitle="Website migration kit: redirects + sitemap"
+  ogDescription="Old and new URLs into 301 rules for any host, then a clean sitemap.xml for the new site. Free."
   display="Move pages, keep rankings."
-  kicker="Free tool · Migrations · 301 redirects · No sign-up"
-  lead="Paste your <strong>old URL → new URL</strong> pairs, one per line, and get ready-to-paste <strong>redirect rules for Vercel, Netlify, Apache or Nginx</strong>. The tool flattens chains, catches loops and duplicates, and strips your own domain so rules stay portable."
-  appName="Redirect Map Generator"
-  appDescription="A free, browser-based tool that converts old-to-new URL pairs into 301/308 redirect rules for Vercel, Netlify, Apache and Nginx, flattening chains and flagging loops and duplicates. No sign-up, nothing stored."
+  kicker="Free tool · Migrations · Redirects + sitemap · No sign-up"
+  lead="Paste your <strong>old URL → new URL</strong> pairs, one per line, and get ready-to-paste <strong>redirect rules for Cloudflare Pages, Netlify, Vercel, Apache or Nginx</strong>. The tool flattens chains, catches loops and duplicates, and strips your own domain so rules stay portable. Then list the new pages to get a <strong>valid sitemap.xml</strong> with honest lastmod dates."
+  appName="Website Migration Kit"
+  appDescription="A free, browser-based tool that converts old-to-new URL pairs into 301/308 redirect rules for Cloudflare Pages, Netlify, Vercel, Apache and Nginx, flattening chains and flagging loops, and builds a valid sitemap.xml from a URL list. No sign-up, nothing stored."
   category="DeveloperApplication"
   toolTitle="Build your redirect map"
   toolNote="Live rules"
   cards={[
     { tag: "Where the old URLs come from", d: "Your old sitemap, Search Console’s Pages report, and the Wayback Machine for pages nobody remembers. Every old URL that ever got a link or a visit deserves a redirect." },
-    { tag: "After launch", d: `Submit the new <a href="/tools/xml-sitemap-generator/">sitemap</a> in Search Console and watch the 404s for a few weeks.` },
+    { tag: "After launch", d: `Submit the new sitemap in Google Search Console <em>and</em> Bing Webmaster Tools (ChatGPT search runs on Bing’s index), then watch the 404s for a few weeks.` },
     { tag: "Done properly, for you", wide: true, d: `When I rebuilt Leisure Himachal’s 2011 site, 71 redirects worked out from the old sitemap, a live crawl and 74 Wayback captures meant no old link broke. Redesigns are part of <a href="/services/website-development/">website development →</a>` },
   ]}
   faqs={faqs}
@@ -48,9 +50,9 @@ const faqs = [
     </form>
     <div class="tk-out">
       <div class="tk-bar">
-        <div class="tk-tabs" role="group" aria-label="Server">
+        <div class="tk-tabs" id="rd-tabs" role="group" aria-label="Server">
           <button type="button" class="tk-tab" aria-pressed="true" data-f="vercel">vercel.json</button>
-          <button type="button" class="tk-tab" aria-pressed="false" data-f="netlify">_redirects</button>
+          <button type="button" class="tk-tab" aria-pressed="false" data-f="netlify">_redirects (Cloudflare / Netlify)</button>
           <button type="button" class="tk-tab" aria-pressed="false" data-f="apache">.htaccess</button>
           <button type="button" class="tk-tab" aria-pressed="false" data-f="nginx">Nginx</button>
         </div>
@@ -58,6 +60,27 @@ const faqs = [
       </div>
       <ul class="tk-list rd-issues" id="rd-issues" aria-live="polite"></ul>
       <pre class="tk-pre" id="rd-out" tabindex="0"></pre>
+    </div>
+  </div>
+  <h3 class="rd-sub" id="sitemap">Then build the new sitemap.xml</h3>
+  <p class="rd-subp">Paste the new site’s URLs, with a last-modified date after each if you know it. Duplicates are removed, other hosts flagged, and there are no priority or changefreq tags, which Google ignores.</p>
+  <div class="tk">
+    <form class="form" id="sm-form" autocomplete="off" novalidate>
+      <label class="field" for="sm-in">URLs, one per line (optionally “URL | 2026-11-01”)
+        <textarea id="sm-in" rows="12" spellcheck="false" placeholder="https://www.example.com/&#10;https://www.example.com/rooms/ | 2026-10-14&#10;https://www.example.com/contact/"></textarea>
+      </label>
+      <label class="tk-check"><input type="checkbox" id="sm-sort" checked /> Sort URLs</label>
+    </form>
+    <div class="tk-out">
+      <div class="tk-bar">
+        <span id="sm-count">sitemap.xml</span>
+        <div class="tk-actions">
+          <button type="button" class="tk-btn" id="sm-copy">Copy</button>
+          <button type="button" class="tk-btn tk-btn--red" id="sm-dl">Download</button>
+        </div>
+      </div>
+      <ul class="tk-list sm-warn" id="sm-warn"></ul>
+      <pre class="tk-pre" id="sm-out" tabindex="0"></pre>
     </div>
   </div>
 </Tool>
@@ -133,16 +156,66 @@ const faqs = [
     $("rd-issues")!.innerHTML = pairs.length ? [`<li>${pairs.length} redirect${pairs.length > 1 ? "s" : ""}.</li>`, ...issues.map((i) => `<li class="warn">${i.replace(/</g, "&lt;")}</li>`)].join("") : "";
     ($("rd-copy") as HTMLButtonElement).disabled = !pairs.length;
   }
-  document.querySelectorAll<HTMLButtonElement>(".tk-tab").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll<HTMLButtonElement>("#rd-tabs .tk-tab").forEach((b) => b.addEventListener("click", () => {
     fmt = b.dataset.f!;
-    document.querySelectorAll(".tk-tab").forEach((t) => t.setAttribute("aria-pressed", String(t === b)));
+    document.querySelectorAll("#rd-tabs .tk-tab").forEach((t) => t.setAttribute("aria-pressed", String(t === b)));
     render();
   }));
   live("rd-form", render, TOOL);
   $("rd-copy")!.addEventListener("click", (e) => { copyText($("rd-out")!.textContent || "", e.currentTarget as HTMLElement); track(TOOL, "copy_" + fmt); });
 </script>
 
+<script>
+  import { $, val, live, copyText, download, track, escHtml } from "../../scripts/tools-kit.js";
+  const TOOL = "sitemap";
+  const x = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+
+  function build() {
+    const warn: string[] = [];
+    const seen = new Map<string, string>();
+    let host = "";
+    val("sm-in").split("\n").map((l) => l.trim()).filter(Boolean).forEach((l, i) => {
+      const [u, d] = l.split("|").map((s) => s.trim());
+      let url: URL;
+      try { url = new URL(u); } catch { warn.push(`Line ${i + 1}: “${u}” isn’t a full URL (it needs https://).`); return; }
+      if (!/^https?:$/.test(url.protocol)) { warn.push(`Line ${i + 1}: only http and https URLs belong in a sitemap.`); return; }
+      url.hash = "";
+      if (!host) host = url.host;
+      else if (url.host !== host) warn.push(`Line ${i + 1}: ${url.host} is a different host from ${host}. A sitemap should list one host’s URLs.`);
+      if (url.protocol === "http:") warn.push(`Line ${i + 1}: uses http. List the https version if your site has one.`);
+      let date = "";
+      if (d) {
+        if (/^\d{4}-\d{2}-\d{2}(T[\d:.]+(Z|[+-]\d{2}:\d{2}))?$/.test(d) && !isNaN(Date.parse(d))) date = d;
+        else warn.push(`Line ${i + 1}: “${d}” isn’t a W3C date (use YYYY-MM-DD).`);
+        if (date && Date.parse(date) > Date.now() + 86400000) warn.push(`Line ${i + 1}: lastmod is in the future.`);
+      }
+      if (seen.has(url.href)) warn.push(`Duplicate removed: ${url.href}`);
+      seen.set(url.href, date);
+    });
+    let entries = [...seen.entries()];
+    if (($("sm-sort") as HTMLInputElement).checked) entries.sort((a, b) => a[0].localeCompare(b[0]));
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.map(([u, d]) => `  <url>\n    <loc>${x(u)}</loc>${d ? `\n    <lastmod>${d}</lastmod>` : ""}\n  </url>`).join("\n")}\n</urlset>\n`;
+    if (entries.length > 50000) warn.push("More than 50,000 URLs: split into several sitemaps with a sitemap index.");
+    return { xml, n: entries.length, warn };
+  }
+
+  function render() {
+    const r = build();
+    $("sm-out")!.textContent = r.n ? r.xml : "Paste URLs on the left.";
+    $("sm-count")!.textContent = r.n ? `sitemap.xml · ${r.n} URL${r.n > 1 ? "s" : ""}` : "sitemap.xml";
+    $("sm-warn")!.innerHTML = r.warn.slice(0, 30).map((w) => `<li>${escHtml(w)}</li>`).join("") + (r.warn.length > 30 ? `<li>…and ${r.warn.length - 30} more.</li>` : "");
+    ($("sm-copy") as HTMLButtonElement).disabled = ($("sm-dl") as HTMLButtonElement).disabled = !r.n;
+  }
+  live("sm-form", render, TOOL);
+  $("sm-copy")!.addEventListener("click", (e) => { copyText(build().xml, e.currentTarget as HTMLElement); track(TOOL, "copy"); });
+  $("sm-dl")!.addEventListener("click", () => { download("sitemap.xml", build().xml, "application/xml;charset=utf-8"); track(TOOL, "download"); });
+</script>
+
 <style>
   .rd-issues{padding:12px 16px 0 34px;font-family:var(--mono);font-size:12px}
   .rd-issues :global(li.warn){color:var(--red-on-tint,#D0131C)}
+  .rd-sub{font:700 20px/1.2 var(--display,inherit);margin:48px 0 8px}
+  .rd-subp{margin:0 0 16px;max-width:68ch}
+  .sm-warn{padding:12px 16px 0 34px;font-family:var(--mono);font-size:12px;color:var(--red-on-tint,#D0131C)}
+  .sm-warn:empty{display:none}
 </style>

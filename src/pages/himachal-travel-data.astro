@@ -1,0 +1,170 @@
+---
+// The public, aggregated Himachal travel dataset. Numbers come from
+// src/data/himachal-travel-data.json, written by scripts/build-travel-data.mjs
+// from the client sites' own data files. See that script for what is and
+// isn't published.
+import Base from "../layouts/Base.astro";
+import PageHero from "../components/brand/PageHero.astro";
+import Section from "../components/brand/Section.astro";
+import ResultGrid from "../components/brand/ResultGrid.astro";
+import Cards from "../components/brand/Cards.astro";
+import Faq from "../components/brand/Faq.astro";
+import EndCta from "../components/brand/EndCta.astro";
+import { SITE, CALENDLY_URL } from "../lib/site.mjs";
+import { TOPICS } from "../lib/entity.mjs";
+import { TRAVEL_DATA as D, FIRST_MONTH, fmt } from "../lib/visibility.mjs";
+
+const canonical = `${SITE}/himachal-travel-data/`;
+const CSV = "/data/himachal-road-distances.csv";
+const monthYear = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "UTC" });
+const c = D.counts;
+
+const faqs = [
+  { q: "Where do these distances come from?", a: `Road routes calculated by OSRM over OpenStreetMap data, between map coordinates checked for each place, last refreshed ${monthYear(D.checked.osrm)}. They are road kilometres, not straight lines. Hill roads change after landslides and monsoon repairs, so treat every figure as approximate and allow extra time.` },
+  { q: "How much does a taxi cost per km in Himachal?", a: `On the one-way fares Kangra and Dharamshala operators have confirmed for runs of 60 km or more, an Innova Crysta works out at roughly ₹${D.fareClasses.find((f) => f.cls.startsWith("SUV"))?.perKmMin}–${D.fareClasses.find((f) => f.cls.startsWith("SUV"))?.perKmMax} per km, all-inclusive. Longer runs cost less per km; short transfers carry a minimum fare. Always confirm the fare with the operator before you travel.` },
+  { q: "Can I use this data?", a: "Yes. The road-distance table is a CSV you can download, under the Open Database License (ODbL) 1.0 with credit to OpenStreetMap contributors, because it's built from OpenStreetMap. Please also link back to this page. The summary tables on this page can be quoted with a link." },
+  { q: "Why does a web developer publish travel data?", a: `Because every travel and taxi site I build needs it. The ${c.places} places and ${fmt(c.roadLegs)} road distances here are the same data behind ${c.routePages} route pages on client sites, checked once and reused, so a new travel site starts with accurate distances on day one instead of copying numbers from a competitor.` },
+  { q: "Which travel businesses does this data come from?", a: "From the data files of the Himachal travel and taxi sites I've built (their case studies are on this site). No operator is named in the fare tables, and no phone numbers, names or addresses are published." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": `${canonical}#dataset`,
+      name: "Himachal Pradesh road distances, taxi fares and mountain-pass dates",
+      description: `${c.places} places in and around Himachal Pradesh with ${fmt(c.roadLegs)} road distances (OSRM over OpenStreetMap), typical drive times on the Kangra temple circuit, confirmed one-way taxi fares by car class, and usual opening months for ${c.passes} high passes. Compiled from the data behind ${c.routePages} taxi-route pages on ${c.sites} Himachal travel websites.`,
+      url: canonical,
+      keywords: ["Himachal Pradesh", "road distance", "taxi fare", "Kangra", "Dharamshala", "Manali", "travel", "Rohtang Pass"],
+      creator: { "@id": `${SITE}/#person` },
+      publisher: { "@id": `${SITE}/#studio` },
+      license: "https://opendatacommons.org/licenses/odbl/1-0/",
+      isAccessibleForFree: true,
+      spatialCoverage: { "@type": "Place", name: "Himachal Pradesh, India" },
+      dateModified: D.generated,
+      distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}${CSV}`, name: "Himachal road distances (CSV)" }],
+      isBasedOn: "https://www.openstreetmap.org/",
+      creditText: "Divyansh Sood Studio; road data © OpenStreetMap contributors",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Himachal travel data", item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Base
+  title="Himachal Road Distances, Taxi Fares & Pass Dates (Open Data)"
+  description={`${c.places} Himachal places, ${fmt(c.roadLegs)} road distances, confirmed taxi fares per km and pass opening months. Free CSV download, from the data behind ${c.routePages} route pages.`}
+  canonical={canonical}
+  keywords="himachal road distance chart, himachal taxi fare per km, kangra airport distance, dharamshala to manali distance, rohtang pass opening month, himachal travel data"
+  ogTitle="Himachal travel data: distances, fares, passes"
+  ogDescription={`${fmt(c.roadLegs)} road distances, confirmed taxi fares and pass dates for Himachal, free to download.`}
+  topics={[TOPICS.tourism, TOPICS.himachal]}
+  jsonld={jsonld}
+>
+  <main>
+    <PageHero
+      display="The road data, in the open."
+      h1="Himachal travel data: road distances, taxi fares and pass dates"
+      size="case"
+      kicker={`Open data · Himachal Pradesh · Updated ${monthYear(D.generated)}`}
+      lead={`Every travel and taxi site I build needs the same facts: how far, how long, how much, and is the pass open. I collect them once, check them, and reuse them on every site. This page publishes the aggregate: <strong>${c.places} places</strong>, <strong>${fmt(c.roadLegs)} road distances</strong>, confirmed taxi fares by car class, and the usual months for ${c.passes} high passes.`}
+    >
+      <a class="btn btn--red" href={CSV} download>Download the distances (CSV) <span aria-hidden="true">↓</span></a>
+      <a class="btn btn--ink" href="/services/travel-website-development/">Travel websites</a>
+    </PageHero>
+
+    <Section n={1} term="Telemetry" note="What's in it" title="The dataset at a glance">
+      <ResultGrid stats={[
+        { v: String(c.places), l: "Places with checked map coordinates" },
+        { v: fmt(c.roadLegs), l: "Road distances between them" },
+        { v: String(c.routePages), l: "Taxi-route pages built on this data" },
+        { v: String(c.sites), l: "Himachal travel sites it feeds" },
+      ]} />
+    </Section>
+
+    <Section n={2} term="Setup" note="Road km, OSRM / OpenStreetMap" title="Airport, station and popular transfers">
+      <div class="td-wrap">
+        <table class="td">
+          <thead><tr><th>From</th><th>To</th><th class="num">Road km</th></tr></thead>
+          <tbody>{D.transfers.map((t) => <tr><td>{t.from}</td><td>{t.to}</td><td class="num">~{t.km}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="td-note">Distances checked {monthYear(D.checked.osrm)}. The full table of {fmt(c.roadLegs)} pairs is in the <a href={CSV} download>CSV download</a>.</p>
+    </Section>
+
+    <Section n={3} term="Race weekend" note="Google Maps, 9 AM weekday" title="Kangra temple circuit: distance and typical drive time" tint>
+      <div class="td-wrap">
+        <table class="td">
+          <thead><tr><th>From Kangra town to</th><th class="num">Road km</th><th class="num">Typical drive</th><th>Via</th></tr></thead>
+          <tbody>{D.temples.map((t) => <tr><td>{t.to}</td><td class="num">{t.km}</td><td class="num">{t.lo === t.hi ? `${t.lo} min` : `${t.lo}–${t.hi} min`}</td><td>{t.via}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="td-note">Read by hand off Google Maps directions for a 9:00 AM weekday departure, {monthYear(D.checked.gmaps)}. Pilgrimage days and the summer season add time.</p>
+    </Section>
+
+    <Section n={4} term="Telemetry" note="Confirmed fares only" title="What a taxi costs per km">
+      <div class="td-wrap">
+        <table class="td">
+          <thead><tr><th>Car class</th><th class="num">₹ per km, one way</th><th class="num">Fares behind it</th></tr></thead>
+          <tbody>{D.fareClasses.map((f) => <tr><td>{f.cls}</td><td class="num">₹{f.perKmMin}–{f.perKmMax}</td><td class="num">{f.n}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <div class="td-wrap gap-top">
+        <table class="td">
+          <thead><tr><th>Route, one way</th><th class="num">Road km</th><th>Car</th><th class="num">Fare</th></tr></thead>
+          <tbody>{D.fareRoutes.map((f) => <tr><td>{f.route}</td><td class="num">~{f.km}</td><td>{f.cls}</td><td class="num">₹{fmt(f.oneWay)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="td-note">Only fares the operator confirmed in writing, all-inclusive (fuel, tolls, parking, state entry tax), for runs of 60 km or more in the per-km range. Estimated fares are left out and no operator is named. Fares change with the season; always confirm before you travel.</p>
+    </Section>
+
+    <Section n={5} term="Setup" note="Dated, sourced reports" title="When the high passes usually open">
+      <div class="td-wrap">
+        <table class="td">
+          <thead><tr><th>Pass</th><th class="num">Altitude (m)</th><th>Usual pattern</th></tr></thead>
+          <tbody>{D.passes.map((p) => <tr><td>{p.name}</td><td class="num">{fmt(p.altitude)}</td><td>{p.usual}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="td-note">Summarised from dated reports collected for a Manali travel agency’s site. A year with no reliable report is left out, never estimated. Check the day’s status with the district administration before you set off.</p>
+    </Section>
+
+    <Section n={6} term="Journal" note="Why this exists" title="Why a web developer keeps this data">
+      <Cards items={[
+        { tag: "Every travel site starts with it", d: `A new taxi or tour site needs route pages with real distances on day one. Reusing checked data means no copying numbers from a competitor and no guessing. Of the travel sites I can show Search Console data for, the first month brought ${FIRST_MONTH.map((r) => `${fmt(r.impressions)} (${r.name})`).join(" and ")} Google impressions. <a href="/results/">See the results →</a>` },
+        { tag: "Answers are what get cited", d: `Google and AI assistants quote pages that state the answer: the distance, the fare, the month the pass opens. A site built on this data has those answers on the page. <a href="/services/seo-geo-services/">Get found on Google and AI →</a>` },
+        { tag: "Built for operators", wide: true, d: `If you run a taxi, tour or hotel business in Himachal and want a site built on this data, with your own fares and your Google Business Profile set up properly, that’s what I do. <a href="/services/taxi-website-development/">Taxi websites</a> · <a href="/services/travel-website-development/">Travel websites</a> · <a href="/services/google-business-profile-setup/">Google Business Profile setup</a>` },
+      ]} />
+    </Section>
+
+    <Section bare>
+      <Faq faqs={faqs} label="(07) Before you ask" />
+    </Section>
+
+    <EndCta
+      title="Running a travel business in Himachal?"
+      text="Your site can start with checked distances, honest fares and pages that answer what travellers search, and be live in one to two weeks."
+      primary={{ href: CALENDLY_URL, label: "Book an intro call →" }}
+      secondary={{ href: "/website-audit/", label: "Get a free audit →" }}
+    />
+  </main>
+</Base>
+
+<style>
+  .td-wrap{overflow-x:auto;border-top:3px solid var(--ink)}
+  .td{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+  .td th{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:var(--g5c);padding:12px 12px 10px 0;border-bottom:1px solid var(--gda)}
+  .td td{padding:11px 12px 11px 0;border-bottom:1px solid var(--gda);vertical-align:top}
+  .td .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .td-note{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--g5c);max-width:72ch}
+</style>

@@ -15,6 +15,10 @@
     "image": "/images/og/pages/services-ecommerce-website-development.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Stores that sell, not themes that rent” — Ecommerce · D2C"
   },
+  "/services/google-business-profile-setup/": {
+    "image": "/images/og/pages/services-google-business-profile-setup.jpg",
+    "alt": "Share card for Divyansh Sood® Studio: “On the map, and believed” — Local SEO · Google Maps · Himachal"
+  },
   "/services/homestay-website-development/": {
     "image": "/images/og/pages/services-homestay-website-development.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Homestay website development” — Hospitality · Homestays · guesthouses · farm stays · Himachal · India"
@@ -33,7 +37,7 @@
   },
   "/services/seo-geo-services/": {
     "image": "/images/og/pages/services-seo-geo-services.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Ranked by Google. Quoted by AI” — SEO · GEO · AEO"
+    "alt": "Share card for Divyansh Sood® Studio: “Found on Google. Named by AI” — SEO · GEO · AEO"
   },
   "/services/taxi-website-development/": {
     "image": "/images/og/pages/services-taxi-website-development.jpg",
@@ -153,7 +157,7 @@
   },
   "/portfolio/": {
     "image": "/images/og/pages/portfolio.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “My portfolio — 17 case studies” — Portfolio · Case studies · Live sites"
+    "alt": "Share card for Divyansh Sood® Studio: “My portfolio — 18 case studies” — Portfolio · Case studies · Live sites"
   },
   "/press/": {
     "image": "/images/og/pages/press.jpg",
@@ -161,7 +165,7 @@
   },
   "/tools/": {
     "image": "/images/og/pages/tools.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Free tools, no strings” — 29 free · no sign-up"
+    "alt": "Share card for Divyansh Sood® Studio: “Free tools, no strings” — 25 free · no sign-up"
   },
   "/tools/website-cost-calculator/": {
     "image": "/images/og/pages/tools-website-cost-calculator.jpg",
@@ -257,31 +261,19 @@
   },
   "/tools/redirect-generator/": {
     "image": "/images/og/pages/tools-redirect-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Move pages, keep rankings” — Free tool · Migrations · 301 redirects · No sign-up"
-  },
-  "/tools/robots-txt-tester/": {
-    "image": "/images/og/pages/tools-robots-txt-tester.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Blocked or not? Find out” — Free tool · Crawling · robots.txt · No sign-up"
-  },
-  "/tools/xml-sitemap-generator/": {
-    "image": "/images/og/pages/tools-xml-sitemap-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “A sitemap from a list” — Free tool · Crawling · Sitemap · No sign-up"
-  },
-  "/tools/hreflang-tag-generator/": {
-    "image": "/images/og/pages/tools-hreflang-tag-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Right language, right page” — Free tool · Multilingual SEO · hreflang · No sign-up"
+    "alt": "Share card for Divyansh Sood® Studio: “Move pages, keep rankings” — Free tool · Migrations · Redirects + sitemap · No sign-up"
   },
   "/tools/lighthouse-report-explainer/": {
     "image": "/images/og/pages/tools-lighthouse-report-explainer.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Your Lighthouse report, decoded” — Free tool · Page speed · Lighthouse · No sign-up"
   },
-  "/tools/color-contrast-checker/": {
-    "image": "/images/og/pages/tools-color-contrast-checker.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Readable for everyone” — Free tool · Accessibility · WCAG · No sign-up"
-  },
   "/website-audit/": {
     "image": "/images/og/pages/website-audit.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Is your site costing you customers?” — Website audit · Free + deep-dive"
+  },
+  "/himachal-travel-data/": {
+    "image": "/images/og/pages/himachal-travel-data.jpg",
+    "alt": "Share card for Divyansh Sood® Studio: “The road data, in the open” — Open data · Himachal Pradesh · Updated December 2026"
   },
   "/privacy/": {
     "image": "/images/og/pages/privacy.jpg",
