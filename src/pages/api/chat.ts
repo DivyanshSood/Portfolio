@@ -5,8 +5,8 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { CALENDLY_URL, WHATSAPP_URL, STARTING_PRICES, STUDIO_HOURS, inr } from "../../lib/site.mjs";
 import { clientIp, json, originAllowed, rateLimiter } from "../../lib/api-guard";
 
-// Site chat assistant, answered by Google Gemini. Runs on demand on Vercel.
-// Env vars (set in Vercel project settings):
+// Site chat assistant, answered by Google Gemini. Runs on demand in the Cloudflare Pages worker.
+// Env vars (set as secrets in the Cloudflare Pages project settings):
 //   GEMINI_API_KEY — required; create one at https://aistudio.google.com/apikey
 //   GEMINI_MODEL   — optional; defaults to gemini-3.8-flash (free tier)
 //   CHAT_SIGNING_KEY — optional; signs the bot's replies (falls back to the
@@ -154,7 +154,7 @@ export const POST: APIRoute = async (ctx) => {
     }
     if (!res.ok) {
       // Gemini explains rejections in the body (bad key, unknown model, …).
-      // Full detail goes to the Vercel function log, never to the visitor.
+      // Full detail goes to the Cloudflare function log, never to the visitor.
       const detail = await res.text().catch(() => "");
       console.error(`[chat] Gemini rejected the request: ${res.status} ${detail}`);
       return json({ ok: false, error: "upstream_failed" }, 502);

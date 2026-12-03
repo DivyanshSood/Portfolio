@@ -17,7 +17,9 @@
       rate-limit rule on /api/chat and /api/contact.
    =========================================================================== */
 
-const OWN_HOSTS = /(^|\.)divyanshsood\.com$|^localhost$|^127\.0\.0\.1$/;
+// divyanshsood.pages.dev (and its preview subdomains) belongs to this
+// Cloudflare Pages project only, so it is as much "ours" as the real domain.
+const OWN_HOSTS = /(^|\.)divyanshsood\.com$|(^|\.)divyanshsood\.pages\.dev$|^localhost$|^127\.0\.0\.1$/;
 
 function hostAllowed(host: string) {
   if (OWN_HOSTS.test(host)) return true;
@@ -36,10 +38,12 @@ export function originAllowed(request: Request) {
   }
 }
 
-/** The caller's IP as Vercel reports it. */
+/** The caller's IP as the host reports it (Cloudflare: cf-connecting-ip). */
 export function clientIp(request: Request, ctx: { clientAddress: string }) {
   const fromHeaders =
-    request.headers.get("x-real-ip") || request.headers.get("x-forwarded-for")?.split(",")[0].trim();
+    request.headers.get("cf-connecting-ip") ||
+    request.headers.get("x-real-ip") ||
+    request.headers.get("x-forwarded-for")?.split(",")[0].trim();
   if (fromHeaders) return fromHeaders;
   // Reading ctx.clientAddress throws when the adapter can't supply it.
   try {

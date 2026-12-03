@@ -27,8 +27,13 @@ const ENDPOINTS = [
   "https://yandex.com/indexnow",
 ];
 
-if (process.env.VERCEL_ENV !== "production") {
-  console.log("[indexnow] skipped — not a Vercel production build");
+// Production builds only: Cloudflare Pages on the main branch (or, before the
+// move, a Vercel production build). Preview and local builds never ping.
+const isProduction =
+  (process.env.CF_PAGES === "1" && process.env.CF_PAGES_BRANCH === "main") ||
+  process.env.VERCEL_ENV === "production";
+if (!isProduction) {
+  console.log("[indexnow] skipped — not a production build");
   process.exit(0);
 }
 

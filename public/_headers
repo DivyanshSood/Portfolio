@@ -1,0 +1,91 @@
+# Cloudflare Pages response headers, converted from vercel.json.
+# Note: these apply to static files. The on-demand routes (/api/*, /thanks/) run in the
+# Pages worker and set their own headers in code.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://pagead2.googlesyndication.com https://www.google.co.in; img-src 'self' data: https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.google.co.in https://googleads.g.doubleclick.net https://*.doubleclick.net https://lh3.googleusercontent.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src https://www.googletagmanager.com https://td.doubleclick.net; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images keep their filename when regenerated, so 30 days + revalidate, not immutable.
+/images/*.webp
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/images/*.jpg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/images/*.jpeg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/images/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/blog/*.webp
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/blog/*.jpg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/blog/*.jpeg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/blog/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/og-home.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/icon.svg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/icon-192.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/icon-512.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/favicon.ico
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/sitemap-index.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/sitemap-0.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/e566ac6cd12040fca466d550fa1b5cac.txt
+  X-Robots-Tag: noindex
+
+/portfolio.pdf
+  Link: <https://www.divyanshsood.com/portfolio/>; rel="canonical"
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+# Astro's hashed build output (Vercel's adapter stamped this automatically).
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Keep the *.pages.dev copy out of search results; the real domain is unaffected.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

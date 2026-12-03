@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 
-// Serverless lead capture. Runs on demand on Vercel (not prerendered).
-// Env vars (set in Vercel project settings):
+// Serverless lead capture. Runs on demand in the Cloudflare Pages worker (not prerendered).
+// Env vars (set as secrets in the Cloudflare Pages project settings):
 //   RESEND_API_KEY  — required to actually send mail
 //   CONTACT_TO      — where leads are delivered (default hello@divyanshsood.com)
 //   CONTACT_FROM    — verified Resend sender (default onboarding@resend.dev for testing)
