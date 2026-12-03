@@ -11,7 +11,7 @@
    no reason to come back.
 
    WHY A HAND-MAINTAINED MAP AND NOT git log:
-   Vercel shallow-clones the repo, so `git log -1 -- <file>` resolves to the
+   The build host shallow-clones the repo, so `git log -1 -- <file>` resolves to the
    deploy commit for every file and would stamp "everything changed today" on
    every deploy. Bing explicitly distrusts sitemaps whose lastmod is always
    now — that fake signal is worse than the honest absence it replaces. The
@@ -56,7 +56,7 @@ export const PAGE_UPDATED = {
   "/agencies/": "2026-11-22",
   "/portfolio/": "2026-11-22",
   "/press/": "2026-11-22",
-  "/privacy/": "2026-11-16",
+  "/privacy/": "2026-12-03",
   "/results/": "2026-11-22",
   "/testimonials/": "2026-11-22",
   "/website-audit/": "2026-09-30",

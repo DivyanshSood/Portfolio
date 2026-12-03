@@ -9,7 +9,7 @@
    Bing Webmaster Tools so it's bound to the verified property (clears the old
    403 UserForbiddedToAccessSite).
 
-   Guarded so it ONLY fires on production builds (Cloudflare Pages main, or Vercel production) — local builds and
+   Guarded so it ONLY fires on production builds (Cloudflare Pages main) — local builds and
    preview deploys are skipped. Failures never break the deploy.
    =========================================================================== */
 import { readdir, readFile } from "node:fs/promises";
@@ -29,11 +29,9 @@ const ENDPOINTS = [
   "https://yandex.com/indexnow",
 ];
 
-// Production builds only: Cloudflare Pages on the main branch (or, before the
-// move, a Vercel production build). Preview and local builds never ping.
-const isProduction =
-  (process.env.CF_PAGES === "1" && process.env.CF_PAGES_BRANCH === "main") ||
-  process.env.VERCEL_ENV === "production";
+// Production builds only: Cloudflare Pages on the main branch. Preview and
+// local builds never ping.
+const isProduction = process.env.CF_PAGES === "1" && process.env.CF_PAGES_BRANCH === "main";
 if (!isProduction) {
   console.log("[indexnow] skipped — not a production build");
   process.exit(0);

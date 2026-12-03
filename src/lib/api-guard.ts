@@ -6,15 +6,14 @@
       same-origin fetches, so a POST without one, or from another site, is not
       our own page calling. That stops other websites from making their
       visitors' browsers post to our endpoints. A script can forge the header;
-      the rate limit below and a Vercel Firewall rule are what handle scripts.
-      Preview deployments are allowed by exact host, read from the Vercel
-      system variables at runtime, not by trusting all of *.vercel.app (any
-      Vercel customer's site lives there).
+      the rate limit below (and, if ever needed, a Cloudflare rate-limiting
+      rule) is what handles scripts. Preview deployments live on
+      <hash>.divyanshsood.pages.dev, which only this Pages project can use.
 
-   2. Per-IP rate limit, in memory. Vercel runs several instances and recycles
+   2. Per-IP rate limit, in memory. Cloudflare runs many isolates and recycles
       them, so this is best effort: it stops one tab hammering an endpoint,
-      not a determined attacker. For a hard limit, add a Vercel Firewall
-      rate-limit rule on /api/chat and /api/contact.
+      not a determined attacker. For a hard limit, add a Cloudflare WAF
+      rate-limiting rule on /api/chat and /api/contact.
    =========================================================================== */
 
 // divyanshsood.pages.dev (and its preview subdomains) belongs to this
@@ -22,9 +21,7 @@
 const OWN_HOSTS = /(^|\.)divyanshsood\.com$|(^|\.)divyanshsood\.pages\.dev$|^localhost$|^127\.0\.0\.1$/;
 
 function hostAllowed(host: string) {
-  if (OWN_HOSTS.test(host)) return true;
-  const deployHosts = [process.env.VERCEL_URL, process.env.VERCEL_BRANCH_URL, process.env.VERCEL_PROJECT_PRODUCTION_URL];
-  return deployHosts.some((h) => h && h === host);
+  return OWN_HOSTS.test(host);
 }
 
 /** True when the request's Origin header names one of our own hosts. */

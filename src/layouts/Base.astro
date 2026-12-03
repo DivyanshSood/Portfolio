@@ -154,7 +154,7 @@ Astro.locals.crumbs = breadcrumbTrail(jsonld).map((c: { name: string; url: strin
       </>
     )}
 
-    {/* ?v= busts the 30-day icon cache in vercel.json — bump it whenever
+    {/* ?v= busts the 30-day icon cache in public/_headers — bump it whenever
         scripts/gen-brand-assets.mjs regenerates the icons (v2: red square). */}
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />

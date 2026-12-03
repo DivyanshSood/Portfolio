@@ -146,7 +146,7 @@ async function send(e: Enquiry): Promise<Outcome> {
       // a failed send indistinguishable from any other and left no way to tell
       // a bad key from an unverified sender without guessing.
       //
-      // Full detail goes to the server log (Vercel → the function's Logs tab).
+      // Full detail goes to the server log (Cloudflare Pages → the deployment's Functions → Real-time logs).
       // The browser gets the HTTP status only: enough to diagnose (401 key,
       // 403 permission, 422 sender/validation) without putting a provider's
       // internals in front of a visitor.

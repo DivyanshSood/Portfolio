@@ -14,7 +14,7 @@
    Why build time: the reviews are then plain text in the page — crawlable,
    no client-side fetch, no API key in the browser, no layout shift.
 
-   Env (Vercel → Project → Settings → Environment Variables, and .env locally):
+   Env (Cloudflare Pages → Settings → Variables and Secrets, and .env locally):
      GOOGLE_PLACES_API_KEY  Places API (New) key. Restrict it to the Places
                             API; it is only ever used server-side at build.
      GOOGLE_PLACE_ID        optional override for GBP_PLACE_ID in site.mjs.
@@ -31,8 +31,8 @@
    treats a business's reviews shown on its own site as self-serving.
 
    Terms: Google Maps Platform limits how long Places content may be kept.
-   Each deploy re-fetches, so redeploy regularly (a weekly Vercel Deploy Hook
-   on a cron does it) rather than letting one build's copy sit for months.
+   Each deploy re-fetches, so redeploy regularly (a weekly Cloudflare Pages deploy
+   hook on a cron does it) rather than letting one build's copy sit for months.
    =========================================================================== */
 import { GBP_PLACE_ID, GBP_SEARCH_QUERY, GBP_RATING } from "./site.mjs";
 import LOCAL from "../data/google-reviews.json";
