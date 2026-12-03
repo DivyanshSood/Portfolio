@@ -4,7 +4,8 @@
    Run after `npm run build`:  npm run verify:seo
 
    Companion to verify-llms.mjs, which covers the machine-readable files. This
-   one reads dist/client and vercel.json and asserts the things a July 2026
+   one reads the built site (dist/, or dist/client/ under Vercel) and
+   public/_redirects (or vercel.json), and asserts the things a July 2026
    audit proved were worth guarding. Every check below either caught a real
    defect or would have caught one that shipped:
 
@@ -19,7 +20,7 @@
       rank poorly, and the site has had orphans before (the fix was the footer
       service/location columns plus RelatedPosts).
 
-   3. Redirect shadowing a real page. A vercel.json redirect whose source also
+   3. Redirect shadowing a real page. A redirect whose source also
       exists as a built page silently hides that page — it can never be
       reached, and nothing in the build warns you.
 
@@ -51,7 +52,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
-const DIST = "dist/client";
+import { DIST } from "./dist-dir.mjs";
 const SITE = "https://www.divyanshsood.com";
 
 let failures = 0;
@@ -201,8 +202,22 @@ console.log("\n2c. robots.txt groups");
   else pass(`robots.txt is a single group that disallows /api/`);
 }
 
-/* ── vercel.json redirects, shared by checks 3 and 4 ─────────────────────── */
-const redirects = JSON.parse(readFileSync("vercel.json", "utf8")).redirects ?? [];
+/* ── Redirects, shared by checks 3 and 4 ────────────────────────────────── */
+// Cloudflare Pages reads public/_redirects ("source destination status" per
+// line); the old Vercel setup read vercel.json. Check whichever deploys.
+const REDIRECTS_FILE = existsSync("public/_redirects") ? "public/_redirects" : "vercel.json";
+const redirects =
+  REDIRECTS_FILE === "public/_redirects"
+    ? readFileSync(REDIRECTS_FILE, "utf8")
+        .split("\n")
+        .map((l) => l.trim())
+        .filter((l) => l && !l.startsWith("#"))
+        .map((l) => {
+          const [source, destination, status] = l.split(/\s+/);
+          return { source, destination, status };
+        })
+    : JSON.parse(readFileSync(REDIRECTS_FILE, "utf8")).redirects ?? [];
+console.log(`\nRedirects read from ${REDIRECTS_FILE}: ${redirects.length}`);
 const slash = (p) => (p.endsWith("/") || p.includes(".") ? p : `${p}/`);
 const sources = new Set(redirects.map((r) => slash(r.source)));
 

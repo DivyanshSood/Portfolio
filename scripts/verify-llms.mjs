@@ -31,7 +31,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
-const DIST = "dist/client";
+import { DIST } from "./dist-dir.mjs";
 const FILES = ["public/llms.txt", "public/llms-full.txt"];
 
 let failures = 0;

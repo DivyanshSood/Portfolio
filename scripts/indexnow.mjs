@@ -9,10 +9,12 @@
    Bing Webmaster Tools so it's bound to the verified property (clears the old
    403 UserForbiddedToAccessSite).
 
-   Guarded so it ONLY fires on Vercel production builds — local builds and
+   Guarded so it ONLY fires on production builds (Cloudflare Pages main, or Vercel production) — local builds and
    preview deploys are skipped. Failures never break the deploy.
    =========================================================================== */
 import { readdir, readFile } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
+import { DIST_ABS } from "./dist-dir.mjs";
 
 const KEY = "e566ac6cd12040fca466d550fa1b5cac";
 const HOST = "www.divyanshsood.com";
@@ -38,7 +40,7 @@ if (!isProduction) {
 }
 
 try {
-  const dir = new URL("../dist/client/", import.meta.url);
+  const dir = pathToFileURL(DIST_ABS + "/");
   const files = (await readdir(dir)).filter((f) => /^sitemap-\d+\.xml$/.test(f));
 
   const urls = [];
