@@ -1,7 +1,7 @@
 import type { APIRoute } from "astro";
 
-// Serverless lead capture. Runs on demand in the Cloudflare Pages worker (not prerendered).
-// Env vars (set as secrets in the Cloudflare Pages project settings):
+// Serverless lead capture. Runs on demand on Vercel (not prerendered).
+// Env vars (set in Vercel project settings):
 //   RESEND_API_KEY  — required to actually send mail
 //   CONTACT_TO      — where leads are delivered (default hello@divyanshsood.com)
 //   CONTACT_FROM    — verified Resend sender (default onboarding@resend.dev for testing)
@@ -146,7 +146,7 @@ async function send(e: Enquiry): Promise<Outcome> {
       // a failed send indistinguishable from any other and left no way to tell
       // a bad key from an unverified sender without guessing.
       //
-      // Full detail goes to the server log (Cloudflare Pages → the deployment's Functions → Real-time logs).
+      // Full detail goes to the server log (Vercel → the function's Logs tab).
       // The browser gets the HTTP status only: enough to diagnose (401 key,
       // 403 permission, 422 sender/validation) without putting a provider's
       // internals in front of a visitor.

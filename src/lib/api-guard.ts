@@ -6,22 +6,23 @@
       same-origin fetches, so a POST without one, or from another site, is not
       our own page calling. That stops other websites from making their
       visitors' browsers post to our endpoints. A script can forge the header;
-      the rate limit below (and, if ever needed, a Cloudflare rate-limiting
-      rule) is what handles scripts. Preview deployments live on
-      <hash>.divyanshsood.pages.dev, which only this Pages project can use.
+      the rate limit below and a Vercel Firewall rule are what handle scripts.
+      Preview deployments are allowed by exact host, read from the Vercel
+      system variables at runtime, not by trusting all of *.vercel.app (any
+      Vercel customer's site lives there).
 
-   2. Per-IP rate limit, in memory. Cloudflare runs many isolates and recycles
+   2. Per-IP rate limit, in memory. Vercel runs several instances and recycles
       them, so this is best effort: it stops one tab hammering an endpoint,
-      not a determined attacker. For a hard limit, add a Cloudflare WAF
-      rate-limiting rule on /api/chat and /api/contact.
+      not a determined attacker. For a hard limit, add a Vercel Firewall
+      rate-limit rule on /api/chat and /api/contact.
    =========================================================================== */
 
-// divyanshsood.pages.dev (and its preview subdomains) belongs to this
-// Cloudflare Pages project only, so it is as much "ours" as the real domain.
-const OWN_HOSTS = /(^|\.)divyanshsood\.com$|(^|\.)divyanshsood\.pages\.dev$|^localhost$|^127\.0\.0\.1$/;
+const OWN_HOSTS = /(^|\.)divyanshsood\.com$|^localhost$|^127\.0\.0\.1$/;
 
 function hostAllowed(host: string) {
-  return OWN_HOSTS.test(host);
+  if (OWN_HOSTS.test(host)) return true;
+  const deployHosts = [process.env.VERCEL_URL, process.env.VERCEL_BRANCH_URL, process.env.VERCEL_PROJECT_PRODUCTION_URL];
+  return deployHosts.some((h) => h && h === host);
 }
 
 /** True when the request's Origin header names one of our own hosts. */
@@ -35,12 +36,10 @@ export function originAllowed(request: Request) {
   }
 }
 
-/** The caller's IP as the host reports it (Cloudflare: cf-connecting-ip). */
+/** The caller's IP as Vercel reports it. */
 export function clientIp(request: Request, ctx: { clientAddress: string }) {
   const fromHeaders =
-    request.headers.get("cf-connecting-ip") ||
-    request.headers.get("x-real-ip") ||
-    request.headers.get("x-forwarded-for")?.split(",")[0].trim();
+    request.headers.get("x-real-ip") || request.headers.get("x-forwarded-for")?.split(",")[0].trim();
   if (fromHeaders) return fromHeaders;
   // Reading ctx.clientAddress throws when the adapter can't supply it.
   try {

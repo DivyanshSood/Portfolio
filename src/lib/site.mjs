@@ -6,7 +6,7 @@
 
 /* Canonical origin — the SINGLE source for absolute URLs (canonicals, JSON-LD
    @id graph, OG tags, sitemap). Must match `site` in astro.config.mjs and stay
-   www + https: the bare host 301s to www (a Cloudflare redirect rule), so an @id built from the
+   www + https: the Vercel adapter 308s the bare host, so an @id built from the
    wrong form silently splits the entity graph across two origins.
    src/lib/blog.mjs and src/lib/projects/data.mjs re-export this one. */
 export const SITE = "https://www.divyanshsood.com";

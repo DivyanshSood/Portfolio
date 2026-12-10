@@ -9,7 +9,7 @@
    Bing Webmaster Tools so it's bound to the verified property (clears the old
    403 UserForbiddedToAccessSite).
 
-   Guarded so it ONLY fires on production builds (Cloudflare Pages main) — local builds and
+   Guarded so it ONLY fires on production builds (Cloudflare Pages main, or Vercel production) — local builds and
    preview deploys are skipped. Failures never break the deploy.
 
    ONLY FRESH URLS (3 Dec 2026): it used to submit every sitemap URL on every
@@ -36,11 +36,8 @@ const ENDPOINTS = [
   "https://yandex.com/indexnow",
 ];
 
-// Production builds only: Cloudflare Pages on the main branch. Preview and
-// local builds never ping.
-const isProduction = process.env.CF_PAGES === "1" && process.env.CF_PAGES_BRANCH === "main";
-if (!isProduction) {
-  console.log("[indexnow] skipped — not a production build");
+if (process.env.VERCEL_ENV !== "production") {
+  console.log("[indexnow] skipped — not a Vercel production build");
   process.exit(0);
 }
 

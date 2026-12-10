@@ -1,0 +1,740 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio-seven-mauve-51.vercel.app"
+        }
+      ],
+      "destination": "https://www.divyanshsood.com/:path",
+      "permanent": true
+    },
+    {
+      "source": "/upwork",
+      "destination": "https://www.upwork.com/freelancers/~016c567f0fc1a21f68",
+      "permanent": false
+    },
+    {
+      "source": "/upwork/",
+      "destination": "https://www.upwork.com/freelancers/~016c567f0fc1a21f68",
+      "permanent": false
+    },
+    {
+      "source": "/fiverr",
+      "destination": "https://www.fiverr.com/divyansh_sood",
+      "permanent": false
+    },
+    {
+      "source": "/fiverr/",
+      "destination": "https://www.fiverr.com/divyansh_sood",
+      "permanent": false
+    },
+    {
+      "source": "/freelancer",
+      "destination": "https://www.freelancer.com/u/sooddivyansh007",
+      "permanent": false
+    },
+    {
+      "source": "/freelancer/",
+      "destination": "https://www.freelancer.com/u/sooddivyansh007",
+      "permanent": false
+    },
+    {
+      "source": "/linkedin",
+      "destination": "https://www.linkedin.com/in/divyanshsood/",
+      "permanent": false
+    },
+    {
+      "source": "/linkedin/",
+      "destination": "https://www.linkedin.com/in/divyanshsood/",
+      "permanent": false
+    },
+    {
+      "source": "/github",
+      "destination": "https://github.com/DivyanshSood",
+      "permanent": false
+    },
+    {
+      "source": "/github/",
+      "destination": "https://github.com/DivyanshSood",
+      "permanent": false
+    },
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/919816091875",
+      "permanent": false
+    },
+    {
+      "source": "/whatsapp/",
+      "destination": "https://wa.me/919816091875",
+      "permanent": false
+    },
+    {
+      "source": "/start",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/start/",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/Portfolio.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sme.html",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/sme",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/sme/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/himalayan-businesses-google-visibility",
+      "destination": "/blog/google-business-profile-vs-website-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/himalayan-businesses-google-visibility/",
+      "destination": "/blog/google-business-profile-vs-website-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/website-development-cost-india-2026",
+      "destination": "/blog/website-cost-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/website-development-cost-india-2026/",
+      "destination": "/blog/website-cost-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wix-vs-custom-code-blog",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wix-vs-custom-code-blog/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-llms-txt-blog",
+      "destination": "/blog/what-is-llms-txt/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-llms-txt-blog/",
+      "destination": "/blog/what-is-llms-txt/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/modernkbs-case-study-blog",
+      "destination": "/projects/modernkbs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/modernkbs-case-study-blog/",
+      "destination": "/projects/modernkbs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nandini-travels-case-study-blog",
+      "destination": "/projects/nandini/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nandini-travels-case-study-blog/",
+      "destination": "/projects/nandini/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-website-builders-vs-developer-2026",
+      "destination": "/blog/ai-website-builder-vs-developer-india/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-website-builders-vs-developer-2026/",
+      "destination": "/blog/ai-website-builder-vs-developer-india/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/benefits-of-ai-in-web-development",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/benefits-of-ai-in-web-development/",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/future-of-ai-assisted-web-development",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/future-of-ai-assisted-web-development/",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/geo-vs-seo-whats-actually-different",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/geo-vs-seo-whats-actually-different/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/make-your-brand-quotable-by-ai-geo-2026",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/make-your-brand-quotable-by-ai-geo-2026/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-premium-brands-leave-shopify",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-premium-brands-leave-shopify/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-real-cost-of-renting-your-storefront",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-real-cost-of-renting-your-storefront/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/scarcity-by-design-hand-numbered-drops",
+      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/scarcity-by-design-hand-numbered-drops/",
+      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/direct-bookings-without-aggregator-commission",
+      "destination": "/blog/hotel-homestay-website-himachal-direct-bookings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/direct-bookings-without-aggregator-commission/",
+      "destination": "/blog/hotel-homestay-website-himachal-direct-bookings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nandini-travels-case-study",
+      "destination": "/projects/nandini/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nandini-travels-case-study/",
+      "destination": "/projects/nandini/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/modernkbs-school-website-case-study",
+      "destination": "/projects/modernkbs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/modernkbs-school-website-case-study/",
+      "destination": "/projects/modernkbs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chinkiz-creator-store-case-study",
+      "destination": "/projects/chinkiz/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chinkiz-creator-store-case-study/",
+      "destination": "/projects/chinkiz/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/baglamukhi-travels-local-seo-case-study",
+      "destination": "/projects/baglamukhi-travels/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/baglamukhi-travels-local-seo-case-study/",
+      "destination": "/projects/baglamukhi-travels/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-i-build-websites-with-claude-code",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-i-build-websites-with-claude-code/",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ranking-top-five-zero-clicks",
+      "destination": "/blog/measure-ai-assistant-citations/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ranking-top-five-zero-clicks/",
+      "destination": "/blog/measure-ai-assistant-citations/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/scarcity-enforced-in-code",
+      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/scarcity-enforced-in-code/",
+      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-website-year-two",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-website-year-two/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/claude-vs-gpt-vs-gemini-for-product-features",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/claude-vs-gpt-vs-gemini-for-product-features/",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-indian-businesses-use-ai-2026",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-indian-businesses-use-ai-2026/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/learn-ai-assisted-development-2026",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/learn-ai-assisted-development-2026/",
+      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/get-your-business-recommended-by-chatgpt",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/get-your-business-recommended-by-chatgpt/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/replatforming-without-losing-rankings",
+      "destination": "/services/seo-geo-services/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/replatforming-without-losing-rankings/",
+      "destination": "/services/seo-geo-services/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-indian-websites-dont-generate-leads",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-indian-websites-dont-generate-leads/",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contact-form-dropping-leads",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contact-form-dropping-leads/",
+      "destination": "/website-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/landing-page-conversion-not-traffic",
+      "destination": "/services/landing-page-design/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/landing-page-conversion-not-traffic/",
+      "destination": "/services/landing-page-design/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/page-speed-is-a-brand-statement",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/page-speed-is-a-brand-statement/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-website-vs-wordpress",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-website-vs-wordpress/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/own-your-stack-code-portability",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/own-your-stack-code-portability/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squarespace-vs-custom-website",
+      "destination": "/blog/custom-code-vs-webflow-for-startups/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/squarespace-vs-custom-website/",
+      "destination": "/blog/custom-code-vs-webflow-for-startups/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/instagram-page-vs-website-india",
+      "destination": "/blog/google-business-profile-vs-website-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/instagram-page-vs-website-india/",
+      "destination": "/blog/google-business-profile-vs-website-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mobile-first-booking-design",
+      "destination": "/services/travel-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mobile-first-booking-design/",
+      "destination": "/services/travel-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/freelancer-vs-agency-web-development",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/freelancer-vs-agency-web-development/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hire-web-developer-india-from-us",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hire-web-developer-india-from-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/work/",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/webseek.html",
+      "destination": "/projects/webseek/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/inhimalayas.html",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/inhimalayas",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/inhimalayas/",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/dharamshala-tours.html",
+      "destination": "/projects/dharamshala-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/redline.html",
+      "destination": "/projects/redline/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/chinkiz.html",
+      "destination": "/projects/chinkiz/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/modernkbs.html",
+      "destination": "/projects/modernkbs/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/nandini.html",
+      "destination": "/projects/nandini/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/northpeak.html",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/northpeak",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/projects/northpeak/",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/robots-txt-tester",
+      "destination": "/tools/ai-crawler-robots-txt-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/robots-txt-tester/",
+      "destination": "/tools/ai-crawler-robots-txt-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/xml-sitemap-generator",
+      "destination": "/tools/redirect-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/xml-sitemap-generator/",
+      "destination": "/tools/redirect-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/hreflang-tag-generator",
+      "destination": "/tools/meta-tag-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/hreflang-tag-generator/",
+      "destination": "/tools/meta-tag-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/color-contrast-checker",
+      "destination": "/tools/lighthouse-report-explainer/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/color-contrast-checker/",
+      "destination": "/tools/lighthouse-report-explainer/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://pagead2.googlesyndication.com https://www.google.co.in; img-src 'self' data: https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com https://www.google.co.in https://googleads.g.doubleclick.net https://*.doubleclick.net https://lh3.googleusercontent.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src https://www.googletagmanager.com https://td.doubleclick.net; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(images|blog)/(.*)\\.(webp|jpg|jpeg|png)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(og-home.png|icon.svg|icon-192.png|icon-512.png|apple-touch-icon.png|favicon.ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(sitemap-index.xml|sitemap-0.xml)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/e566ac6cd12040fca466d550fa1b5cac.txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/portfolio.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://www.divyanshsood.com/portfolio/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ]
+}

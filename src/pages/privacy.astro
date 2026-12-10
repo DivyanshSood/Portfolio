@@ -34,8 +34,7 @@ const jsonld = JSON.stringify({
 // runtime behaviour (checked 2026-11-13; phone field, ds_sent cookie, DPDP
 // section and retention periods added 2026-11-16, periods confirmed by the owner): GA4 on every page view, the Google
 // Ads conversion tag (no remarketing), the contact forms (Resend), the chat
-// (Gemini), and Cloudflare Pages hosting with two server functions (moved from
-// Vercel on 2026-12-03).
+// (Gemini), and Vercel hosting with two serverless functions.
 const sections = [
   {
     h: "What runs when you arrive",
@@ -59,7 +58,7 @@ const sections = [
   },
   {
     h: "Hosting",
-    p: "Pages are served by Cloudflare. Two small server functions, one for the contact forms and one for the chat, run on Cloudflare too. Cloudflare processes your IP address for each request as part of normal operation (delivering the page and protecting the site from attacks), under its own retention terms; I don't see those logs unless I debug a specific incident. To stop abuse, both functions also keep a count of requests per IP address in their own memory, for no more than a day; it is never written to disk and disappears when the function restarts.",
+    p: "Pages are served by Vercel. Two small server functions, one for the contact forms and one for the chat, run on Vercel too. Vercel logs your IP address for each request as part of normal operation, under its own retention terms; I don't see those logs unless I debug a specific incident. To stop abuse, both functions also keep a count of requests per IP address in their own memory, for no more than a day; it is never written to disk and disappears when the function restarts.",
   },
   {
     h: "Chat assistant",
@@ -91,7 +90,7 @@ const dpdpCollect = [
 const dpdp = [
   { t: "Who is responsible", d: "Divyansh Sood, trading as Divyansh Sood® Studio, Kangra, Himachal Pradesh, India, decides why and how this data is used: the Data Fiduciary under the DPDP Act. It is a one-person business, so the same person reads your request and answers it." },
   { t: "Why it's used, and on what basis", d: "Everything listed above is information you choose to send so that I can reply, or pseudonymous analytics. It is used only for that purpose, never sold, and never used to build ad audiences. You can withdraw your consent at any time by emailing me; that stops any further use, but not what was done before." },
-  { t: "Your rights", d: "You can ask for a summary of the personal data I hold about you and who it was shared with in order to provide the service (Resend, Google, Calendly, WhatsApp and Cloudflare, as described above), ask me to correct, complete, update or erase it, withdraw consent, and nominate someone to exercise these rights for you if you die or become unable to. Email hello@divyanshsood.com from the address you used, or say which number you messaged from." },
+  { t: "Your rights", d: "You can ask for a summary of the personal data I hold about you and who it was shared with in order to provide the service (Resend, Google, Calendly, WhatsApp and Vercel, as described above), ask me to correct, complete, update or erase it, withdraw consent, and nominate someone to exercise these rights for you if you die or become unable to. Email hello@divyanshsood.com from the address you used, or say which number you messaged from." },
   { t: "Grievances", d: "Grievance contact: Divyansh Sood, <a href=\"mailto:hello@divyanshsood.com\">hello@divyanshsood.com</a>. I reply the same day in practice, and always within the 90 days that Rule 14(3) of the DPDP Rules, 2025 allows. If you're not satisfied with my answer, you can then complain to the Data Protection Board of India." },
 ];
 
@@ -103,7 +102,7 @@ const retention = [
   { k: "Chat assistant", v: "Not stored by me. Kept in your browser tab until you close it. What Google keeps under Gemini's terms is set by Google." },
   { k: "Abuse limits", v: "IP request counts in server memory, for no more than a day." },
   { k: "ds_sent cookie", v: "Five minutes, or until /thanks/ reads it, whichever comes first." },
-  { k: "Cloudflare and Resend logs", v: "Kept by Cloudflare (requests) and Resend (email delivery) under their own retention terms." },
+  { k: "Vercel and Resend logs", v: "Kept by Vercel (requests) and Resend (email delivery) under their own retention terms." },
 ];
 
 ---
