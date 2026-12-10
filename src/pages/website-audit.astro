@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -6,7 +7,7 @@ import Cards from "../components/brand/Cards.astro";
 import Faq from "../components/brand/Faq.astro";
 import EndCta from "../components/brand/EndCta.astro";
 import Quote from "../components/brand/Quote.astro";
-import { SITE, CALENDLY_URL } from "../lib/site.mjs";
+import { SITE, CALENDLY_URL, PHONE_TEL, PHONE_DISPLAY } from "../lib/site.mjs";
 import { PHONE_PATTERN } from "../lib/phone.mjs";
 import { TOPICS } from "../lib/entity.mjs";
 
@@ -74,7 +75,7 @@ const jsonld = JSON.stringify({
       lead="Most websites leak revenue in the same few places — a slow first load, a fuzzy message, a buy button that hides. Send me your URL and I'll show you exactly where yours leaks, and what I'd fix first."
     >
       <a class="btn btn--red" href="#audit-form">Get my free audit <span aria-hidden="true">↓</span></a>
-      <a class="btn btn--ink" href={CALENDLY_URL}>Book a call instead</a>
+      <a class="btn btn--ink" href={PHONE_TEL}>Or call {PHONE_DISPLAY}</a>
     </PageHero>
 
     <Section n={1} term="Setup" note="Free or deep" title="Two ways to get audited">
@@ -82,7 +83,7 @@ const jsonld = JSON.stringify({
         { tag: "Quick audit · 3–4 days · Free", t: "No charge", d: "Send a URL. 3–4 day turnaround. A 5-min Loom of the 3–5 highest-impact fixes — what's broken, what I'd change, what I'd leave alone. Yours to keep." },
         { tag: "Deep dive · within a week · Full teardown + strategy call", t: "Quoted on the call", d: "Written teardown across conversion, SEO, speed, UX. 30-min call. Hand the fix list to any developer — me, your in-house team, whoever. Up to you." },
       ]} />
-      <div class="btn-row gap-top"><a class="btn btn--ink" href={CALENDLY_URL}>Book the deep dive <span aria-hidden="true">→</span></a></div>
+      <div class="gap-top"><ContactCtas callLabel="Call about the deep dive" meetingLabel="Book the deep dive" /></div>
     </Section>
 
     <Section n={2} term="Telemetry" note="Six lenses" title="What I look at">
@@ -175,7 +176,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Prefer to just talk it through?"
       text="Book a 30-minute slot. We'll pull up your site live. I'll tell you what I'd fix first, free, and you decide on the rest."
-      primary={{ href: CALENDLY_URL, label: "Book an intro call →" }}
       secondary={{ href: "/portfolio/", label: "See the work →" }}
     />
   </main>

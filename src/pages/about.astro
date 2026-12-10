@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -146,8 +147,7 @@ const jsonld = JSON.stringify({
       lead={`I'm Divyansh Sood — a freelance web designer &amp; developer in Himachal Pradesh, India. Since ${FOUNDED_YEAR} I've designed and shipped 20+ custom-coded websites, stores, web apps and AI features. One person, end to end — no agency layers.`}
       notes={["Solo · Design + Build", `Kangra, Himachal Pradesh · India · <a href="${GOOGLE_MAPS_URL}" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a>`, "IST +5:30 · Overlap with US / UK / Gulf"]}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a 30-min call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
+      <ContactCtas whatsapp={WA} />
     </PageHero>
 
     <Section n={num()} term="Hello" note="One person, end to end" title="Hi, I'm Divyansh Sood">
@@ -162,8 +162,7 @@ const jsonld = JSON.stringify({
           <p class="body">What clients say about working with me is on the <a href="/testimonials/">testimonials page</a>, and how they find me in the first place, with no ad spend, is written up in <a href="/blog/how-i-get-clients-without-paid-ads/">how I get clients without paid ads</a>. Agencies can also hire me under their own brand: <a href="/agencies/">white-label web development for agencies</a>.</p>
           <div class="meta fd-by"><span>Divyansh Sood — founder</span><span>Himachal · India · IST +5:30</span></div>
           <div class="btn-row">
-            <a class="btn btn--red" href={CALENDLY_URL}>Book a 30-min call <span aria-hidden="true">→</span></a>
-            <a class="btn btn--ink" href="/portfolio/">See the work</a>
+            <ContactCtas extra={{ href: "/portfolio/", label: "See the work" }} />
           </div>
           <div>
             <div class="chips-lbl">Find me</div>
@@ -256,7 +255,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Want to work together?"
       text={`Hit that button to know more about me, talk to me, pitch me a business idea, or anything you have in mind. I'm open to all discussions. Writing about me, or crediting a build? The <a href="/press/">press kit</a> has the bio, headshot and logo. <em>Also, if you read this far — thank you for reading.</em>`}
-      secondary={{ href: WA, label: "Message on WhatsApp →" }}
     />
   </main>
 </Base>

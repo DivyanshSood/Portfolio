@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -94,8 +95,7 @@ const jsonld = JSON.stringify({
       kicker="Services · Local SEO · Google Maps · Himachal"
       lead={`${GBP_LINE} The profile, the website and Bing Places carry the same facts, so Google shows you in the map pack and AI assistants can confirm you’re real before they recommend you.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/website-audit/">Free audit of your listing</a>
+      <ContactCtas extra={{ href: "/website-audit/", label: "Free audit of your listing" }} />
       <Fragment slot="notes"><span>You stay the owner</span><span>Google + Bing + Apple Maps</span></Fragment>
     </PageHero>
 
@@ -134,7 +134,6 @@ const jsonld = JSON.stringify({
       title="Not showing on Google Maps?"
       text="Send me your business name and town. I’ll tell you what’s wrong with the listing, free, whether or not you hire me."
       primary={{ href: "/website-audit/", label: "Get the free audit →" }}
-      secondary={{ href: CALENDLY_URL, label: "Book a call →" }}
     />
   </main>
 </Base>

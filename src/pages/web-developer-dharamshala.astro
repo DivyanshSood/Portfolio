@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -77,9 +78,7 @@ const jsonld = JSON.stringify({
       kicker="Himachal Pradesh · Dharamshala · McLeod Ganj · 2026"
       lead={`Dharamshala runs on search: tourists planning treks, families booking stays, students finding institutes. I build the websites that catch that demand — custom-coded, booking-first, WhatsApp-friendly — from right here in Himachal, not a metro agency three states away. One of them puts five Dharamshala-to-Spiti hotels on a single site.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes"><span>Based in Himachal · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span><span>Live in 1–2 weeks</span></Fragment>
     </PageHero>
 
@@ -116,7 +115,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Run a business in Dharamshala?"
       text={`Send a WhatsApp message with what you do and what you need. I'll reply with what I'd build and what it costs — plainly, in writing.`}
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: "/services/", label: "See all services →" }}
     />

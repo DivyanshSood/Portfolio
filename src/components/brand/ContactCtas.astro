@@ -1,0 +1,88 @@
+---
+// The call-first CTA group (owner decision 2026-12-09). Every page offers the
+// channels in one order: a CALL button with WhatsApp beside it, then email,
+// then a booked meeting. Labels can change per page; the order can't.
+//
+//   tone="light"  on white: red Call button, ink WhatsApp button, ink links
+//   tone="red"    on the red hero/end blocks: white Call, outlined WhatsApp
+//
+// Plain <a href="tel:|mailto:|wa.me|calendly"> links, so the delegated lead
+// tracker in BaseScripts.astro counts each tap (phone_click, whatsapp_click,
+// email_click, calendly_click → generate_lead).
+import { CTA_CALL, CTA_WHATSAPP, CTA_EMAIL, CTA_MEETING } from "../../lib/contact-links.mjs";
+
+interface Props {
+  tone?: "light" | "red";
+  /** Override the call button label (e.g. "Call about your store"). The number is always in the link and the aria-label. */
+  callLabel?: string;
+  emailLabel?: string;
+  meetingLabel?: string;
+  /** Large buttons (end-of-page blocks). */
+  xl?: boolean;
+  align?: "start" | "center";
+  /** Hide the email + meeting line (only where both already sit right below). */
+  compact?: boolean;
+  lang?: "en" | "hi";
+  /** A page's own WhatsApp link with a pre-filled message (defaults to the plain wa.me link). */
+  whatsapp?: string;
+  /** A page-specific next step shown after email + meeting ("See the work"). */
+  extra?: { href: string; label: string };
+}
+const {
+  tone = "light",
+  callLabel,
+  emailLabel,
+  meetingLabel,
+  xl = false,
+  align = "start",
+  compact = false,
+  lang = "en",
+  whatsapp = CTA_WHATSAPP.href,
+  extra,
+} = Astro.props;
+
+const hi = lang === "hi";
+const num = CTA_CALL.label.replace(/^Call /, "");
+const call = callLabel ?? (hi ? `कॉल करें ${num}` : CTA_CALL.label);
+const email = emailLabel ?? (hi ? "ईमेल करें" : CTA_EMAIL.label);
+const meeting = meetingLabel ?? (hi ? "30 मिनट की मीटिंग बुक करें" : CTA_MEETING.label);
+const callBtn = tone === "red" ? "btn--white" : "btn--red";
+const waBtn = tone === "red" ? "cc-wa--outline" : "btn--ink";
+---
+
+<div class:list={["cc", `cc--${tone}`, `cc--${align}`]} data-cta-group>
+  <div class="btn-row cc-main">
+    <a href={CTA_CALL.href} class:list={["btn", callBtn, { "btn--xl": xl }]} aria-label={call.includes(num) ? undefined : `${call}, ${num}`}>
+      <svg class="cc-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      {call}
+    </a>
+    <a href={whatsapp} class:list={["btn", waBtn, { "btn--xl": xl }]} rel="noopener">{CTA_WHATSAPP.label} <span aria-hidden="true">↗</span></a>
+    <slot />
+  </div>
+  {!compact && (
+    <p class="cc-more">
+      <a href={CTA_EMAIL.href}>{email} <span aria-hidden="true">→</span></a>
+      <a href={CTA_MEETING.href}>{meeting} <span aria-hidden="true">→</span></a>
+      {extra && <a href={extra.href}>{extra.label} <span aria-hidden="true">→</span></a>}
+    </p>
+  )}
+</div>
+
+<style>
+  .cc{display:flex;flex-direction:column;gap:6px}
+  .cc--center{align-items:center;text-align:center}
+  .cc--center .cc-main{justify-content:center}
+  /* Centred hero rows (PageHero with an h1) centre the group too. */
+  :global(.ph-row--h1) .cc{align-items:center;text-align:center}
+  :global(.ph-row--h1) .cc-main,:global(.ph-row--h1) .cc-more{justify-content:center}
+  .cc-ico{flex:none}
+  .cc-wa--outline{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;clip-path:none}
+  .cc-wa--outline:hover{background:#fff;color:var(--ink)}
+  .cc-more{margin:0;display:flex;flex-wrap:wrap;gap:0 22px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .cc--center .cc-more{justify-content:center}
+  /* 44px tap height (WCAG 2.5.5) without visual weight. */
+  .cc-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
+  .cc-more a:hover{color:var(--red)}
+  .cc--red .cc-more a{color:#fff}
+  .cc--red .cc-more a:hover{color:var(--ink)}
+</style>

@@ -4,6 +4,66 @@
 
 export const POSTS = [
   {
+    "slug": "website-cost-punjab-ludhiana-jalandhar-amritsar",
+    "title": "How Much Does a Website Cost in Ludhiana, Jalandhar and Amritsar? (2026)",
+    "seoTitle": "Website Cost in Punjab (2026) · Divyansh Sood",
+    "description": "Website prices in Punjab: from ₹10,000 for a business site, ₹15,000 for hotels and taxis, ₹25,000 for stores — and what Ludhiana, Jalandhar and Amritsar need.",
+    "pubDate": "2026-12-10",
+    "updatedDate": "2026-12-10",
+    "coverImage": "/blog/website-cost-punjab-ludhiana-jalandhar-amritsar.jpg",
+    "coverAlt": "Title card reading “Punjab, priced” in bold white type on a red chevron",
+    "tags": [
+      "web development",
+      "pricing",
+      "Punjab",
+      "small business",
+      "India"
+    ],
+    "audience": "indian-smb",
+    "readMins": 4,
+    "wordCount": 893
+  },
+  {
+    "slug": "restaurant-cafe-website-himachal",
+    "title": "What a Restaurant or Café Website in Himachal Needs (and What It Doesn't)",
+    "seoTitle": "Restaurant & Café Websites in Himachal · Divyansh Sood",
+    "description": "The seven things a Himachal restaurant or café website needs — menu as text, hours that match Google, a call button, directions — and what to skip.",
+    "pubDate": "2026-12-10",
+    "updatedDate": "2026-12-10",
+    "coverImage": "/blog/restaurant-cafe-website-himachal.jpg",
+    "coverAlt": "Title card reading “Menu, hours, call” in bold white type on a red chevron",
+    "tags": [
+      "web development",
+      "restaurants",
+      "Himachal",
+      "local SEO",
+      "small business"
+    ],
+    "audience": "indian-smb",
+    "readMins": 4,
+    "wordCount": 870
+  },
+  {
+    "slug": "call-first-website-small-business",
+    "title": "Why Your Customers Call Instead of Filling Forms (and How to Build a Website for It)",
+    "seoTitle": "Call-First Websites for Small Businesses · Divyansh Sood",
+    "description": "Indian customers would rather call than fill a form. What a call-first website looks like: tap-to-call on every page, WhatsApp beside it, and when forms still fit.",
+    "pubDate": "2026-12-10",
+    "updatedDate": "2026-12-10",
+    "coverImage": "/blog/call-first-website-small-business.jpg",
+    "coverAlt": "Title card reading “Let them call” in bold white type on a red chevron",
+    "tags": [
+      "conversion",
+      "web development",
+      "small business",
+      "India",
+      "local SEO"
+    ],
+    "audience": "indian-smb",
+    "readMins": 4,
+    "wordCount": 880
+  },
+  {
     "slug": "how-a-kangra-taxi-got-cited-by-chatgpt",
     "title": "How a Kangra Taxi Business Got Cited by ChatGPT (and How to Check Yours)",
     "seoTitle": "How a Local Taxi Got Cited by ChatGPT · Divyansh Sood",

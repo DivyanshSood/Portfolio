@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -77,9 +78,7 @@ const jsonld = JSON.stringify({
       kicker="Himachal Pradesh · Manali · Kullu valley · 2026"
       lead={`Every season, Manali's hotels, camps and adventure operators hand aggregators a commission on bookings that started as a Google search. I build direct-booking websites that capture those searches yourself — custom-coded, WhatsApp-first, built by a Himachal developer who works this market from the inside.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes"><span>Himachal-based · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span><span>Live in 1–2 weeks</span></Fragment>
     </PageHero>
 
@@ -115,7 +114,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Run a stay or operation in Manali?"
       text={`Message me your property or activity and how bookings come in today. I'll show you what a direct-booking site would change — with a fixed quote in writing.`}
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: "/services/", label: "See all services →" }}
     />

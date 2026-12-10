@@ -10,7 +10,7 @@
    with JS never leaves the page and the lead is counted once, here.
    =========================================================================== */
 
-import { CALENDLY_URL, WHATSAPP_URL, CONTACT_EMAIL } from "../lib/contact-links.mjs";
+import { CALENDLY_URL, WHATSAPP_URL, CONTACT_EMAIL, PHONE_TEL, PHONE_DISPLAY } from "../lib/contact-links.mjs";
 import { cleanPhone } from "../lib/phone.mjs";
 
 // Field definitions per form. Label is shown in the email body; id is the
@@ -116,7 +116,7 @@ function showSuccess(form, msg, usedFallback) {
   wrap.innerHTML = usedFallback
     ? `<p>${esc(msg)}</p>`
     : `<div class="form-done-h">Box, box.</div><p>${esc(msg)}</p>` +
-      `<p class="form-done-alt"><a href="${WHATSAPP_URL}">WhatsApp ↗</a> <a href="${CALENDLY_URL}">Book a 30-min call ↗</a></p>`;
+      `<p class="form-done-alt"><a href="${PHONE_TEL}">Call ${PHONE_DISPLAY}</a> <a href="${WHATSAPP_URL}">WhatsApp ↗</a> <a href="${CALENDLY_URL}">Book a 30-min meeting ↗</a></p>`;
   form.parentNode.insertBefore(wrap, form.nextSibling);
 }
 

@@ -22,7 +22,7 @@ interface Props {
   jsonld: string;
   faqs?: { q: string; a: string }[];
   /** A post-specific end CTA; otherwise the audience default below. */
-  cta?: { title: string; text: string; primary: Link; secondary?: Link };
+  cta?: { title: string; text: string; primary?: Link; secondary?: Link };
 }
 const { post, jsonld, faqs = [], cta } = Astro.props;
 
@@ -85,21 +85,18 @@ const HUBS = TRACKS[post.audience] || TRACKS.international;
 const AUDIENCE_CTA: Record<string, NonNullable<Props["cta"]>> = {
   "indian-smb": {
     title: "Working on something in India?",
-    text: `If a post here matches what you're building, send me the brief. WhatsApp reply the same day, ${STUDIO_HOURS.label} — I'll tell you within a day if it's a fit.`,
-    primary: { href: "https://wa.me/919816091875", label: "Message me on WhatsApp →" },
+    text: `If a post here matches what you're building, call me (I pick up ${STUDIO_HOURS.label}) or WhatsApp the brief. I'll tell you within a day if it's a fit.`,
     secondary: { href: "/#work", label: "See the work →" },
   },
   "d2c-brand": {
     title: "Building a brand a theme can't carry?",
     text: "If your store has a model that off-the-shelf builders fight — hand-numbered drops, creator commerce, premium D2C — tell me about it. I read every brief personally.",
-    primary: { href: "mailto:hello@divyanshsood.com", label: "Email me →" },
     secondary: { href: "/#work", label: "See the work →" },
   },
   international: {
     title: "Working on something similar?",
-    text: "If a post here matches what you're building, send me the brief. I reply personally the same day — and I'll tell you within a day if it's a fit.",
-    primary: { href: "mailto:hello@divyanshsood.com", label: "Email me →" },
-    secondary: { href: CALENDLY_URL, label: "Book a 30-min call →" },
+    text: "If a post here matches what you're building, call me or send the brief. I reply personally the same day — and I'll tell you within a day if it's a fit.",
+    secondary: { href: "/#work", label: "See the work →" },
   },
 };
 const end = cta ?? AUDIENCE_CTA[post.audience] ?? AUDIENCE_CTA.international;

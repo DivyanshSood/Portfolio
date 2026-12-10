@@ -1,0 +1,72 @@
+---
+// Phones only (<900px): a slim bottom bar with Call + WhatsApp, so the call
+// stays one tap away on long pages (owner decision 2026-12-09: call first).
+// It slides in once the hero has scrolled away and steps aside while a
+// CTA block (EndCta, the homepage #contact, the footer) is on screen, so it
+// never doubles a button the visitor can already see. It sits left of the
+// chat launcher (ChatWidget.astro, 60px wide at the same height).
+// Plain tel:/wa.me links: BaseScripts.astro counts the taps as leads.
+import { PHONE_TEL, PHONE_DISPLAY, WHATSAPP_URL } from "../lib/contact-links.mjs";
+const { lang } = Astro.props as { lang?: string };
+const hi = lang === "hi";
+---
+
+<nav class="sc" aria-label={hi ? "कॉल करें" : "Call or WhatsApp"} data-sticky-call data-nosnippet hidden>
+  <a href={PHONE_TEL} class="sc-call">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <span>{hi ? "कॉल करें" : "Call"} <span class="sc-num">{PHONE_DISPLAY}</span></span>
+  </a>
+  <a href={WHATSAPP_URL} class="sc-wa" rel="noopener">WhatsApp</a>
+</nav>
+
+<script>
+  const bar = document.querySelector<HTMLElement>("[data-sticky-call]");
+  const mq = window.matchMedia("(max-width: 899.98px)");
+  if (bar && "IntersectionObserver" in window) {
+    const hero = document.querySelector("[data-hero], main > section");
+    const blockers = document.querySelectorAll("[data-endcta], #contact, footer");
+    let pastHero = false;
+    const inView = new Set<Element>();
+    const render = () => {
+      const show = mq.matches && pastHero && inView.size === 0;
+      bar.hidden = false; // keep it in the layout tree so the transition runs
+      bar.classList.toggle("is-on", show);
+      bar.setAttribute("aria-hidden", show ? "false" : "true");
+      bar.querySelectorAll("a").forEach((a) => (show ? a.removeAttribute("tabindex") : a.setAttribute("tabindex", "-1")));
+    };
+    if (hero) {
+      new IntersectionObserver(([e]) => {
+        pastHero = !e.isIntersecting && e.boundingClientRect.top < 0;
+        render();
+      }).observe(hero);
+    } else {
+      pastHero = true;
+    }
+    const bo = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target)));
+      render();
+    });
+    blockers.forEach((b) => bo.observe(b));
+    mq.addEventListener("change", render);
+    render();
+  }
+</script>
+
+<style>
+  .sc{display:none}
+  @media (max-width:899.98px){
+    .sc{position:fixed;left:16px;right:calc(16px + 60px + 10px);bottom:calc(16px + env(safe-area-inset-bottom));z-index:140;display:flex;gap:8px;transform:translateY(calc(100% + 32px));transition:transform .3s ease;pointer-events:none}
+    .sc.is-on{transform:none;pointer-events:auto}
+    .sc a{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;text-decoration:none;font-weight:800;font-stretch:112%;font-size:14px;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+    .sc-call{flex:1 1 auto;background:var(--red);color:#fff;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);padding:0 14px}
+    .sc-wa{flex:0 0 auto;background:var(--ink);color:#fff;padding:0 16px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+  }
+  /* Narrow phones: drop the number, keep "Call". */
+  @media (max-width:419.98px){
+    .sc-num{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .sc{transition:none}
+  }
+  @media print{.sc{display:none}}
+</style>

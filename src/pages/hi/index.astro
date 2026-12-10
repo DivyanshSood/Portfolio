@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 // /hi/ — the one Hindi page (owner decision 2026-11-07). Search Console had
 // "वेब डेवलपर" at position 7 and "डेवलपर" at 5 with no Hindi page on the site
 // at all. hreflang pairs it with the English homepage (en + hi + x-default on
@@ -116,11 +117,9 @@ const areas = [
       h1="कांगड़ा, हिमाचल प्रदेश में वेब डेवलपर और वेबसाइट डिज़ाइनर"
       size="case"
       kicker="हिमाचल प्रदेश · कांगड़ा · हिंदी"
-      lead={`मैं दिव्यांश सूद हूँ — कांगड़ा का वेब डेवलपर। हिमाचल के होटल, होमस्टे, टैक्सी ऑपरेटर, स्कूल और दुकानों के लिए वेबसाइट बनाता हूँ — टेम्पलेट से नहीं, हाथ से कोड करके। शुरू से आख़िर तक एक ही इंसान: बात मुझसे, डिज़ाइन मेरा, कोड मेरा। वेबसाइट बनवानी है? WhatsApp पर बताइए आप क्या करते हैं।`}
+      lead={`मैं दिव्यांश सूद हूँ — कांगड़ा का वेब डेवलपर। हिमाचल के होटल, होमस्टे, टैक्सी ऑपरेटर, स्कूल और दुकानों के लिए वेबसाइट बनाता हूँ — टेम्पलेट से नहीं, हाथ से कोड करके। शुरू से आख़िर तक एक ही इंसान: बात मुझसे, डिज़ाइन मेरा, कोड मेरा। वेबसाइट बनवानी है? सीधे कॉल कीजिए, या WhatsApp पर बताइए आप क्या करते हैं।`}
     >
-      <a class="btn btn--red" href={WA}>WhatsApp पर बात करें <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={PHONE_TEL}>कॉल करें {PHONE_DISPLAY}</a>
-      <a class="btn btn--ink" href={CALENDLY_URL}>30 मिनट की कॉल बुक करें</a>
+      <ContactCtas lang="hi" whatsapp={WA} />
       <Fragment slot="notes"><span>पुष्प विहार कॉलोनी, कांगड़ा · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">Google Maps <span aria-hidden="true">↗</span></a> · <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener">Google रिव्यू <span aria-hidden="true">↗</span></a></span><span>तय कीमत · कोड आपके नाम</span></Fragment>
     </PageHero>
 
@@ -147,8 +146,7 @@ const areas = [
     <EndCta
       title="वेबसाइट बनवानी है?"
       text="बताइए आप क्या करते हैं और कहाँ। मैं ईमानदारी से बताऊँगा कि वेबसाइट से फ़ायदा होगा या नहीं — और कितना ख़र्च आएगा, तय और लिखित में।"
-      primary={{ href: WA, label: "WhatsApp पर बात करें →" }}
-      call={`या कॉल करें ${PHONE_DISPLAY} →`}
+      lang="hi"
       secondary={{ href: "/services/", label: "सभी सेवाएँ (English) →" }}
     />
   </main>

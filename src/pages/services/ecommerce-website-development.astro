@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -94,8 +95,7 @@ const jsonld = JSON.stringify({
       kicker="Services · Ecommerce · D2C · 2026"
       lead={`Custom ecommerce website development for D2C brands and creators who've outgrown the template look. I code storefronts from scratch — payments, drops, video galleries and all — so the store feels like the brand and the code belongs to you. No Shopify rent. No theme ceiling.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a store call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/website-audit/">Get a free store audit</a>
+      <ContactCtas extra={{ href: "/website-audit/", label: "Get a free store audit" }} />
       <Fragment slot="notes"><span>Fixed written quotes · you own the code</span><span>Live in 7–14 days</span></Fragment>
     </PageHero>
 
@@ -139,7 +139,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Ready to own your store?"
       text={`Tell me what you sell and where it lives today. If it's a fit, I'll map the build in writing within 48 hours.`}
-      primary={{ href: CALENDLY_URL, label: "Book a store call →" }}
       secondary={{ href: "/services/", label: "All services →" }}
     />
   </main>

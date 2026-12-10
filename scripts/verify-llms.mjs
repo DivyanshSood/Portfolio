@@ -74,7 +74,7 @@ console.log("\nllms.txt spec conformance");
     if (/^# /.test(l) || section === null) return;
     const s = l.trim();
     if (!s || !/^[-*]\s/.test(s)) return;
-    if (!/^[-*]\s\[[^\]]+\]\((?:https?|mailto):[^)]+\)/.test(s)) {
+    if (!/^[-*]\s\[[^\]]+\]\((?:https?|mailto|tel):[^)]+\)/.test(s)) {
       bad.push(`line ${i + 1} [## ${section}] ${s.slice(0, 60)}`);
     }
   });

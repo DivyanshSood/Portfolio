@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -78,9 +79,7 @@ const jsonld = JSON.stringify({
       kicker="Himachal Pradesh · Kangra district · 2026"
       lead={`I live and build in Kangra district — and the businesses I've built for are ones you know. The taxi operator winning direct bookings back from Google Maps. The school whose admissions now arrive online. If you run a business here, your customers are already searching; the question is whose site they find.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes"><span>Based in Kangra · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span><span>Live in 1–2 weeks</span></Fragment>
     </PageHero>
 
@@ -124,7 +123,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Run a business in Kangra?"
       text={`Message me what you do. I'll tell you honestly whether a website will move the needle for you — and what it would cost, fixed, in writing.`}
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: "/services/", label: "See all services →" }}
     />

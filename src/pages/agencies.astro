@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -122,8 +123,7 @@ const jsonld = JSON.stringify({
       kicker="For agencies · White-label · overflow · 2026"
       lead={`When your pipeline outgrows your team, I ship custom-coded builds under your brand — white-label, NDA-friendly, everything routed through you. Design and marketing agencies worldwide use me for overflow capacity and the builds their in-house team can't take on.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a partner call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes"><span>Under your brand · Your NDA</span><span>Fixed written quote · No hourly rate</span></Fragment>
     </PageHero>
 
@@ -178,7 +178,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Need a build partner?"
       text={`Send a brief. If it's a fit, I'll quote within 48 hours. If it isn't, I'll point you at someone who'd be a better fit.`}
-      primary={{ href: CALENDLY_URL, label: "Book a partner call →" }}
       secondary={{ href: "/portfolio/", label: "See the work →" }}
     />
   </main>

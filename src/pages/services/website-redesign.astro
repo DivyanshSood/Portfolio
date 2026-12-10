@@ -1,0 +1,146 @@
+---
+// Website redesign — for owners who already have a site (WordPress, Wix, a
+// builder or an old agency build) that is slow, dated or brings no calls.
+// Added 2026-12-10: "website redesign" searches had no page to land on; the
+// work itself (rebuilds of existing sites and mockups) is already in the
+// case studies linked below. Prices only from STARTING_PRICES; outcome
+// numbers only where a case study carries the source.
+import ContactCtas from "../../components/brand/ContactCtas.astro";
+import Base from "../../layouts/Base.astro";
+import PageHero from "../../components/brand/PageHero.astro";
+import Section from "../../components/brand/Section.astro";
+import Rows from "../../components/brand/Rows.astro";
+import Cards from "../../components/brand/Cards.astro";
+import Steps from "../../components/brand/Steps.astro";
+import Faq from "../../components/brand/Faq.astro";
+import EndCta from "../../components/brand/EndCta.astro";
+import { SITE, STARTING_PRICES as P, inr } from "../../lib/site.mjs";
+import { TOPICS } from "../../lib/entity.mjs";
+
+const canonical = `${SITE}/services/website-redesign/`;
+
+const offers = [
+  { t: "Keep what Google already trusts", d: "Every page that ranks or gets clicks is mapped before anything moves. URLs stay where they are, or get a permanent (301) redirect to their new home, so the redesign doesn't reset years of search history." },
+  { t: "Off the builder, onto code you own", d: "WordPress, Wix, a page builder or an old agency theme rebuilt as a fast custom-coded site. No plugin updates, no monthly builder rent, and the repository is yours at handover." },
+  { t: "Built to make the phone ring", d: "A call button on the first screen, WhatsApp beside it, and every enquiry path tested on a real phone. Most redesign briefs say “it looks old”; the real problem is usually that nobody can find the number." },
+  { t: "Fast on a mid-range phone", d: "Images sized for phones, no builder JavaScript, and pages that load on a weak mountain signal — speed is what Google and your visitor notice first." },
+  { t: "Your Google listing, matched", d: "Name, phone, address and hours made identical on the site, your Google Business Profile and directories, with the structured data that ties them together. More on <a href=\"/services/google-business-profile-setup/\">Google Business Profile setup</a>." },
+];
+
+const how = [
+  { n: "01", t: "Audit what you have", d: "A walk through the current site on a phone: speed, the first screen, the contact paths, and what Search Console says already works. You get the findings even if we don't go ahead." },
+  { n: "02", t: "Map every URL", d: "A list of every page and where it goes. Nothing that earns traffic is deleted by accident, and old links people bookmarked still land somewhere useful." },
+  { n: "03", t: "Rebuild on a live link", d: "The new site is built on a preview URL you check on your own phone. Content moves across, rewritten where it is thin, with your real photos and real prices." },
+  { n: "04", t: "Switch over, then watch", d: "Redirects go live with the new site, the sitemap is resubmitted, and Search Console is checked in the weeks after so a dropped page is caught and fixed, not discovered months later." },
+];
+
+const faqs = [
+  { q: "Will I lose my Google rankings if I redesign my website?", a: "Not if the move is planned. Rankings drop when URLs change without redirects, when pages that ranked are deleted, or when the new site hides content behind scripts. Mapping every URL, keeping or 301-redirecting each one, and resubmitting the sitemap is the core of the job — it is done before design starts, not after launch." },
+  { q: "What does a website redesign cost?", a: `The same starting prices as a new build, because the site is rebuilt in code: from ${inr(P.basic)} for a business website, ${inr(P.hotel)} for a hotel or homestay, ${inr(P.travel)} for a travel or taxi site, and ${inr(P.store)} for an online store. After one call you get a fixed quote in writing.` },
+  { q: "Can you redesign my WordPress or Wix site without starting from zero?", a: "The design and code start fresh; your content, photos, URLs and search history don't. Text is moved across and improved, images are re-optimised, and the old addresses keep working. You end up off the builder with nothing lost that was worth keeping." },
+  { q: "How long does a redesign take?", a: "Most business, hotel and travel sites are live in one to two weeks; online stores and larger sites in three to four. The old site stays up until the new one is ready, so there is no gap." },
+  { q: "My site looks fine. Why doesn't it bring calls?", a: "Usually one of a few things: it is slow on a phone, the number is buried, a visitor can't tell what you do in five seconds, or Google can't find the pages people search for. A free audit tells you which, and sometimes the fix is smaller than a redesign." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${canonical}#service`,
+      name: "Website redesign",
+      serviceType: "Website redesign and migration",
+      provider: { "@id": `${SITE}/#studio` },
+      areaServed: [
+        { "@type": "State", name: "Himachal Pradesh" },
+        { "@type": "State", name: "Punjab" },
+        { "@type": "Country", name: "India" },
+        { "@type": "Place", name: "Worldwide" },
+      ],
+      description:
+        "Website redesign for businesses with a slow, dated or builder-based site: rebuilt in custom code with every URL mapped and redirected so search rankings carry over, a call-first layout, and the code handed to the owner.",
+      url: canonical,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Website redesign",
+        itemListElement: offers.map((o) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: o.t, description: o.d.replace(/<[^>]+>/g, "") },
+        })),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Services", item: `${SITE}/services/` },
+        { "@type": "ListItem", position: 3, name: "Website redesign", item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Base
+  title="Website Redesign in Himachal & Punjab — Keep Your Rankings"
+  description="Website redesign for slow, dated or WordPress and Wix sites: rebuilt in custom code, every URL redirected so rankings carry over, built to bring calls."
+  canonical={canonical}
+  keywords="website redesign, website redesign Himachal, website redesign services India, redesign WordPress website, Wix to custom website, website migration without losing SEO, website revamp Kangra, website redesign Punjab"
+  ogTitle="Website redesign — without losing your Google rankings"
+  ogDescription="Off the builder, onto fast code you own — with every URL mapped and redirected so the search history you built comes with you."
+  topics={[TOPICS.webDesign, TOPICS.seo, TOPICS.cro]}
+  jsonld={jsonld}
+>
+  <main>
+    <PageHero
+      display="New site. Same rankings."
+      h1="Website redesign"
+      size="case"
+      kicker="Services · Redesign · Migration · 2026"
+      lead={`Your website is slow, dated, stuck on a builder — or it simply doesn't make the phone ring. I rebuild it in fast custom code, move every page that Google already trusts to its new home, and put the call button where a visitor on a phone can find it.`}
+    >
+      <ContactCtas extra={{ href: "/website-audit/", label: "Free audit of your current site" }} />
+      <Fragment slot="notes"><span>Rankings carried over, not reset</span><span>Live in 1–2 weeks · you own the code</span></Fragment>
+    </PageHero>
+
+    <Section n={1} term="Setup" note="The offering" title="What a redesign includes">
+      <Rows items={offers} />
+    </Section>
+
+    <Section n={2} term="Telemetry" note="Rebuilt, on the record" title="Sites I've rebuilt">
+      <Cards items={[
+        { tag: `Shiva Tour and Travel · rebuilt from a mockup`, d: `A Kangra taxi and temple-yatra operator whose earlier draft invented its own reviews, rebuilt with only confirmed facts — and now named by ChatGPT. <a href="/projects/shiva-tour-and-travel/">Read the case study →</a>` },
+        { tag: `Nandini Travels · conversion rebuild`, d: `A taxi operator strong on Google Maps was losing every lead to it; the rebuilt site takes direct bookings with a one-tap call and WhatsApp. <a href="/projects/nandini/">Read the case study →</a>` },
+        { tag: `Sunny Himachal Travels · canvas to site`, d: `A one-page design canvas rebuilt as a real site with a page per tour, route and town — 8,695 Google impressions in its first month. <a href="/projects/sunny-himachal-travels/">Read the case study →</a>` },
+        { tag: `Yash Rock Hotel · prototype replaced`, d: `A generic hotel-booking prototype replaced with a custom site where every action is a call or WhatsApp, because the owner confirms each booking personally. <a href="/projects/yash-rock-hotel/">Read the case study →</a>` },
+      ]} />
+    </Section>
+
+    <Section n={3} term="Race weekend" note="The process" title="How a redesign moves without breaking" tint>
+      <Steps items={how} hot={2} />
+    </Section>
+
+    <Section n={4} term="Journal" note="Related reading" title="Before you redesign">
+      <Cards items={[
+        { tag: `Choosing a developer`, d: `The questions to ask before you hand anyone your site, domain and Google account. <a href="/blog/how-to-choose-web-developer-himachal/">How to choose a web developer →</a>` },
+        { tag: `What it costs`, d: `Starting prices for every kind of site, and what the yearly costs really are. <a href="/blog/website-cost-himachal-pradesh/">Website cost in Himachal →</a>` },
+        { tag: `Builders vs code`, d: `Where an AI builder or page builder is enough, and the ceiling it hits. <a href="/blog/ai-website-builder-vs-developer-india/">AI website builder vs developer →</a>` },
+        { tag: `Is it the site, or something smaller?`, d: `Speed, the first screen, the call to action and the contact form, checked on your real page. <a href="/website-audit/">Get a free website audit →</a>` },
+      ]} />
+    </Section>
+
+    <Section bare>
+      <Faq faqs={faqs} label="(05) Before you ask" />
+    </Section>
+
+    <EndCta
+      title="Tired of your site?"
+      text={`Call and tell me the address. I'll look at it while we talk, tell you honestly whether it needs a redesign or a smaller fix, and quote either one in writing.`}
+      secondary={{ href: "/services/", label: "All services →" }}
+    />
+  </main>
+</Base>

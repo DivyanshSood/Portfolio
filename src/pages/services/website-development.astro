@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 // ===========================================================================
 // /services/website-development/ — the head-term landing page.
 //
@@ -29,7 +30,7 @@ const canonical = `${SITE}/services/website-development/`;
 
 const offers = [
   { t: "Business & marketing websites", d: "The site most companies actually need: a handful of pages that load fast, say the right thing in the first screen, and turn a visitor into an enquiry. Custom-coded, so nothing is shaped by what a template allowed." },
-  { t: "Website redesigns that keep your rankings", d: "The redesign that loses a business its Google traffic is the one where nobody mapped the old URLs. Redirects, structure and schema are planned before design starts — the search visibility you already earned comes with you." },
+  { t: "Website redesigns that keep your rankings", d: "The redesign that loses a business its Google traffic is the one where nobody mapped the old URLs. Redirects, structure and schema are planned before design starts — the search visibility you already earned comes with you. More on <a href=\"/services/website-redesign/\">website redesign</a>." },
   { t: "Booking- and enquiry-first builds", d: "For travel, hospitality, clinics and local services: the whole page arranged around the one action that makes you money. WhatsApp-first where that's how your customers actually talk." },
   { t: "Institutional & multi-page sites", d: "Schools, firms and organisations with real content to organise — navigation people can hold in their head, and a structure that doesn't collapse when you add a section next year." },
 ];
@@ -144,8 +145,7 @@ const jsonld = JSON.stringify({
       lead="Custom website development for businesses that need the site to do a job — bring in enquiries, take bookings, and hold up in search. Every build is hand-coded rather than assembled from a template, with technical SEO and page speed treated as requirements from the first commit instead of a phase at the end. Most go live in 7–14 days, and you own everything."
       notes={["Fixed written quotes · you own the code", "Across India · working worldwide"]}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a 30-min call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/portfolio/">See the work</a>
+      <ContactCtas extra={{ href: "/portfolio/", label: "See the work" }} />
     </PageHero>
 
     <Section n={1} term="Setup" note="Website development" title="What I build">

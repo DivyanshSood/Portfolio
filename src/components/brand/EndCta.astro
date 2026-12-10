@@ -1,8 +1,12 @@
 ---
 // End-of-page CTA — the Case Study "Want this pace?" block: red, a chevron
-// notch in the colour of the section above, headline left, the white
-// "Book a 30-min call →" button and a mono link right.
-import { CALENDLY_URL, PHONE_TEL, PHONE_DISPLAY } from "../../lib/site.mjs";
+// notch in the colour of the section above, headline left, the call-first
+// group right (ContactCtas: Call + WhatsApp, then email, then meeting).
+//
+// `primary` / `secondary` are extra links shown under the group (a page's own
+// next step, e.g. "Get the free audit"); they no longer replace the call.
+// `call` is kept as a no-op for old call sites: the call button is always on.
+import ContactCtas from "./ContactCtas.astro";
 
 interface Props {
   title: string;
@@ -10,18 +14,16 @@ interface Props {
   above?: "white" | "ink";
   primary?: { href: string; label: string };
   secondary?: { href: string; label: string };
-  /** Adds a click-to-call link under the button. Pass a label to override "Or call +91 …". */
+  /** Overrides the call button label ("Call about your store"); `true` keeps the default. */
   call?: boolean | string;
+  lang?: "en" | "hi";
 }
-const {
-  title,
-  text,
-  above = "white",
-  primary = { href: CALENDLY_URL, label: "Book a 30-min call →" },
-  secondary,
-  call,
-} = Astro.props;
-const callLabel = typeof call === "string" ? call : `Or call ${PHONE_DISPLAY} →`;
+const { title, text, above = "white", primary, secondary, call, lang } = Astro.props;
+const callLabel = typeof call === "string" ? call.replace(/^Or call /i, "Call ").replace(/\s*→$/, "") : undefined;
+// Contact channels are already in the group, so a primary/secondary pointing at
+// tel:, wa.me, mailto: or Calendly would only repeat it.
+const isChannel = (h: string) => /^(tel:|mailto:)|wa\.me|calendly\.com/.test(h);
+const extras = [primary, secondary].filter((l): l is { href: string; label: string } => !!l && !isChannel(l.href));
 ---
 
 <section class:list={["ec", `ec--${above}`]} data-endcta>
@@ -32,9 +34,8 @@ const callLabel = typeof call === "string" ? call : `Or call ${PHONE_DISPLAY} �
       {text && <p class="ec-p" set:html={text} />}
     </div>
     <div class="ec-side">
-      <a href={primary.href} class="btn btn--xl btn--white">{primary.label}</a>
-      {call && <a href={PHONE_TEL} class="ec-link">{callLabel}</a>}
-      {secondary && <a href={secondary.href} class="ec-link">{secondary.label}</a>}
+      <ContactCtas tone="red" xl callLabel={callLabel} lang={lang} />
+      {extras.map((l) => <a href={l.href} class="ec-link">{l.label}</a>)}
       <slot />
     </div>
   </div>

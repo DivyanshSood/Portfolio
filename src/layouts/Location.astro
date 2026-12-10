@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 // Location page (/web-developer-<slug>/). Content lives in
 // src/lib/locations.mjs — read the rules at the top of that file before
 // adding a town. Proof cards read the case studies from data.mjs by slug, the
@@ -93,9 +94,7 @@ const industry = isHP
 >
   <main>
     <PageHero display={`Web developer in ${l.city}.`} size="case" kicker={l.kicker} lead={l.lead}>
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes">
         <span>Based in Kangra, Himachal · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span>
         <span>{l.tier === "remote" ? "Remote · fixed quote" : "Live in 1–2 weeks"}</span>
@@ -132,7 +131,6 @@ const industry = isHP
     <EndCta
       title={`Run a business in ${l.city}?`}
       text="Message me what you do. I'll tell you honestly whether a website will move the needle for you — and what it would cost, fixed, in writing."
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: HUB.href, label: "All areas I serve →" }}
     />

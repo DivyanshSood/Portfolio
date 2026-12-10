@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -51,6 +52,12 @@ const services = [
     tag: "Landing pages · CRO",
     name: "Landing page design",
     d: "One page, one job. Copy, design and code as a single argument — clear offer, proof, one action, and load speed that respects the visitor.",
+  },
+  {
+    href: "/services/website-redesign/",
+    tag: "Redesign · Migration",
+    name: "Website redesign",
+    d: "Off WordPress, Wix or an old theme and onto fast code you own — every URL mapped and redirected so your Google rankings carry over, and a call button where phones can find it.",
   },
   {
     href: "/services/seo-geo-services/",
@@ -124,8 +131,7 @@ const jsonld = JSON.stringify({
       lead="Every engagement is custom-coded, conversion-focused and handed over with full code ownership. Pick the shape of the problem — a website that doesn't bring in enquiries, a store that undersells the product, software stuck on a roadmap, an AI feature that never left the demo, a page that doesn't convert, or a brand that's invisible to Google and AI assistants."
       notes={["Fixed written quotes · you own the code", "Live in 7–14 days · local sites in 1–2 weeks", `Starting prices: <a href="/tools/website-cost-calculator/">website cost calculator</a>`]}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book an intro call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/portfolio/">See the work first</a>
+      <ContactCtas extra={{ href: "/portfolio/", label: "See the work first" }} />
     </PageHero>
 
     <Section n={1} term="Setup" note="Pick your problem" title="The services">
@@ -154,7 +160,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Not sure which fits?"
       text="Describe the problem in plain words. I'll tell you which shape it is — and what I'd do about it — within 48 hours."
-      primary={{ href: CALENDLY_URL, label: "Book an intro call →" }}
       secondary={{ href: "/website-audit/", label: "Start with the free audit →" }}
     />
   </main>

@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -82,9 +83,7 @@ const jsonld = JSON.stringify({
       kicker="Himachal Pradesh · Shimla · 2026"
       lead={`Shimla's hotels, institutions and firms compete for guests and clients who research online first — and most of the city's websites were built a decade ago. I build from Kangra and work with Shimla clients over WhatsApp, calls and screen-shares, rebuilding their sites custom-coded: faster than the metro agencies, without their timelines, and with SEO handled so the rankings you have only get stronger.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
       <Fragment slot="notes"><span>Based in Kangra, Himachal · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span><span>Live in 1–2 weeks</span></Fragment>
     </PageHero>
 
@@ -131,7 +130,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Run a business in Shimla?"
       text={`Send your current website — or just what you do. You'll get an honest read on what's costing you customers, and a fixed quote in writing.`}
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: "/website-audit/", label: "Get a free website audit →" }}
     />

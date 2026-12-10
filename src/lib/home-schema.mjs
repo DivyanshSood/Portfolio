@@ -6,7 +6,7 @@
 
 import { FIRST_MONTH } from "./visibility.mjs";
 import { FOUNDER_PHOTO, GOOGLE_KG_MID, GOOGLE_MAPS_CID_URL, SAME_AS, STUDIO_ADDRESS, STUDIO_GEO, STUDIO_HOURS, GBP_NAME, GBP_EXTRA_AREAS, STARTING_PRICES as P, FOUNDED_YEAR, inr } from "./site.mjs";
-import { KNOWS_ABOUT, JOB_TITLE, PERSON_DESCRIPTION, PRICE_RANGE } from "./entity.mjs";
+import { KNOWS_ABOUT, JOB_TITLE, PERSON_DESCRIPTION, PRICE_RANGE, STUDIO_CONTACT } from "./entity.mjs";
 import { projects } from "./projects/data.mjs";
 import { LOCATIONS } from "./locations.mjs";
 
@@ -116,8 +116,7 @@ export function homeJsonLd(SITE) {
           "Built from the Himalayas. Shipping for the world. Independent 1-person web design & development studio building custom-coded, conversion-focused websites, stores and web apps for founders worldwide. Most sites & MVPs in 7–14 days; larger builds, 3–4 weeks.",
         founder: { "@id": `${SITE}/#person` },
         employee: { "@id": `${SITE}/#person` },
-        email: "hello@divyanshsood.com",
-        telephone: "+91-98160-91875",
+        ...STUDIO_CONTACT,
         priceRange: PRICE_RANGE,
         serviceType: [
           "Custom website design and development",
@@ -162,13 +161,6 @@ export function homeJsonLd(SITE) {
         // homepage LocalBusiness and the article publisher must name the same
         // entity, or they read as two businesses that happen to share a name.
         identifier: { "@type": "PropertyValue", propertyID: "Google Knowledge Graph MID", value: GOOGLE_KG_MID },
-        contactPoint: {
-          "@type": "ContactPoint",
-          telephone: "+91-98160-91875",
-          email: "hello@divyanshsood.com",
-          contactType: "sales",
-          availableLanguage: ["en", "hi"],
-        },
         makesOffer: [
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Strategy & Research", description: "Customer-journey audit and a clear path from first click to conversion, grounded in real behaviour." } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Design & Prototyping", description: "High-fidelity interface design and clickable prototypes before a line of code is written." } },
@@ -178,6 +170,7 @@ export function homeJsonLd(SITE) {
           { "@type": "Offer", url: `${SITE}/services/ecommerce-website-development/`, itemOffered: { "@type": "Service", name: "Ecommerce website development", description: "Custom-coded D2C storefronts — Razorpay/Stripe payments, drop mechanics, full code ownership, no platform rent." } },
           { "@type": "Offer", url: `${SITE}/services/web-app-development/`, itemOffered: { "@type": "Service", name: "Web app & MVP development", description: "Portals, dashboards, admin panels and AI products — full-stack React/Next.js/Astro, live in weeks." } },
           { "@type": "Offer", url: `${SITE}/services/landing-page-design/`, itemOffered: { "@type": "Service", name: "Landing page design", description: "High-converting landing pages — copy, design and code as one argument, with tracking built in." } },
+          { "@type": "Offer", url: `${SITE}/services/website-redesign/`, itemOffered: { "@type": "Service", name: "Website redesign", description: "Slow, dated or builder-based sites rebuilt in custom code, with every URL mapped and redirected so search rankings carry over." } },
           { "@type": "Offer", url: `${SITE}/services/seo-geo-services/`, itemOffered: { "@type": "Service", name: "SEO & AI search visibility (GEO)", description: "Get found on Google and recommended by ChatGPT, Gemini and Perplexity: technical SEO, structured data, Bing and Google indexing, consistent business facts and quotable pages, built into the site." } },
           { "@type": "Offer", url: `${SITE}/services/google-business-profile-setup/`, itemOffered: { "@type": "Service", name: "Google Business Profile setup", description: "A new or fixed Google Business Profile for a local business: category, services, service area, photos, review link and facts that match the website exactly." } },
         ],

@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -93,8 +94,7 @@ const jsonld = JSON.stringify({
       kicker="Services · AI features · LLM integration · 2026"
       lead={`AI development for founders who want a feature in production, not a proof of concept in a deck. I run my own AI product on Claude, GPT and Gemini at the same time — so when I add AI to your product, I'm reusing code that already survived real users, real costs and real failure modes.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book an AI call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/projects/webseek/">See the AI product I run</a>
+      <ContactCtas extra={{ href: "/projects/webseek/", label: "See the AI product I run" }} />
       <Fragment slot="notes"><span>Fixed written quotes · you own the code</span><span>Claude · GPT · Gemini · your stack</span></Fragment>
     </PageHero>
 
@@ -139,7 +139,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Got an AI idea you're not sure about?"
       text={`Describe it in three sentences. I'll tell you whether a model is the right tool, what the smallest useful version looks like — and if the honest answer is "you don't need AI for this", you'll get that instead.`}
-      primary={{ href: CALENDLY_URL, label: "Book an AI call →" }}
       secondary={{ href: "/services/", label: "All services →" }}
     />
   </main>

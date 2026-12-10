@@ -69,14 +69,15 @@ export const PAGE_UPDATED = {
   ...Object.fromEntries(TOOLS.map((t) => [toolPath(t.slug), t.updated])),
 
   // Service pages.
-  "/services/": "2026-12-03",
+  "/services/": "2026-12-10",
   "/services/ai-development/": "2026-11-16",
   "/services/ecommerce-website-development/": "2026-12-03",
   "/services/landing-page-design/": "2026-11-16",
+  "/services/website-redesign/": "2026-12-10",
   "/services/seo-geo-services/": "2026-12-03",
   "/services/google-business-profile-setup/": "2026-12-03",
   "/services/web-app-development/": "2026-12-03",
-  "/services/website-development/": "2026-11-22",
+  "/services/website-development/": "2026-12-10",
 
   // Industry pages — content in src/lib/verticals.mjs.
   "/services/school-website-development/": "2026-11-22",
@@ -109,7 +110,9 @@ export const PAGE_UPDATED = {
   "/web-developer-ludhiana/": "2026-11-07",
   "/web-developer-jalandhar/": "2026-11-07",
   "/web-developer-amritsar/": "2026-11-07",
+  "/web-developer-jawalamukhi/": "2026-12-10",
+  "/web-developer-nurpur/": "2026-12-10",
 
   // Hindi page (hreflang pair with "/").
-  "/hi/": "2026-11-22",
+  "/hi/": "2026-12-10",
 };

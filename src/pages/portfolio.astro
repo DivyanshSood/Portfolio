@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 // Portfolio — a port of Portfolio.dc.html: "My portfolio" hero, sticky sector
 // filter, every project as a C05 card (design order, P01 onwards), and the ink
 // "Your project. P<next>." CTA. Counts come from data.mjs, never hardcoded.
@@ -133,7 +134,7 @@ const jsonld = JSON.stringify({
           <h2 class="pf-cta-h">Your project.<br /><span>P{pad(projects.length + 1)}.</span></h2>
         </div>
         <div class="pf-cta-side">
-          <a href={CALENDLY_URL} class="btn btn--xl btn--red">Book a 30-min call →</a>
+          <ContactCtas xl />
           <span class="pf-cta-note">Fixed written quote · live in 7–14 days</span>
           <a href="/portfolio.pdf" class="pf-cta-pdf">Download the portfolio (PDF) →</a>
         </div>

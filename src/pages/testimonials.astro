@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -79,8 +80,7 @@ const jsonld = JSON.stringify({
       kicker="Testimonials · In their own words · 2025—2026"
       lead="No stock quotes, no invented names. These are real founders — a school admin, a 585K-subscriber creator, a taxi operator — describing what changed after I shipped."
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book an intro call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={GOOGLE_REVIEWS_URL}>Read my Google reviews <span aria-hidden="true">↗</span></a>
+      <ContactCtas extra={{ href: GOOGLE_REVIEWS_URL, label: "Read my Google reviews" }} />
       <GoogleRating class="tm-rating" />
     </PageHero>
 
@@ -120,7 +120,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Be the next one."
       text="Custom-coded, no builder lock-in, most projects live in 7–14 days. Tell me what you're building and I'll tell you within a day if it's a fit."
-      primary={{ href: CALENDLY_URL, label: "Book an intro call →" }}
       secondary={{ href: "/portfolio/", label: "See all work →" }}
     />
   </main>

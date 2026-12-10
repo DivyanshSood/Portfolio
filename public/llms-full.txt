@@ -40,8 +40,8 @@ Divyansh Sood also builds and operates Websitekind.ai (launched as WebSeek.ai), 
 - Published articles: 24
 - Primary stacks: React, Next.js, Astro, Angular, Tailwind CSS, Supabase, Razorpay, ImageKit, headless CMS
 - Specialisms: custom website development, e-commerce, web applications and MVPs, AI features and LLM integration, technical SEO, Generative Engine Optimization, conversion rate optimization
+- Phone / WhatsApp (preferred first contact): +91 98160 91875
 - Email: hello@divyanshsood.com
-- Phone / WhatsApp: +91 98160 91875
 - Website: https://www.divyanshsood.com
 - Engagement model: published starting prices in Indian rupees (₹10,000 for a business website, ₹15,000 for a hotel or homestay website, ₹15,000 for a travel or taxi website, ₹25,000 for a school website with an admin panel and ₹25,000 for an online store); a fixed written quote per project after a scoping call; no hourly billing
 - Handover: clean repository, README, architecture walkthrough, signed IP transfer, 30 days of free support
@@ -78,6 +78,12 @@ Industry pages for the three verticals most of the Himachal client work sits in:
 - Homestay websites — https://www.divyanshsood.com/services/homestay-website-development/ — for family homestays and guesthouses in Bir, Tirthan, Spiti and Dharamkot: the host, the food, the road in, and WhatsApp with the dates filled in.
 - Travel websites — https://www.divyanshsood.com/services/travel-website-development/ — for tour operators and agencies: one page per package, trek and destination, with WhatsApp enquiries.
 - Taxi websites — https://www.divyanshsood.com/services/taxi-website-development/ — for taxi operators: airport pickups, a page per route with the all-in fare, town pages and WhatsApp booking.
+
+### Website redesign
+
+Divyansh Sood® Studio rebuilds slow, dated or builder-based websites (WordPress, Wix, page builders, old agency themes) in custom code. Before design starts, every existing URL is mapped and either kept or given a permanent 301 redirect, so the search rankings and links a site has earned carry over instead of resetting. The rebuilt site puts a call button on the first screen with WhatsApp beside it, loads fast on a mid-range phone, and matches the business's Google Business Profile word for word. Prices are the same starting prices as a new build, with a fixed written quote after one call; most redesigns go live in one to two weeks, and the old site stays up until the new one is ready.
+
+Page: https://www.divyanshsood.com/services/website-redesign/
 
 ### Ecommerce website development
 
@@ -416,6 +422,8 @@ Divyansh Sood® Studio is a one-person studio based in the Kangra valley. It bui
 - **Chamba** — https://www.divyanshsood.com/web-developer-chamba/ — websites for Dalhousie and Khajjiar hotels, Manimahesh yatra operators, Pangi and Sach Pass stays.
 - **Nahan** — https://www.divyanshsood.com/web-developer-nahan/ — websites for Sirmaur — Kala Amb manufacturers, Nahan schools, hotels near Renuka Ji and Paonta Sahib.
 - **Baddi** — https://www.divyanshsood.com/web-developer-baddi/ — websites for B2B pharma and manufacturing units in Baddi–Barotiwala–Nalagarh.
+- **Jawalamukhi and Dehra** — https://www.divyanshsood.com/web-developer-jawalamukhi/ — websites for pilgrim hotels near the Jwala Ji temple, Devi Darshan taxi operators, Pragpur heritage stays and Pong Dam birding guides.
+- **Nurpur** — https://www.divyanshsood.com/web-developer-nurpur/ — websites for schools, highway hotels, Pathankot-station taxis, clinics and shops in Nurpur, Jassur and Indora.
 - **Pathankot** — https://www.divyanshsood.com/web-developer-pathankot/ — websites for taxi operators running to Dalhousie, Dharamshala and Jammu, hotels near the stations, schools and shops.
 - **Chandigarh** — https://www.divyanshsood.com/web-developer-chandigarh/ — websites for startups, clinics, coaching institutes and real-estate firms in Chandigarh, Mohali and Panchkula; remote from Kangra.
 - **Ludhiana** — https://www.divyanshsood.com/web-developer-ludhiana/ — websites for hosiery and knitwear brands, manufacturers and exporters; remote from Kangra.
@@ -548,9 +556,10 @@ This section exists because these are the errors most likely to be invented plau
 
 ## Contact
 
-- Email: hello@divyanshsood.com — the best first contact; a personal reply the same day and a yes or no on fit within a day.
-- WhatsApp / phone: +91 98160 91875 — https://wa.me/919816091875 — calls and replies every day, 6 AM–1 AM IST.
-- Book a 30-minute call: https://calendly.com/sood-divyansh007/30min
+- Phone: +91 98160 91875 — the preferred first contact. Divyansh Sood answers himself, every day, 6 AM–1 AM IST.
+- WhatsApp: https://wa.me/919816091875 — the same number, for a message or voice note instead of a call.
+- Email: hello@divyanshsood.com — a personal reply the same day and a yes or no on fit within a day.
+- Book a 30-minute meeting: https://calendly.com/sood-divyansh007/30min — a scheduled scoping call.
 - Google Business Profile (Kangra, Himachal Pradesh): https://www.google.com/maps?cid=6503761533006416527 — the studio's verified Google listing; reviews at https://share.google/x2v3pvXR9RIjYF1z0
 - Free website audit / start a project: https://www.divyanshsood.com/website-audit/
 - Website: https://www.divyanshsood.com

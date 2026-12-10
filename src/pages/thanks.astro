@@ -42,7 +42,7 @@ const lead = isError
 
 <Base
   title={isError ? "Not sent — try email or WhatsApp · Divyansh Sood® Studio" : "Thanks — brief received · Divyansh Sood® Studio"}
-  description="Thanks for your brief. Book a 30-min call or message Divyansh on WhatsApp while you wait for a reply."
+  description="Thanks for your brief. Call Divyansh on +91 98160 91875 or message him on WhatsApp while you wait for a reply."
   canonical={`${SITE}/thanks/`}
   noindex
 >
@@ -55,8 +55,9 @@ const lead = isError
         h1="Your brief didn't send."
         lead={lead}
       >
-        <a class="btn btn--red" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Project brief")}`}>Email {CONTACT_EMAIL}</a>
+        <a class="btn btn--red" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
         <a class="btn btn--ink" href={WHATSAPP_URL}>WhatsApp me <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ink" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Project brief")}`}>Email {CONTACT_EMAIL}</a>
       </PageHero>
     ) : (
       <PageHero
@@ -66,7 +67,7 @@ const lead = isError
         h1="Brief received."
         lead={lead}
       >
-        <a class="btn btn--red" href={CALENDLY_URL}>Book a 30-min call <span aria-hidden="true">→</span></a>
+        <a class="btn btn--red" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
         <a class="btn btn--ink" href={WHATSAPP_URL}>WhatsApp me <span aria-hidden="true">↗</span></a>
       </PageHero>
     )}
@@ -74,8 +75,8 @@ const lead = isError
       <div class="wrap">
         <p class="ty-p">
           {isError
-            ? <>Or skip writing: <a href={CALENDLY_URL}>book a 30-min call</a>, or call <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>.</>
-            : <>Rather talk it through now? <a href={CALENDLY_URL}>Book a 30-min call</a>, or call <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>.</>}
+            ? <>Or skip writing: call <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>, or <a href={CALENDLY_URL}>book a 30-min meeting</a>.</>
+            : <>Rather talk it through now? Call <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>, or <a href={CALENDLY_URL}>book a 30-min meeting</a>.</>}
         </p>
         <div class="chips">
           <a class="chip" href="/portfolio/">See the work</a>

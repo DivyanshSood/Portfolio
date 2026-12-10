@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 // Industry service page (school / CBSE school / hotel / homestay / travel /
 // taxi). Content lives in src/lib/verticals.mjs; proof cards read the case
 // studies from data.mjs by slug so names, images and URLs stay in step with
@@ -97,9 +98,7 @@ const jsonld = JSON.stringify({
       lead={v.lead}
       notes={["Based in Kangra, Himachal Pradesh", "Custom-coded · you own the code"]}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={WA}>Message on WhatsApp</a>
-      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+      <ContactCtas whatsapp={WA} />
     </PageHero>
 
     <Section n={num()} term="Setup" note="The brief" title={v.mustHead}>
@@ -143,7 +142,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Tell me about yours."
       text="Message me what you run and where. I'll tell you honestly what a website would change, and what it would cost, fixed and in writing."
-      primary={{ href: WA, label: "Message on WhatsApp →" }}
       call
       secondary={{ href: "/services/", label: "See all services →" }}
     />

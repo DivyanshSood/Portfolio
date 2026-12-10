@@ -4,7 +4,7 @@
 // (src/scripts/chrome.js); the DS® logo turns red on the ink bar.
 // Desktop nav + clock from 900px; menu below.
 // The current section is underlined as on Portfolio.dc.html.
-import { CALENDLY_URL, GOOGLE_MAPS_URL, PHONE_TEL, PHONE_DISPLAY } from "../lib/site.mjs";
+import { CALENDLY_URL, GOOGLE_MAPS_URL, PHONE_TEL, PHONE_DISPLAY, WHATSAPP_URL, EMAIL_HREF } from "../lib/site.mjs";
 
 const path = Astro.url.pathname;
 const NAV = [
@@ -29,8 +29,10 @@ const { lang } = Astro.props as { lang?: string };
     </nav>
     <div class="hd-right">
       <span class="hd-clock">IST <span data-clock="full">--:--:--</span></span>
-      <a href={PHONE_TEL} class="hd-call" aria-label={`Call ${PHONE_DISPLAY}`}>Call</a>
-      <a href={CALENDLY_URL} class="hd-cta">Book a call</a>
+      {/* Call first (owner, 2026-12-09): the white button dials; WhatsApp is
+          the outline beside it. Booking lives in the menu and every CTA group. */}
+      <a href={WHATSAPP_URL} class="hd-call" rel="noopener" aria-label="WhatsApp Divyansh">WhatsApp</a>
+      <a href={PHONE_TEL} class="hd-cta" aria-label={`Call ${PHONE_DISPLAY}`}><span class="hd-cta-short">Call now</span><span class="hd-cta-full">Call {PHONE_DISPLAY}</span></a>
       <button type="button" class="hd-burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-menu-btn>
         <span></span><span></span>
       </button>
@@ -47,8 +49,9 @@ const { lang } = Astro.props as { lang?: string };
   </nav>
   <div class="menu-foot">
     <a href={PHONE_TEL}>CALL {PHONE_DISPLAY}</a>
-    <a href="https://wa.me/919816091875">WHATSAPP <span aria-hidden="true">↗</span></a>
-    <a href="mailto:hello@divyanshsood.com">EMAIL <span aria-hidden="true">↗</span></a>
+    <a href={WHATSAPP_URL} rel="noopener">WHATSAPP <span aria-hidden="true">↗</span></a>
+    <a href={EMAIL_HREF}>EMAIL <span aria-hidden="true">↗</span></a>
+    <a href={CALENDLY_URL}>BOOK A 30-MIN MEETING <span aria-hidden="true">↗</span></a>
     <a href="https://github.com/DivyanshSood">GITHUB <span aria-hidden="true">↗</span></a>
     <a href="https://www.linkedin.com/in/divyanshsood/">LINKEDIN <span aria-hidden="true">↗</span></a>
     <a href={GOOGLE_MAPS_URL} rel="noopener">GOOGLE MAPS <span aria-hidden="true">↗</span></a>
@@ -72,8 +75,8 @@ const { lang } = Astro.props as { lang?: string };
   :global(.hd.is-solid) .hd-clock{color:var(--red-on-ink)}
   .hd-cta{background:#fff;color:var(--ink);text-decoration:none;font-weight:800;font-stretch:112%;font-size:13px;letter-spacing:.02em;text-transform:uppercase;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);white-space:nowrap}
   .hd-cta:hover{background:var(--ink);color:#fff}
-  /* Phones only: a one-tap call next to "Book a call". Outline so the white
-     Calendly button stays the primary action. */
+  /* Phones only: WhatsApp next to the call button. Outline so the white
+     call button stays the primary action. */
   .hd-call{display:none;color:#fff;text-decoration:none;font-weight:800;font-stretch:112%;font-size:13px;letter-spacing:.02em;text-transform:uppercase;min-height:44px;align-items:center;padding:0 14px;box-shadow:inset 0 0 0 2px #fff;white-space:nowrap}
   .hd-call:hover{background:#fff;color:var(--ink)}
   .hd-burger{background:none;border:0;width:44px;height:44px;margin-right:-9px;padding:0;display:none;flex-direction:column;justify-content:center;align-items:center;gap:6px;cursor:pointer}
@@ -91,10 +94,16 @@ const { lang } = Astro.props as { lang?: string };
     .hd-call{padding:0 10px;font-size:12px}
     .hd-cta{padding:0 14px;font-size:12px}
   }
-  /* Below 350px there's room for only one: the phone call wins; Calendly is
-     still in every hero and end CTA. */
+  /* "Call +91 …" on wide screens, "Call now" where the bar is tight. */
+  .hd-cta-short{display:none}
+  @media (max-width:1199.98px){
+    .hd-cta-full{display:none}
+    .hd-cta-short{display:inline}
+  }
+  /* Below 350px there's room for only one: the phone call wins; WhatsApp is
+     still in the menu, every CTA group and the sticky call bar. */
   @media (max-width:349.98px){
-    .hd-cta{display:none}
+    .hd-call{display:none}
   }
 
   .menu{position:fixed;inset:0;z-index:200;background:var(--ink);color:#fff;padding:88px 20px 100px;display:flex;flex-direction:column;justify-content:space-between;overflow:auto}

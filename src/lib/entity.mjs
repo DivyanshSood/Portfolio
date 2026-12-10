@@ -28,7 +28,7 @@
    which is a range, not an offer.
    =========================================================================== */
 
-import { FOUNDER_PHOTO, GOOGLE_KG_MID, GOOGLE_MAPS_CID_URL, SAME_AS, SITE, STUDIO_ADDRESS, GBP_NAME, STARTING_PRICES, FOUNDED_YEAR, inr } from "./site.mjs";
+import { FOUNDER_PHOTO, GOOGLE_KG_MID, GOOGLE_MAPS_CID_URL, SAME_AS, SITE, STUDIO_ADDRESS, GBP_NAME, STARTING_PRICES, FOUNDED_YEAR, inr, PHONE_SCHEMA, CONTACT_EMAIL, WHATSAPP_URL, STUDIO_HOURS } from "./site.mjs";
 
 /* ProfessionalService `priceRange`: the lowest starting price in site.mjs, so
    it moves when the prices do. Used by publisherNode() and the homepage node. */
@@ -62,6 +62,33 @@ export const KNOWS_ABOUT = [
   "Large language model integration",
   "Convolutional neural networks",
 ];
+
+/* How to reach the studio, in the call-first order the site uses (owner,
+   2026-12-09). One definition for the homepage node and the #studio node on
+   every other page, so the phone, hours and languages never drift apart —
+   and so they match the Business Profile, which is what local search and AI
+   assistants cross-check. */
+export const STUDIO_CONTACT = {
+  telephone: PHONE_SCHEMA,
+  email: CONTACT_EMAIL,
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      telephone: PHONE_SCHEMA,
+      email: CONTACT_EMAIL,
+      url: WHATSAPP_URL,
+      availableLanguage: ["en", "hi"],
+      areaServed: ["IN", "Worldwide"],
+      hoursAvailable: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: STUDIO_HOURS.opens,
+        closes: STUDIO_HOURS.closes,
+      },
+    },
+  ],
+};
 
 export const JOB_TITLE = "Freelance Web Developer & Designer";
 
@@ -119,6 +146,7 @@ export function publisherNode(SITE) {
     foundingDate: String(FOUNDED_YEAR),
     founder: { "@id": `${SITE}/#person` },
     address: STUDIO_ADDRESS,
+    ...STUDIO_CONTACT,
     priceRange: PRICE_RANGE,
     sameAs: [...SAME_AS, GOOGLE_MAPS_CID_URL],
     // Google Knowledge Graph MID for this business — states which existing

@@ -47,8 +47,8 @@ const companyFaq = (city, why) => ({
    `area` (Himachal towns) is the district the hub page groups them under. */
 export const LOCATIONS = [
   /* ── The four hand-written pages (own .astro files) ────────────────────── */
-  { slug: "kangra", city: "Kangra", region: "hp", area: "Kangra", handmade: true, featured: true, near: ["dharamshala", "palampur", "pathankot", "hamirpur", "una", "chamba"] },
-  { slug: "dharamshala", city: "Dharamshala", region: "hp", area: "Kangra", handmade: true, featured: true, near: ["kangra", "palampur", "chamba", "pathankot", "manali"] },
+  { slug: "kangra", city: "Kangra", region: "hp", area: "Kangra", handmade: true, featured: true, near: ["dharamshala", "palampur", "pathankot", "hamirpur", "una", "chamba", "jawalamukhi", "nurpur"] },
+  { slug: "dharamshala", city: "Dharamshala", region: "hp", area: "Kangra", handmade: true, featured: true, near: ["kangra", "palampur", "chamba", "pathankot", "manali", "nurpur"] },
   { slug: "shimla", city: "Shimla", region: "hp", area: "Shimla", handmade: true, featured: true, near: ["solan", "kullu", "manali", "nahan", "bilaspur", "chandigarh"] },
   { slug: "manali", city: "Manali", region: "hp", area: "Kullu", handmade: true, featured: true, near: ["kullu", "mandi", "shimla", "dharamshala"] },
 
@@ -87,7 +87,7 @@ export const LOCATIONS = [
       companyFaq("Palampur", "For a homestay or a Bir operator that means the decisions get made in one conversation, and the site is live in one to three weeks."),
       { q: "I searched “web developer near me” in Palampur. Are you actually nearby?", a: "Yes. I live and work in Kangra district — Palampur is about an hour away. You can meet me in person, but most Palampur clients never need to: the brief, the drafts and the changes all happen over WhatsApp." },
     ],
-    near: ["kangra", "dharamshala", "mandi", "hamirpur", "kullu"],
+    near: ["kangra", "dharamshala", "mandi", "hamirpur", "kullu", "jawalamukhi"],
   },
   {
     slug: "mandi",
@@ -159,7 +159,7 @@ export const LOCATIONS = [
       companyFaq("Hamirpur", "Schools and institutes get one accountable person from the first call to the handover, and the code and domain are yours at the end."),
       { q: "Is there a website designer near me in Hamirpur?", a: "I'm in Kangra district, an easy drive from Hamirpur. I can visit your school or institute when it helps; most of the build runs on WhatsApp and calls, so distance never slows it down." },
     ],
-    near: ["kangra", "palampur", "mandi", "una", "bilaspur"],
+    near: ["kangra", "palampur", "mandi", "una", "bilaspur", "jawalamukhi"],
   },
   {
     slug: "solan",
@@ -231,7 +231,7 @@ export const LOCATIONS = [
       companyFaq("Una", "For a taxi owner or a plant manager, that means a direct line to the developer and no account manager in between."),
       { q: "Is there a web developer near me in Una?", a: "I'm in Kangra district, a short drive from Una. You can meet me, but you won't need to: the brief, the drafts and the changes all happen over WhatsApp." },
     ],
-    near: ["kangra", "hamirpur", "bilaspur", "jalandhar"],
+    near: ["kangra", "hamirpur", "bilaspur", "jalandhar", "jawalamukhi"],
   },
   {
     slug: "kullu",
@@ -339,7 +339,7 @@ export const LOCATIONS = [
       companyFaq("Chamba", "In a district this size, it means you get a developer who already knows its roads, not an agency's account manager reading about them."),
       { q: "Do you build for Dalhousie businesses as well as Chamba town?", a: "Yes — Dalhousie, Banikhet, Khajjiar, Bharmour, Pangi and the rest of the district, with the same prices and process." },
     ],
-    near: ["dharamshala", "pathankot", "kangra", "amritsar"],
+    near: ["dharamshala", "pathankot", "kangra", "amritsar", "nurpur"],
   },
   {
     slug: "nahan",
@@ -414,6 +414,77 @@ export const LOCATIONS = [
     near: ["solan", "nahan", "chandigarh", "ludhiana"],
   },
 
+  {
+    slug: "jawalamukhi",
+    city: "Jawalamukhi",
+    region: "hp",
+    area: "Kangra",
+    district: "Kangra district",
+    tier: "local",
+    title: "Web Developer in Jawalamukhi & Dehra — Temple Town Websites",
+    description:
+      "Web developer in Jawalamukhi, Dehra and Pragpur — websites for pilgrim hotels, Devi Darshan taxis, heritage stays and Pong Dam birding. Call for a fixed quote.",
+    keywords:
+      "web developer Jawalamukhi, website designer Jawalamukhi, web developer Dehra, website Dehra Gopipur, hotel website Jawalamukhi, Devi Darshan taxi website, Pragpur heritage homestay website",
+    ogDescription: "Pilgrim hotels, Devi Darshan taxis, Pragpur heritage stays and Pong Dam guides — websites built from Kangra, under an hour away.",
+    kicker: "Himachal Pradesh · Kangra district · Jawalamukhi · Dehra",
+    lead: `Jawalamukhi's year is set by the Jwala Ji temple: the Navratri weeks when rooms fill up fast, and the long months between when a pilgrim family decides on a phone, from Punjab or Delhi, which hotel to ring and which taxi to trust for the Devi Darshan circuit. Down the road, Dehra, Pragpur's heritage lanes and the Pong Dam wetland pull a different visitor entirely. I work from Kangra, under an hour away, and build the websites that make your business the one they call.`,
+    offersHead: "Built for a temple town and its neighbours",
+    offers: [
+      { t: "Hotels, guest houses & sarais for pilgrims", d: "Room types with real photos and honest distances to the temple, a call button that works on the first tap, and pages for what pilgrims actually search: “hotel near Jwala Ji temple”, parking, lifts for elderly parents, Navratri dates. More on <a href=\"/services/hotel-website-development/\">hotel websites</a>." },
+      { t: "Devi Darshan taxi & yatra operators", d: "The Jwala Ji–Chintpurni–Kangra Devi–Chamunda–Baglamukhi circuit laid out as routes with confirmed fares, so the family that calls has already chosen you. I built the circuit pages for a Kangra operator — see the proof below. More on <a href=\"/services/taxi-website-development/\">taxi websites</a>." },
+      { t: "Pragpur heritage stays & Pong Dam guides", d: "Story-led sites for heritage homes and village walks, and season pages for winter birding on the Maharana Pratap Sagar wetland — the searches that come months before the trip." },
+      { t: "Prasad shops, schools & clinics in Dehra", d: "Phone-first sites for the businesses the towns run on, built to show up for “near me” searches and to match your Google Business Profile word for word." },
+    ],
+    proof: ["baglamukhi-travels", "shiva-tour-and-travel", "yash-rock-hotel"],
+    proofNote: `Nothing here is a Jawalamukhi client yet — these are the closest fits: a Kangra operator whose six-temple Devi Darshan pages compete with commission agents, a Gaggal taxi and temple-yatra operator that ChatGPT names, and a Kangra hotel that takes every booking on a call or WhatsApp.`,
+    coverage: "Jawalamukhi town, Dehra (Dehra Gopipur), Pragpur, Garli, Nagrota Surian, Haripur–Guler, Khundian, Rakkar and the villages around the Pong Dam lake.",
+    howWeWork: "Jawalamukhi and Dehra are close enough to meet when it helps — at your hotel, your stand or over chai in the bazaar. Most of the work runs on calls and WhatsApp, and you see every draft on a live link on your own phone.",
+    faqs: [
+      { q: "What does a website cost for a hotel or taxi business in Jawalamukhi?", a: `A hotel or guest-house site starts at ${inr(P.hotel)}, a taxi or yatra site at ${inr(P.travel)}, and a shop, school or clinic site at ${inr(P.basic)}. The final price is fixed and in writing after one call — and if a Google Business Profile alone will do for now, I'll say so.` },
+      { q: "Can a website get my hotel more Navratri bookings?", a: "It can make sure that when pilgrims search for a room near the temple, they find your rooms, your photos and your number — and can call you directly instead of an agent who takes a cut. What it can't do is add rooms. The real gain is the bookings in the other ten months, from families who plan ahead." },
+      { q: "Do you build websites for Devi Darshan taxi operators?", a: "Yes. The structure is worked out: one page per temple and per route, fares you have confirmed, and a call or WhatsApp button on each. Baglamukhi Travels in Kangra runs on exactly this: 41,829 Google impressions in the 28 days to 3 November 2026." },
+      companyFaq("Jawalamukhi", "For a temple-town hotel or a yatra taxi that means one call decides the site, and it is live in one to two weeks."),
+      { q: "I searched “web developer near me” in Dehra. Are you close by?", a: "Yes. I live and work in Kangra district — Jawalamukhi and Dehra are under an hour's drive. We can meet in person, though most local clients do everything over the phone." },
+    ],
+    near: ["kangra", "palampur", "hamirpur", "una"],
+  },
+  {
+    slug: "nurpur",
+    city: "Nurpur",
+    region: "hp",
+    area: "Kangra",
+    district: "Kangra district",
+    tier: "local",
+    title: "Web Developer in Nurpur — Jassur, Indora & Fatehpur",
+    description:
+      "Web developer in Nurpur, Jassur and Indora — websites for schools, highway hotels, station taxis, clinics and shops. Fixed written quote, live in 1–2 weeks.",
+    keywords:
+      "web developer Nurpur, website designer Nurpur, web developer Jassur, website development Indora, school website Nurpur, taxi website Pathankot station, hotel website Nurpur",
+    ogDescription: "Schools, highway hotels, station taxis and the shops of Jassur — websites for the gateway to Kangra, built from Kangra.",
+    kicker: "Himachal Pradesh · Kangra district · Nurpur · Jassur",
+    lead: `Nurpur is the first stop in Himachal for anyone coming up from Pathankot — the fort and the Brij Raj Swami temple above the town, the Jassur crossing below it where the Dalhousie, Dharamshala and Pathankot roads meet. Its businesses serve two kinds of customer: families who live here and choose a school, a clinic or a shop, and travellers passing through who need a room or a taxi tonight. Both search on a phone. I build from Kangra, the same district, and make the websites that get you that call.`,
+    offersHead: "Built for the gateway to Kangra",
+    offers: [
+      { t: "Schools & coaching", d: "Admissions, fees, transport routes and results on pages parents can find, with a call button to the office and the facts CBSE asks schools to publish. More on <a href=\"/services/school-website-development/\">school websites</a>." },
+      { t: "Station & airport taxis", d: "Pathankot station, Chakki Bank and Gaggal airport runs into Kangra, Dalhousie and Dharamshala, each a page with a confirmed fare and a call button — the searches people make while their train is still moving. More on <a href=\"/services/taxi-website-development/\">taxi websites</a>." },
+      { t: "Highway hotels, dhabas & wedding venues", d: "Rooms, halls and menus for the NH traffic between Pathankot and Kangra, with photos, directions that open in Google Maps and a number that rings at the front desk." },
+      { t: "Clinics, shops & services in Jassur and Indora", d: "Phone-first sites for the businesses the area runs on, matched to your Google Business Profile so “near me” searches find the same name, number and hours." },
+    ],
+    proof: ["pinnacle-world-school", "shiva-tour-and-travel", "kangra-valley-travels"],
+    proofNote: `Nothing here is a Nurpur client yet — these are the closest fits from the same district: a CBSE school website in Baroh where every fact traces to the affiliation record, a Gaggal taxi and temple-yatra operator, and a Kangra owner-driver whose site grew to 158 pages of real routes.`,
+    coverage: "Nurpur town, Jassur, Indora, Fatehpur, Jawali, Raja Ka Talab, Gangath, Damtal, Rehan and Kandwal.",
+    howWeWork: "Nurpur is a short drive from Kangra, so we can meet when that helps. Most of the work happens on calls and WhatsApp, with every draft on a live link you can check on your phone.",
+    faqs: [
+      { q: "What does a website cost for a school or business in Nurpur?", a: `A shop or service business site starts at ${inr(P.basic)}, a taxi or travel site at ${inr(P.travel)}, a hotel site at ${inr(P.hotel)}, and a school website with an admin panel at ${inr(P.school)}. You get a fixed quote in writing after one call — no hourly billing.` },
+      { q: "Can my taxi business get bookings from Pathankot station travellers?", a: "Yes — that search happens on a phone, often on the train, and the operator with a clear fare and a working call button usually gets it. One page per route, with fares you have confirmed, is the structure that works for Kangra operators I've built for." },
+      { q: "Do you build school websites in Nurpur and Indora?", a: "Yes. A school site that parents use needs admissions, fees, transport and contact up front, plus the mandatory disclosure CBSE asks for. I built one for a CBSE school in Baroh, Kangra, where every published fact traces back to the affiliation record." },
+      companyFaq("Nurpur", "For a Nurpur school or taxi operator that means the person you call is the person who builds and maintains the site."),
+      { q: "Are you near Nurpur?", a: "Yes. I live and work in Kangra district, a short drive from Nurpur. We can meet in person, though most clients never need to — calls, WhatsApp and live preview links cover it." },
+    ],
+    near: ["kangra", "pathankot", "dharamshala", "chamba"],
+  },
+
   /* ── Punjab & Chandigarh — remote work, said plainly ───────────────────── */
   {
     slug: "pathankot",
@@ -448,7 +519,7 @@ export const LOCATIONS = [
       companyFaq("Pathankot", "You get the developer directly, a fixed quote, and a site that's live in one to three weeks."),
       { q: "Is there a web developer near me in Pathankot?", a: "I'm across the border in Kangra district. Meeting in person is easy to arrange, though most Pathankot clients do everything over WhatsApp." },
     ],
-    near: ["kangra", "dharamshala", "chamba", "amritsar", "jalandhar", "ludhiana"],
+    near: ["kangra", "dharamshala", "chamba", "amritsar", "jalandhar", "ludhiana", "nurpur"],
   },
   {
     slug: "chandigarh",

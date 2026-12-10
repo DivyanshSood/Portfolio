@@ -1,0 +1,101 @@
+---
+import Post from "../../layouts/Post.astro";
+import { SITE, DEFAULT_OG, iso, POSTS, authorNode, publisherNode, websiteNode, topicsForTags } from "../../lib/blog.mjs";
+import { STARTING_PRICES as P, inr } from "../../lib/site.mjs";
+
+const slug = "call-first-website-small-business";
+const idx = POSTS.findIndex((p) => p.slug === slug);
+const post = POSTS[idx];
+
+const canonical = `${SITE}/blog/${slug}/`;
+const ogImage = post.coverImage ? `${SITE}${post.coverImage}` : DEFAULT_OG;
+const primaryTag = post.tags[0] || "Notes";
+const readMins = post.readMins;
+
+const faqs = [
+  { q: "Should a small business website have a contact form or a phone number?", a: "Both, with the phone number first. Most local customers want an answer now, so a tap-to-call button on every page converts more of them; a form is still useful for quotes with details, admissions documents and after-hours enquiries." },
+  { q: "How do I track phone calls from my website?", a: "Make every phone number a tap-to-call link and count each tap as an event in your analytics, for example a GA4 event marked as a lead. That shows which pages bring calls, even though the call itself happens off the site." },
+  { q: "Is WhatsApp better than a phone call for business enquiries?", a: "Offer both, side by side. Some customers can't talk at that moment and will send a message instead; others want to hear a person. The order matters less than having both one tap away." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${canonical}#post`,
+      headline: post.title,
+      description: post.description,
+      datePublished: iso(post.pubDate),
+      dateModified: iso(post.updatedDate || post.pubDate),
+      author: authorNode(SITE),
+      publisher: publisherNode(SITE),
+      isPartOf: websiteNode(SITE),
+      mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      image: ogImage,
+      articleSection: primaryTag,
+      keywords: post.tags.join(", "),
+      about: topicsForTags(post.tags),
+      wordCount: post.wordCount,
+      timeRequired: `PT${readMins}M`,
+      speakable: { "@type": "SpeakableSpecification", cssSelector: [".post-title", ".post-lead"] },
+      inLanguage: "en",
+      url: canonical,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/blog/` },
+        { "@type": "ListItem", position: 3, name: post.title, item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Post post={post} jsonld={jsonld} faqs={faqs}>
+<p>Put a contact form on an Indian small-business website and watch what happens: a few people fill it in, and a lot more ring the number in the footer, if they can find it. A taxi customer at the airport, a parent asking about admissions, a family booking a room for Navratri — they don't want to wait for a reply. They want to ask a question and hear an answer.</p>
+<p>That isn't a problem to fix. It's how your customers buy, and the website should be built for it. I've just rebuilt my own site that way, so here is what a call-first website looks like, and where forms still earn their place.</p>
+
+<h2 id="why-call">Why customers call instead of filling forms</h2>
+<ul>
+<li><strong>A form is a wait.</strong> The customer types, presses send, and doesn't know when, or whether, anyone will answer. A call settles it in two minutes.</li>
+<li><strong>A call builds trust.</strong> Hearing a real person answer tells a customer the business exists, is open and cares. For a hotel, a school or a taxi, that matters more than any design.</li>
+<li><strong>The question is usually small.</strong> “Is the room free on Saturday?” “What's the fare to the airport?” Nobody wants to write a paragraph for that.</li>
+<li><strong>They're on a phone already.</strong> Most local searches happen on a phone, and the phone is a phone. One tap and it's ringing.</li>
+</ul>
+
+<h2 id="what-it-looks-like">What a call-first website has</h2>
+<ol>
+<li><strong>The number on every page, as a tap-to-call link.</strong> In the header, in the first screen, and at the end of every page. Written out in full so it can also be read and saved.</li>
+<li><strong>A call button that comes first.</strong> The biggest button on the page dials. WhatsApp sits right beside it for people who can't talk at that moment.</li>
+<li><strong>A bar that follows on phones.</strong> As the visitor scrolls, a slim Call and WhatsApp bar stays at the bottom of the screen, so the number is never more than a thumb away.</li>
+<li><strong>Your hours next to the button.</strong> “Open now” or “calls from 6 AM” stops the missed calls you can't answer and the ones the customer gives up on.</li>
+<li><strong>Email and booking, still there, after the call.</strong> Some people do prefer to write, and some calls need a scheduled time. Offer both, below the call button, not instead of it.</li>
+<li><strong>Taps counted as leads.</strong> A phone call leaves no trace in website analytics unless you set it up. Count every tap on the call, WhatsApp and email buttons, so you know which pages actually bring customers.</li>
+<li><strong>The same number everywhere.</strong> Site, Google Business Profile, Justdial and the sign outside should all show one number. When they differ, Google trusts all of them less.</li>
+</ol>
+
+<h2 id="examples">What this looks like on real sites</h2>
+<p><a href="/projects/yash-rock-hotel/">Yash Rock Hotel</a> in Kangra has no booking engine and no forms at all: every action on the site is a call or a WhatsApp message, because the owner confirms each booking personally. <a href="/projects/nandini/">Nandini Travels</a>, a taxi operator, was losing every lead to its own Google Maps listing until the rebuilt site gave customers a direct way in: one-tap WhatsApp on every page, with a short booking form for the details a trip needs. And this site now leads with my phone number on every page, with WhatsApp beside it, then email, then a booked meeting.</p>
+
+<h2 id="when-forms">When a form is still the right answer</h2>
+<p>Call-first doesn't mean call-only. Keep a form where the customer has to send something a call can't carry:</p>
+<ul>
+<li><strong>A manufacturer's request for quote,</strong> with specifications, quantities and drawings.</li>
+<li><strong>School admissions,</strong> where documents and details have to arrive in one place.</li>
+<li><strong>After hours,</strong> so the person browsing at midnight can leave a brief instead of leaving.</li>
+</ul>
+<p>Even then, the phone number belongs next to the form, for everyone who would rather ask first.</p>
+
+<h2 id="answer">The part no website can do for you</h2>
+<p>Answer the phone. A call-first website sends you more calls, and a missed one is a customer who rings the next business on the list. If you can't pick up, call back within the hour, or put your WhatsApp beside the number so the message waits for you. That habit is worth more than any button.</p>
+
+<p><em>I'm Divyansh Sood, a web developer in Kangra, Himachal Pradesh. If your site gets visits but not calls, the <a href="/website-audit/">free website audit</a> will show where the number gets lost, or call me and we'll look at it together.</em></p>
+</Post>

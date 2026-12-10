@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -93,8 +94,7 @@ const jsonld = JSON.stringify({
       kicker="Services · Landing pages · CRO · 2026"
       lead={`High-converting landing page design for launches, ads and offers. Your traffic isn't the problem — the page is. I write, design and code landing pages as one continuous argument: clear offer, proof next to every claim, a single action, and load speed that respects the visitor.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a page call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/website-audit/">Get a free conversion audit</a>
+      <ContactCtas extra={{ href: "/website-audit/", label: "Get a free conversion audit" }} />
       <Fragment slot="notes"><span>Copy + design + code, one person</span><span>Live in about a week</span></Fragment>
     </PageHero>
 
@@ -138,7 +138,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Launching something?"
       text={`Send the offer and where the traffic comes from. I'll tell you what the page needs to say — and quote the build in writing within 48 hours.`}
-      primary={{ href: CALENDLY_URL, label: "Book a page call →" }}
       secondary={{ href: "/services/", label: "All services →" }}
     />
   </main>

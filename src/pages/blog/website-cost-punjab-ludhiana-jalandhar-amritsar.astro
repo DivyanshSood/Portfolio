@@ -1,0 +1,105 @@
+---
+import Post from "../../layouts/Post.astro";
+import { SITE, DEFAULT_OG, iso, POSTS, authorNode, publisherNode, websiteNode, topicsForTags } from "../../lib/blog.mjs";
+import { STARTING_PRICES as P, inr } from "../../lib/site.mjs";
+
+const slug = "website-cost-punjab-ludhiana-jalandhar-amritsar";
+const idx = POSTS.findIndex((p) => p.slug === slug);
+const post = POSTS[idx];
+
+const canonical = `${SITE}/blog/${slug}/`;
+const ogImage = post.coverImage ? `${SITE}${post.coverImage}` : DEFAULT_OG;
+const primaryTag = post.tags[0] || "Notes";
+const readMins = post.readMins;
+
+const faqs = [
+  { q: "How much does a website cost in Ludhiana?", a: `From ${inr(P.basic)} for a business website, ${inr(P.hotel)} for a hotel or travel site, and ${inr(P.store)} for an online store or a school site with an admin panel. A manufacturer's catalogue starts at the business-website price and grows with the number of products. You get one fixed price in writing after a call.` },
+  { q: "Can a developer in Himachal build a website for a Punjab business?", a: "Yes. Projects run on calls, WhatsApp and a live preview link you check on your own phone, so location matters less than who writes the code. A meeting in person can be planned if your project needs one." },
+  { q: "What are the yearly costs of a website after it's built?", a: "Your domain and your hosting, both in your name. There is no monthly platform fee and no commission on bookings, and nothing is owed to the developer unless you want ongoing work." },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${canonical}#post`,
+      headline: post.title,
+      description: post.description,
+      datePublished: iso(post.pubDate),
+      dateModified: iso(post.updatedDate || post.pubDate),
+      author: authorNode(SITE),
+      publisher: publisherNode(SITE),
+      isPartOf: websiteNode(SITE),
+      mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      image: ogImage,
+      articleSection: primaryTag,
+      keywords: post.tags.join(", "),
+      about: topicsForTags(post.tags),
+      wordCount: post.wordCount,
+      timeRequired: `PT${readMins}M`,
+      speakable: { "@type": "SpeakableSpecification", cssSelector: [".post-title", ".post-lead"] },
+      inLanguage: "en",
+      url: canonical,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/blog/` },
+        { "@type": "ListItem", position: 3, name: post.title, item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Post post={post} jsonld={jsonld} faqs={faqs}>
+<p>Ask around Ludhiana, Jalandhar or Amritsar what a website costs and the answers run from a few thousand rupees to several lakhs. Both ends exist, and neither tells you what you'll actually get.</p>
+<p>Here are my prices for Punjab businesses, stated plainly. They are the same as in Himachal, because the work is the same: I build every site myself, from Kangra, a few hours up the road. What changes from city to city is what the site has to do, so most of this post is about that.</p>
+
+<h2 id="prices">What does a website cost in Punjab, by type of business?</h2>
+<table>
+<thead><tr><th>Website</th><th>Starts at</th><th>Typical Punjab use</th></tr></thead>
+<tbody>
+<tr><td>Business website</td><td>{inr(P.basic)}</td><td>A shop, clinic, consultant or service business in Ludhiana, Jalandhar or Phagwara</td></tr>
+<tr><td>Hotel or guest house</td><td>{inr(P.hotel)}</td><td>A hotel near Harmandir Sahib taking direct calls instead of OTA bookings</td></tr>
+<tr><td>Travel or taxi operator</td><td>{inr(P.travel)}</td><td>Amritsar airport, Wagah border and hill-station runs, a page per route</td></tr>
+<tr><td>School with admin panel</td><td>{inr(P.school)}</td><td>A school or coaching institute that publishes notices and takes admissions online</td></tr>
+<tr><td>Online store</td><td>{inr(P.store)}</td><td>A hosiery, phulkari or sports-goods brand selling direct with Razorpay or Stripe</td></tr>
+</tbody>
+</table>
+<p>These are starting prices. After one call you get a single fixed number in writing, and it doesn't move once work starts. A manufacturer's catalogue starts at the business-website price and grows with the number of products and whether you want to edit them yourself. The full breakdown of what's included and what moves a quote is in <a href="/blog/website-cost-himachal-pradesh/">the Himachal pricing guide</a>; it applies here word for word.</p>
+
+<h2 id="what-punjab-needs">What a Punjab business website has to do</h2>
+<p>The price follows the job, and the job is different in each city.</p>
+<ul>
+<li><strong>Ludhiana manufacturers</strong> sell to buyers who meet them on the website first. The pages that matter are products with specifications, capacity, certifications and a request-for-quote that reaches the sales desk, not a homepage slideshow. <a href="/web-developer-ludhiana/">More on Ludhiana</a>.</li>
+<li><strong>Jalandhar exporters</strong> of sports goods and leather need an English-first catalogue for overseas buyers, with the facts those buyers check: minimum order, lead time, materials. <a href="/web-developer-jalandhar/">More on Jalandhar</a>.</li>
+<li><strong>Amritsar hotels and taxis</strong> live on visitors who book on a phone, where aggregators take a cut of almost everything. A direct site earns its cost back on the guests who already know your name. <a href="/web-developer-amritsar/">More on Amritsar</a>.</li>
+<li><strong>Consultants, clinics and institutes</strong> across the Doaba are judged on trust. The site should say clearly what you do, show real results only, and put a phone number where a worried parent or patient can tap it.</li>
+</ul>
+
+<h2 id="remote">Does it matter that I'm not in your city?</h2>
+<p>Less than you'd think, and I'd rather say so plainly than pretend to have a Ludhiana office. A project runs like this:</p>
+<ol>
+<li><strong>A call.</strong> You tell me what you sell and who buys it. I tell you whether a website will help, and what it costs.</li>
+<li><strong>A live link.</strong> The site is built on a preview address you open on your own phone. You see the design by day 5; if you don't like it, the advance comes back in full.</li>
+<li><strong>Changes on WhatsApp.</strong> Screenshots and voice notes work fine. Most Punjab clients never need a meeting, and if yours does, we plan one.</li>
+<li><strong>Handover.</strong> The domain, hosting and code are in your name. Payment is 50% to start and 50% on delivery.</li>
+</ol>
+<p>What you get in exchange for the drive is the thing an agency can't sell you: the person on the call is the person writing the code.</p>
+
+<h2 id="yearly">What you'll pay every year after launch</h2>
+<p>Your domain and your hosting, both in your name, and nothing to me unless you want ongoing work. There's no monthly platform fee and no commission on bookings. To add up the yearly running cost for your own case, use the free <a href="/tools/website-running-cost-calculator/">website running-cost calculator</a>.</p>
+
+<h2 id="exact-number">How to get an exact number</h2>
+<p>The quickest way is to call. Tell me four things: what your business does, the pages you want, what you'd edit yourself, and whether you take payments or bookings online. You'll have a fixed price in writing after that one call. If you'd rather not talk, WhatsApp or email works too; and if you already have a site, the <a href="/website-audit/">free website audit</a> will tell you whether it needs replacing at all.</p>
+
+<p><em>I'm Divyansh Sood, a web developer in Kangra, Himachal Pradesh, building websites for businesses across Himachal and Punjab. Before you pick anyone, this checklist helps: <a href="/blog/how-to-choose-web-developer-himachal/">how to choose a web developer</a>.</em></p>
+</Post>

@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -95,8 +96,7 @@ const jsonld = JSON.stringify({
       kicker="Services · Web apps · MVPs · 2026"
       lead={`Web app development services for founders who need working software, not a six-month roadmap. MVPs, customer portals, admin dashboards and AI-powered products — designed and coded by one person, full-stack, with a staging link in your inbox every Friday.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book a product call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/projects/modernkbs/">See a school portal build</a>
+      <ContactCtas extra={{ href: "/projects/modernkbs/", label: "See a school portal build" }} />
       <Fragment slot="notes"><span>Fixed written quotes · you own the code</span><span>React · Next.js · Astro · Node</span></Fragment>
     </PageHero>
 
@@ -139,7 +139,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Have a product in your head?"
       text={`Describe it in three sentences. I'll tell you what the two-week version looks like — and what it costs, in writing, within 48 hours.`}
-      primary={{ href: CALENDLY_URL, label: "Book a product call →" }}
       secondary={{ href: "/services/", label: "All services →" }}
     />
   </main>

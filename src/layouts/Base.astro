@@ -3,7 +3,7 @@
 // Base.astro — the site shell for every page.
 //
 // Chrome is the Home design's, used on every page: fixed header (DS®, six
-// links, red IST clock, white "Book a call"; ink full-screen menu under
+// links, red IST clock, white "Call now"; ink full-screen menu under
 // 900px) and the big ink footer. Everything visual is specified by the
 // locked brandbook (src/styles/brand.css); the <head> keeps every SEO / AEO /
 // GEO tag, the JSON-LD graph and analytics exactly as they were.
@@ -13,6 +13,7 @@ import BaseScripts from "../components/BaseScripts.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import ChatWidget from "../components/ChatWidget.astro";
+import StickyCall from "../components/StickyCall.astro";
 import { SOCIAL_PROFILES } from "../lib/site.mjs";
 import { completeGraph, breadcrumbTrail } from "../lib/entity.mjs";
 // Per-page share cards (path → { image, alt }), written by scripts/gen-og-pages.mjs.
@@ -291,6 +292,7 @@ Astro.locals.crumbs = breadcrumbTrail(jsonld).map((c: { name: string; url: strin
       <slot />
       <SiteFooter lang={chromeLang} />
     </div>
+    <StickyCall lang={lang} />
     <ChatWidget lang={chromeLang} />
     <BaseScripts />
     <script>

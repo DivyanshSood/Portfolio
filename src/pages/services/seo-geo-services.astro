@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../../components/brand/ContactCtas.astro";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/brand/PageHero.astro";
 import Section from "../../components/brand/Section.astro";
@@ -101,8 +102,7 @@ const jsonld = JSON.stringify({
       kicker="Services · SEO · GEO · AEO · 2026"
       lead={`Your customers search Google, and more of them now just ask ChatGPT. ${S.short} That came from ordinary, careful work: indexed in Bing and Google, a page for every question customers ask, a Business Profile whose facts match the site, and structured data that states them. I do all of it, directly in your website, as a developer, not as a slide deck.`}
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book an SEO/GEO call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/website-audit/">Get a free audit first</a>
+      <ContactCtas extra={{ href: "/website-audit/", label: "Get a free audit first" }} />
       <Fragment slot="notes"><span>Google + Bing + ChatGPT</span><span>Implemented in code, not reports</span></Fragment>
     </PageHero>
 
@@ -154,7 +154,6 @@ const jsonld = JSON.stringify({
       title="Does ChatGPT know your business?"
       text={`Ask ChatGPT about your category. If a competitor comes up and you don't, send me your URL — the free audit will show you why.`}
       primary={{ href: "/website-audit/", label: "Get the free audit →" }}
-      secondary={{ href: CALENDLY_URL, label: "Book a call →" }}
     />
   </main>
 </Base>

@@ -4,7 +4,7 @@ import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
 import Rows from "../components/brand/Rows.astro";
 import EndCta from "../components/brand/EndCta.astro";
-import { SITE, CALENDLY_URL, GOOGLE_REVIEWS_URL } from "../lib/site.mjs";
+import { SITE, CALENDLY_URL, GOOGLE_REVIEWS_URL, PHONE_TEL } from "../lib/site.mjs";
 import SpecList from "../components/brand/SpecList.astro";
 
 const canonical = `${SITE}/privacy/`;
@@ -124,7 +124,7 @@ const retention = [
       lead="The short version: Google Analytics counts page views, a Google Ads tag counts enquiries that came from ads, the contact forms send your message to my inbox, and I never sell anything to anyone. No ads are shown on the page. If you want the full policy, the section-by-section breakdown is below — what loads, what it stores, and how to switch it off from your browser."
     >
       <a class="btn btn--red" href="#privacy-detail">Read the detail <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href={CALENDLY_URL}>Get in touch instead</a>
+      <a class="btn btn--ink" href={PHONE_TEL}>Call me instead</a>
     </PageHero>
 
     <Section n={1} term="Telemetry" note="TL;DR" title="In 30 seconds">

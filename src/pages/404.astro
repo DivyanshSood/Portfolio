@@ -1,4 +1,5 @@
 ---
+import { PHONE_TEL, PHONE_DISPLAY, WHATSAPP_URL } from "../lib/site.mjs";
 // 404 — the brandbook hero on its own: "Off track" in the red chevron, the
 // way back below it. noindex; no canonical (verify-seo.mjs skips /404.html).
 import Base from "../layouts/Base.astro";
@@ -15,7 +16,8 @@ import PageHero from "../components/brand/PageHero.astro";
       lead="The link's broken or the page moved. Get back to something that works — or message me and I'll point you the right way."
     >
       <a class="btn btn--red" href="/">Back home <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="https://wa.me/919816091875">WhatsApp me <span aria-hidden="true">↗</span></a>
+      <a class="btn btn--ink" href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+          <a class="btn btn--ink" href={WHATSAPP_URL}>WhatsApp me <span aria-hidden="true">↗</span></a>
     </PageHero>
     <section class="nf">
       <div class="wrap">

@@ -1,7 +1,7 @@
 ---
 // Footer — Home.dc.html, on every page. The "lap finished" stopwatch banner
 // from the design canvas is left out: the brandbook bans stopwatch readouts.
-import { GOOGLE_MAPS_URL, GOOGLE_REVIEWS_URL, PHONE_TEL, PHONE_DISPLAY, STUDIO_HOURS, FOUNDED_YEAR } from "../lib/site.mjs";
+import { GOOGLE_MAPS_URL, GOOGLE_REVIEWS_URL, PHONE_TEL, PHONE_DISPLAY, STUDIO_HOURS, FOUNDED_YEAR, WHATSAPP_URL, EMAIL_HREF, CONTACT_EMAIL } from "../lib/site.mjs";
 // One link to the hub, not a list of towns: 11 sitewide town links split the
 // town pages into a footer "A team" and an unlinked "B team" (16 Nov 2026
 // audit). The hub lists every town by district; towns link each other.
@@ -15,7 +15,7 @@ const { lang } = Astro.props as { lang?: string };
     <div class="ft-grid">
       <div>
         <p class="ft-about">Independent web designer &amp; developer. Custom-coded, conversion-focused, worldwide.</p>
-        <p class="ft-where"><a href={GOOGLE_MAPS_URL} rel="noopener">KANGRA, HIMACHAL PRADESH, IN <span aria-hidden="true">↗</span></a><a href={PHONE_TEL}>CALL {PHONE_DISPLAY}</a>OPEN DAILY {STUDIO_HOURS.label.toUpperCase()}<br />WORKING WORLDWIDE · EST. {FOUNDED_YEAR}</p>
+        <p class="ft-where"><a href={GOOGLE_MAPS_URL} rel="noopener">KANGRA, HIMACHAL PRADESH, IN <span aria-hidden="true">↗</span></a><a href={PHONE_TEL}>CALL {PHONE_DISPLAY}</a><a href={WHATSAPP_URL} rel="noopener">WHATSAPP <span aria-hidden="true">↗</span></a><a href={EMAIL_HREF}>{CONTACT_EMAIL.toUpperCase()}</a>OPEN DAILY {STUDIO_HOURS.label.toUpperCase()}<br />WORKING WORLDWIDE · EST. {FOUNDED_YEAR}</p>
       </div>
       <nav aria-label="Sitemap" class="ft-col">
         <span>SITEMAP</span>
@@ -41,6 +41,7 @@ const { lang } = Astro.props as { lang?: string };
         <a href="/services/school-website-development/">School websites</a>
         <a href="/services/cbse-school-website-development/">CBSE school websites</a>
         <a href="/services/landing-page-design/">Landing page design</a>
+        <a href="/services/website-redesign/">Website redesign</a>
         <a href="/services/web-app-development/">Web app development</a>
         <a href="/services/ai-development/">AI development</a>
         <a href="/services/seo-geo-services/">SEO &amp; AI search</a>
@@ -58,7 +59,6 @@ const { lang } = Astro.props as { lang?: string };
         <a href="https://www.linkedin.com/in/divyanshsood/" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="https://www.upwork.com/freelancers/~016c567f0fc1a21f68" rel="me noopener">Upwork <span aria-hidden="true">↗</span></a>
         <a href="https://www.fiverr.com/divyansh_sood" rel="me noopener">Fiverr <span aria-hidden="true">↗</span></a>
-        <a href="https://wa.me/919816091875">WhatsApp <span aria-hidden="true">↗</span></a>
         <a href={GOOGLE_MAPS_URL} rel="noopener">Google Maps <span aria-hidden="true">↗</span></a>
         <a href={GOOGLE_REVIEWS_URL} rel="noopener">Google reviews <span aria-hidden="true">↗</span></a>
       </nav>

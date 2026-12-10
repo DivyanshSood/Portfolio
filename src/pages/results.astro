@@ -1,4 +1,5 @@
 ---
+import ContactCtas from "../components/brand/ContactCtas.astro";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
@@ -97,8 +98,7 @@ const jsonld = JSON.stringify({
       kicker={`Results · Real numbers, real projects · ${FOUNDED_YEAR}—2026`}
       lead="Anyone can promise a pretty website. Here's what mine actually did — bookings won back from aggregators, old sites rebuilt without losing a URL, storefronts that outgrew the builders they replaced. Every figure links to its case study."
     >
-      <a class="btn btn--red" href={CALENDLY_URL}>Book an intro call <span aria-hidden="true">→</span></a>
-      <a class="btn btn--ink" href="/portfolio/">See all work</a>
+      <ContactCtas extra={{ href: "/portfolio/", label: "See all work" }} />
     </PageHero>
 
     <Section n={1} term="Telemetry" note={`Since ${FOUNDED_YEAR}`} title="The studio at a glance">
@@ -162,7 +162,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Want results like these?"
       text="Send me what you're building. If I'd win on it, I'll tell you which page I'd build first and what I'd cut. If I wouldn't, I'll tell you that too."
-      primary={{ href: CALENDLY_URL, label: "Book an intro call →" }}
       secondary={{ href: "/website-audit/", label: "Get a free audit →" }}
     />
   </main>

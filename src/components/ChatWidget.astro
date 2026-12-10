@@ -1,4 +1,5 @@
 ---
+import { PHONE_TEL, PHONE_DISPLAY, WHATSAPP_URL } from "../lib/contact-links.mjs";
 // Chat assistant — a launcher pinned bottom-right and a panel that answers
 // from public/llms.txt via /api/chat (Google Gemini). Every page, via Base.
 //
@@ -53,7 +54,7 @@ const { lang } = Astro.props as { lang?: string };
     </form>
     <p class="cw-note">
       Answers come from an AI (Google Gemini) and can be wrong. Don't share personal details. Prefer a human?
-      <a href="https://wa.me/919816091875">WhatsApp Divyansh <span aria-hidden="true">↗</span></a>
+      <a href={PHONE_TEL}>Call {PHONE_DISPLAY}</a> or <a href={WHATSAPP_URL}>WhatsApp Divyansh <span aria-hidden="true">↗</span></a>
     </p>
   </div>
 </div>
@@ -64,12 +65,13 @@ const { lang } = Astro.props as { lang?: string };
 
   const KEY = "ds-chat";
   const WHATSAPP = "https://wa.me/919816091875";
+  const PHONE = "+91 98160 91875";
   const FALLBACK: Record<string, string> = {
-    busy: `I'm getting a lot of questions right now. Please message Divyansh directly on WhatsApp: ${WHATSAPP}`,
-    rate_limited: `You've sent a lot of messages in a short time. Give it a minute, or message Divyansh directly on WhatsApp: ${WHATSAPP}`,
-    turn_limit: `This chat has reached its limit. For anything more, Divyansh is quickest on WhatsApp: ${WHATSAPP} — or tap ↺ to start a new chat.`,
-    not_configured: `The assistant is offline at the moment. Divyansh replies on WhatsApp ${STUDIO_HOURS.labelLong}: ${WHATSAPP}`,
-    default: `Sorry, I couldn't answer that just now. Please try again, or message Divyansh on WhatsApp: ${WHATSAPP}`,
+    busy: `I'm getting a lot of questions right now. Please call Divyansh on ${PHONE} or WhatsApp him: ${WHATSAPP}`,
+    rate_limited: `You've sent a lot of messages in a short time. Give it a minute, or call Divyansh on ${PHONE} (WhatsApp: ${WHATSAPP})`,
+    turn_limit: `This chat has reached its limit. For anything more, call Divyansh on ${PHONE} or WhatsApp ${WHATSAPP} — or tap ↺ to start a new chat.`,
+    not_configured: `The assistant is offline at the moment. Call Divyansh on ${PHONE} or WhatsApp ${WHATSAPP}, ${STUDIO_HOURS.labelLong}`,
+    default: `Sorry, I couldn't answer that just now. Please try again, or call Divyansh on ${PHONE} (WhatsApp: ${WHATSAPP})`,
   };
 
   const root = document.querySelector<HTMLElement>("[data-chat]");
@@ -258,7 +260,14 @@ const { lang } = Astro.props as { lang?: string };
         const inline = (s: string) =>
           s
             .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-            .replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)'"]/g, (url) => {
+            // One pass for URLs and the studio number, so links keep their
+            // order (hrefs are assigned by position above). The number becomes
+            // a tel: link: a tap from the chat dials, and counts as phone_click.
+            .replace(/https?:\/\/[^\s<]+[^\s<.,;:!?)'"]|\+91[\s-]?98160[\s-]?91875/g, (url) => {
+              if (url.startsWith("+")) {
+                links.push({ href: "tel:+919816091875", own: true });
+                return `<a>${url}</a>`;
+              }
               const href = url.replace(/&#38;/g, "&");
               const own = /^https?:\/\/(www\.)?divyanshsood\.com/.test(href);
               const label = own ? href.replace(/^https?:\/\/(www\.)?divyanshsood\.com/, "") || "/" : url;

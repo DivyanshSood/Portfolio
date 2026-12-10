@@ -11,18 +11,14 @@
    src/lib/blog.mjs and src/lib/projects/data.mjs re-export this one. */
 export const SITE = "https://www.divyanshsood.com";
 
-/* Booking, WhatsApp and email links live in ./contact-links.mjs (a separate
-   file so the contact-form script can import them without this module). */
-export { CALENDLY_URL, WHATSAPP_URL, CONTACT_EMAIL } from "./contact-links.mjs";
-
-/* The studio phone — the same number as WhatsApp, the Business Profile and
-   the JSON-LD `telephone`. PHONE_TEL is the click-to-call href: every page
-   carries one, because a visitor from a "near me" search who wants to ring
-   should not have to copy a number out of a WhatsApp link. A tap is counted
-   as a lead by the delegated tracker in BaseScripts.astro (phone_click →
-   generate_lead + the Ads conversion). */
-export const PHONE_DISPLAY = "+91 98160 91875";
-export const PHONE_TEL = "tel:+919816091875";
+/* Phone, WhatsApp, email and booking links, and the call-first CTA set, live
+   in ./contact-links.mjs (a separate file so browser scripts can import them
+   without this module). */
+export {
+  CALENDLY_URL, WHATSAPP_URL, CONTACT_EMAIL, EMAIL_HREF,
+  PHONE_DISPLAY, PHONE_TEL, PHONE_SCHEMA,
+  CTA_CALL, CTA_WHATSAPP, CTA_EMAIL, CTA_MEETING,
+} from "./contact-links.mjs";
 
 // Founder photos, self-hosted in /public/images as pre-optimised WebP (hero
 // 1600w ~43KB, about 1200w ~45KB) with neutral filenames — the public URL is
@@ -151,8 +147,6 @@ export { STUDIO_HOURS } from "./hours.mjs";
    homepage areaServed so the schema and the listing name the same places. */
 export const GBP_EXTRA_AREAS = [
   { name: "Baijnath", region: "Himachal Pradesh" },
-  { name: "Nurpur", region: "Himachal Pradesh" },
-  { name: "Jawalamukhi", region: "Himachal Pradesh" },
   { name: "Sahibzada Ajit Singh Nagar (Mohali)", region: "Punjab" },
 ];
 

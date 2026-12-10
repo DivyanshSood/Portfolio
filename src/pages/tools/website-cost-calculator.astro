@@ -7,7 +7,7 @@ import Faq from "../../components/brand/Faq.astro";
 import EndCta from "../../components/brand/EndCta.astro";
 import RelatedTools from "../../components/brand/RelatedTools.astro";
 import { SITE, STARTING_PRICES, inr } from "../../lib/site.mjs";
-import { CALENDLY_URL, WHATSAPP_URL } from "../../lib/contact-links.mjs";
+import { CALENDLY_URL, WHATSAPP_URL, PHONE_TEL, PHONE_DISPLAY } from "../../lib/contact-links.mjs";
 import { TOPICS } from "../../lib/entity.mjs";
 import "../../styles/tools.css";
 
@@ -147,7 +147,8 @@ const jsonld = JSON.stringify({
           </div>
           <div class="tk-body wc-cta">
             <a class="btn btn--red" id="wc-wa" href={WHATSAPP_URL} target="_blank" rel="noopener">Send this brief on WhatsApp →</a>
-            <a class="btn btn--ink" href={CALENDLY_URL} target="_blank" rel="noopener">Book a 30-min call →</a>
+            <a class="btn btn--ink" href={PHONE_TEL}>Or call {PHONE_DISPLAY}</a>
+            <a class="btn btn--ink" href={CALENDLY_URL} target="_blank" rel="noopener">Book a 30-min meeting →</a>
           </div>
         </div>
       </div>
@@ -173,7 +174,6 @@ const jsonld = JSON.stringify({
     <EndCta
       title="Ready for a fixed quote?"
       text="One 30-minute call, then a written quote at the published prices. You own everything at handover."
-      primary={{ href: CALENDLY_URL, label: "Book a 30-min call →" }}
       secondary={{ href: "/services/", label: "See services →" }}
     />
   </main>

@@ -1,0 +1,94 @@
+---
+import Post from "../../layouts/Post.astro";
+import { SITE, DEFAULT_OG, iso, POSTS, authorNode, publisherNode, websiteNode, topicsForTags } from "../../lib/blog.mjs";
+import { STARTING_PRICES as P, inr } from "../../lib/site.mjs";
+
+const slug = "restaurant-cafe-website-himachal";
+const idx = POSTS.findIndex((p) => p.slug === slug);
+const post = POSTS[idx];
+
+const canonical = `${SITE}/blog/${slug}/`;
+const ogImage = post.coverImage ? `${SITE}${post.coverImage}` : DEFAULT_OG;
+const primaryTag = post.tags[0] || "Notes";
+const readMins = post.readMins;
+
+const faqs = [
+  { q: "Does a restaurant need a website if it's on Google Maps and Zomato?", a: "Google Maps and delivery apps bring discovery; a website gives you a menu you control, a direct number for tables and takeaway, and a page Google and AI assistants can read. For a small restaurant it can be one simple page." },
+  { q: "Should a restaurant menu be a PDF or text on the website?", a: "Text. It loads faster on a weak connection, reads without zooming on a phone, and search engines can read it, which helps you show up for dish and cuisine searches." },
+  { q: "How much does a restaurant website cost in Himachal?", a: `From ${inr(P.basic)}, the price of a business website, with a fixed written quote after one call. A restaurant with rooms is quoted as a hotel or homestay site, from ${inr(P.hotel)}.` },
+];
+
+const jsonld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${canonical}#post`,
+      headline: post.title,
+      description: post.description,
+      datePublished: iso(post.pubDate),
+      dateModified: iso(post.updatedDate || post.pubDate),
+      author: authorNode(SITE),
+      publisher: publisherNode(SITE),
+      isPartOf: websiteNode(SITE),
+      mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      image: ogImage,
+      articleSection: primaryTag,
+      keywords: post.tags.join(", "),
+      about: topicsForTags(post.tags),
+      wordCount: post.wordCount,
+      timeRequired: `PT${readMins}M`,
+      speakable: { "@type": "SpeakableSpecification", cssSelector: [".post-title", ".post-lead"] },
+      inLanguage: "en",
+      url: canonical,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE}/blog/` },
+        { "@type": "ListItem", position: 3, name: post.title, item: canonical },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+});
+---
+
+<Post post={post} jsonld={jsonld} faqs={faqs}>
+<p>Most people choose a café in McLeodganj, Manali or Kasol the same way: standing in the street, phone in hand, searching “café near me”. What they see first is Google Maps — your photos, your hours, your rating — and a link to your website. In the next ten seconds the website either answers their question or sends them to the place next door.</p>
+<p>So a restaurant website in Himachal doesn't need to be big. It needs to answer five questions fast, on a weak signal, and then get out of the way.</p>
+
+<h2 id="must-have">The seven things a restaurant or café website needs</h2>
+<ol>
+<li><strong>The menu, as text, with prices.</strong> Not a PDF, not a photo of the printed card. Text loads on a weak connection, a visitor can read it without zooming, and Google and AI assistants can read it too — which is how you show up for “thukpa near me” or “vegan café Dharamkot”.</li>
+<li><strong>Opening hours that match Google.</strong> Including the season: many hill-station places close for part of winter or shorten their hours. When your site and your Google Business Profile disagree, customers lose trust in both.</li>
+<li><strong>A call button on the first screen.</strong> For a table on a busy evening, a takeaway order, or “are you open right now?”. A phone number people can tap beats any booking widget for a restaurant with twenty covers.</li>
+<li><strong>Directions that work in the lanes.</strong> A Google Maps link, plus the line locals give: which landmark, which floor, where to park. In Old Manali or a Bhagsu lane, the pin alone isn't enough.</li>
+<li><strong>Real photos.</strong> Your dishes, your room, your view. Stock photos of food are the fastest way to look like a place nobody has eaten at.</li>
+<li><strong>Your Google listing, linked both ways.</strong> The site links to your reviews; the listing links to your site. Same name, same phone number, same hours, character for character.</li>
+<li><strong>Structured data.</strong> A few lines of code that tell search engines this is a restaurant, what cuisine it serves, where the menu is and when it's open. Visitors never see it; Google uses it.</li>
+</ol>
+
+<h2 id="dont-need">What a restaurant website doesn't need</h2>
+<ul>
+<li><strong>Your own delivery system.</strong> Building one is expensive and rarely worth it for a single outlet. Keep the delivery apps for discovery, and give regulars a direct number for takeaway so the orders that already know you don't pay a commission.</li>
+<li><strong>A slideshow and a background video.</strong> They are the slowest part of most restaurant sites and the part nobody waits for.</li>
+<li><strong>A menu you haven't confirmed.</strong> A guessed dish or an old price sends someone across town for something you don't serve. On <a href="/projects/yash-rock-hotel/">Yash Rock Hotel's site</a>, which includes a restaurant, the menu stays visibly marked as pending until the owner confirms every item. That's slower, and it's right.</li>
+</ul>
+
+<h2 id="tourists-and-locals">Two kinds of customer, one site</h2>
+<p>A Himachal restaurant usually serves two crowds. Tourists find you on Maps and decide in seconds; they want the menu, the hours and the walk. Locals already know you; they want to call for a table, a party booking or a takeaway. A good site puts both at the top: menu and directions for one, the call button for the other. If you do events or rooms as well, those get their own pages, because people search for them separately.</p>
+
+<h2 id="cost">What it costs</h2>
+<p>A restaurant or café website starts at {inr(P.basic)}, the price of a business website: menu, hours, photos, directions, a call button on every page and the Google setup above. If you also run rooms, it is quoted as a <a href="/services/hotel-website-development/">hotel or homestay site</a> from {inr(P.hotel)}. You get a fixed price in writing after one call, and you own the domain and the code. If you don't have a Google Business Profile yet, start there; <a href="/blog/google-business-profile-vs-website-himachal/">this post explains which comes first</a>.</p>
+
+<h2 id="check">A five-minute check you can do today</h2>
+<p>Open your own listing on Google Maps on your phone, using mobile data, not Wi-Fi. Tap through to your website. Can you see today's hours, read the menu without zooming, and call with one tap, all within ten seconds? If not, that's the fix, and it is usually smaller than a new website.</p>
+
+<p><em>I'm Divyansh Sood, a web developer in Kangra, Himachal Pradesh. If you run a café or restaurant anywhere from <a href="/web-developer-dharamshala/">Dharamshala</a> to <a href="/web-developer-manali/">Manali</a>, call me and tell me where you are; I'll look at your listing while we talk.</em></p>
+</Post>

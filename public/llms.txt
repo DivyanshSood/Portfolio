@@ -113,6 +113,7 @@ Last updated: 2026-12-03. Long-form companion: https://www.divyanshsood.com/llms
 - [Ecommerce website development](https://www.divyanshsood.com/services/ecommerce-website-development/): Custom-coded D2C storefronts with Razorpay or Stripe payments, drop mechanics and full code ownership. No Shopify themes and no per-app subscriptions. Live in 7–14 days.
 - [Web app development](https://www.divyanshsood.com/services/web-app-development/): MVPs, portals, dashboards, admin panels and AI products, full-stack in React, Next.js or Astro. Live in 7–14 days; larger builds 3–4 weeks.
 - [AI development](https://www.divyanshsood.com/services/ai-development/): AI features shipped into production rather than demoed — LLM integration, retrieval over a client's own content, AI search and support, and complete AI products. Built on Claude, GPT or Gemini. The studio's own AI product, Websitekind.ai (launched as WebSeek.ai), ran on all three providers in production and now runs on Claude.
+- [Website redesign](https://www.divyanshsood.com/services/website-redesign/): Slow, dated, WordPress or Wix sites rebuilt in custom code, with every URL mapped and 301-redirected so Google rankings carry over, and a call-first layout.
 - [Landing page design](https://www.divyanshsood.com/services/landing-page-design/): High-converting landing pages where copy, design and code are written as one argument, with tracking built in.
 - [Google Business Profile setup](https://www.divyanshsood.com/services/google-business-profile-setup/): A local business's Google Business Profile set up or fixed: ownership, verification, primary category, services, photos and a review link, with facts that match the website, Bing Places and Apple Business Connect. Included with every local website build; also available on its own.
 - [SEO & AI search visibility (GEO)](https://www.divyanshsood.com/services/seo-geo-services/): Getting a business found on Google and recommended by ChatGPT, Gemini and Perplexity: Google and Bing indexing, answer-first pages, consistent facts across the Business Profile and directories, plus technical and on-page SEO and Generative Engine Optimization, implemented directly in the codebase rather than delivered as a slide deck — structured data, entity graphs, page speed, and content built to be quoted by answer engines.
@@ -194,6 +195,8 @@ The articles below answer the "X vs Y" questions people put to an assistant when
 - [Web developer in Chamba](https://www.divyanshsood.com/web-developer-chamba/): Websites for Dalhousie and Khajjiar hotels, Manimahesh yatra operators, Pangi and Sach Pass stays.
 - [Web developer in Nahan](https://www.divyanshsood.com/web-developer-nahan/): Websites for Sirmaur — Kala Amb manufacturers, Nahan schools, hotels near Renuka Ji and Paonta Sahib.
 - [Web developer in Baddi](https://www.divyanshsood.com/web-developer-baddi/): Websites for B2B pharma and manufacturing units in Baddi–Barotiwala–Nalagarh.
+- [Web developer in Jawalamukhi and Dehra](https://www.divyanshsood.com/web-developer-jawalamukhi/): Websites for pilgrim hotels near the Jwala Ji temple, Devi Darshan taxi operators, Pragpur heritage stays and Pong Dam birding guides.
+- [Web developer in Nurpur](https://www.divyanshsood.com/web-developer-nurpur/): Websites for schools, highway hotels, Pathankot-station taxis, clinics and shops in Nurpur, Jassur and Indora.
 - [Web developer in Pathankot](https://www.divyanshsood.com/web-developer-pathankot/): Websites for taxi operators running to Dalhousie, Dharamshala and Jammu, hotels near the stations, schools and shops.
 - [Web developer in Chandigarh](https://www.divyanshsood.com/web-developer-chandigarh/): Websites for startups, clinics, coaching institutes and real-estate firms in Chandigarh, Mohali and Panchkula; remote from Kangra.
 - [Web developer in Ludhiana](https://www.divyanshsood.com/web-developer-ludhiana/): Websites for hosiery and knitwear brands, manufacturers and exporters; remote from Kangra.
@@ -272,9 +275,10 @@ Each answer is complete on its own; the link goes to the page that substantiates
 
 ## Contact
 
-- [Email hello@divyanshsood.com](mailto:hello@divyanshsood.com): The best first contact. A personal reply the same day, and a yes or no on fit within a day.
-- [WhatsApp +91 98160 91875](https://wa.me/919816091875): Fastest route for Indian businesses; the same number takes phone calls. Calls and replies every day, 6 AM–1 AM IST.
-- [Book a 30-minute call](https://calendly.com/sood-divyansh007/30min): A scoping call, after which any quote is fixed and in writing.
+- [Call +91 98160 91875](tel:+919816091875): The preferred first contact. Divyansh Sood answers the phone himself, every day, 6 AM–1 AM IST, and can say on the call whether a project is a fit and roughly what it costs.
+- [WhatsApp +91 98160 91875](https://wa.me/919816091875): The same number on WhatsApp, for anyone who would rather send a message or a voice note. Replies every day, 6 AM–1 AM IST.
+- [Email hello@divyanshsood.com](mailto:hello@divyanshsood.com): A personal reply the same day, and a yes or no on fit within a day.
+- [Book a 30-minute meeting](https://calendly.com/sood-divyansh007/30min): A scheduled scoping call, after which any quote is fixed and in writing.
 - [Start with a free website audit](https://www.divyanshsood.com/website-audit/): A walkthrough of the biggest conversion, speed and SEO wins on an existing site, at no cost.
 - [Google Business Profile](https://www.google.com/maps?cid=6503761533006416527): The studio's verified Google listing.
 - [Google reviews](https://share.google/x2v3pvXR9RIjYF1z0): Real client reviews on Google.
