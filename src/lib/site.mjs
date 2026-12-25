@@ -40,7 +40,7 @@ export const HAS_FOUNDER_PHOTO = FOUNDER_PHOTO.trim().length > 0;
 export const GOOGLE_REVIEWS_URL = "https://share.google/x2v3pvXR9RIjYF1z0";
 
 /* The studio's own Google rating, shown as linked TEXT with its as-of date
-   ("5.0★ · 21 Google reviews ↗") beside the homepage hero CTA and in the
+   ("5.0★ · 22 Google reviews ↗") beside the homepage hero CTA and in the
    /testimonials/ header (components/brand/GoogleRating.astro). Owner decision
    2026-11-16, reversing the 13 Nov "no numbers" rule for the studio's own
    rating only; clients' ratings stay off the site.
@@ -54,11 +54,11 @@ export const GOOGLE_REVIEWS_URL = "https://share.google/x2v3pvXR9RIjYF1z0";
    them the build day (src/lib/google-reviews.mjs → getGoogleRating()). Without
    a key, update value, count AND asOf here by hand from the Business Profile,
    and the matching lines in public/llms.txt + public/llms-full.txt.
-   Read from the Business Profile on 2026-11-16: 5.0 from 21 reviews. */
+   Read from the Business Profile on 2026-12-26: 5.0 from 22 reviews. */
 export const GBP_RATING = {
   value: 5.0,
-  count: 21,
-  asOf: "2026-11-16",
+  count: 22,
+  asOf: "2026-12-26",
   url: GOOGLE_REVIEWS_URL,
 };
 

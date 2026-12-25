@@ -1,5 +1,5 @@
 ---
-// The studio's own Google rating as linked text: "5.0★ · 21 Google reviews ↗",
+// The studio's own Google rating as linked text: "5.0★ · 22 Google reviews ↗",
 // with its as-of date. Owner decision 2026-11-16: homepage hero CTA and the
 // /testimonials/ header only. Numbers come from getGoogleRating() (Places API
 // at build, else GBP_RATING in site.mjs).
@@ -7,9 +7,9 @@
 // Text only, on purpose: NO AggregateRating / reviewRating markup. Google
 // forbids marking up ratings collected on another site.
 //
-// Screen readers hear "5.0 out of 5 stars, 21 Google reviews, as of 16 Nov
+// Screen readers hear "5.0 out of 5 stars, 22 Google reviews, as of 26 Dec
 // 2026"; the visible words stay inside the link's name (WCAG 2.5.3) so voice
-// control can say "click 21 Google reviews".
+// control can say "click 22 Google reviews".
 import { getGoogleRating } from "../../lib/google-reviews.mjs";
 
 interface Props {
