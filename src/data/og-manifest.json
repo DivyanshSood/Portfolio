@@ -55,21 +55,9 @@
     "image": "/images/og/pages/services-website-development.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Websites built to be found” — Website development"
   },
-  "/web-developer-amritsar/": {
-    "image": "/images/og/pages/web-developer-amritsar.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Amritsar” — Punjab · Amritsar · Remote from Kangra"
-  },
-  "/web-developer-baddi/": {
-    "image": "/images/og/pages/web-developer-baddi.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Baddi” — Himachal Pradesh · Baddi–Barotiwala–Nalagarh"
-  },
   "/web-developer-bilaspur/": {
     "image": "/images/og/pages/web-developer-bilaspur.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Web developer in Bilaspur” — Himachal Pradesh · Bilaspur district · Gobind Sagar"
-  },
-  "/web-developer-chamba/": {
-    "image": "/images/og/pages/web-developer-chamba.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Chamba” — Himachal Pradesh · Chamba district · Dalhousie · Pangi"
   },
   "/web-developer-chandigarh/": {
     "image": "/images/og/pages/web-developer-chandigarh.jpg",
@@ -111,17 +99,9 @@
     "image": "/images/og/pages/web-developer-mandi.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Web developer in Mandi” — Himachal Pradesh · Mandi district · Chhoti Kashi"
   },
-  "/web-developer-nahan/": {
-    "image": "/images/og/pages/web-developer-nahan.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Nahan” — Himachal Pradesh · Sirmaur district · Paonta Sahib"
-  },
   "/web-developer-palampur/": {
     "image": "/images/og/pages/web-developer-palampur.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Web developer in Palampur” — Himachal Pradesh · Kangra district · Palampur"
-  },
-  "/web-developer-pathankot/": {
-    "image": "/images/og/pages/web-developer-pathankot.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Pathankot” — Punjab · Pathankot · Gateway to Himachal and J&K"
   },
   "/web-developer-shimla/": {
     "image": "/images/og/pages/web-developer-shimla.jpg",
@@ -130,10 +110,6 @@
   "/web-developer-solan/": {
     "image": "/images/og/pages/web-developer-solan.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Web developer in Solan” — Himachal Pradesh · Solan district · Kasauli · Chail"
-  },
-  "/web-developer-una/": {
-    "image": "/images/og/pages/web-developer-una.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Web developer in Una” — Himachal Pradesh · Una district · Chintpurni"
   },
   "/hi/": {
     "image": "/images/og/pages/hi.jpg",
@@ -171,21 +147,9 @@
     "image": "/images/og/pages/tools-website-cost-calculator.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “What will my website cost?” — Free tool · Pricing · India"
   },
-  "/tools/web-developer-quote-comparison/": {
-    "image": "/images/og/pages/tools-web-developer-quote-comparison.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Three quotes, one fair look” — Free tool · Buying a website · Checklist · No sign-up"
-  },
   "/tools/website-running-cost-calculator/": {
     "image": "/images/og/pages/tools-website-running-cost-calculator.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “What it costs to keep it running” — Free tool · Budget · India · No sign-up"
-  },
-  "/tools/website-launch-checklist/": {
-    "image": "/images/og/pages/tools-website-launch-checklist.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Launch without the oops” — Free tool · Launch · Checklist · No sign-up"
-  },
-  "/tools/google-review-qr-code-generator/": {
-    "image": "/images/og/pages/tools-google-review-qr-code-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Google review QR codes, free” — Free tool · Local SEO · Google reviews · No sign-up"
   },
   "/tools/whatsapp-link-generator/": {
     "image": "/images/og/pages/tools-whatsapp-link-generator.jpg",
@@ -227,14 +191,6 @@
     "image": "/images/og/pages/tools-google-business-profile-description-checker.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “A profile description that sticks” — Free tool · Local SEO · Business Profile · No sign-up"
   },
-  "/tools/ai-visibility-prompt-pack/": {
-    "image": "/images/og/pages/tools-ai-visibility-prompt-pack.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Does AI recommend you?” — Free tool · GEO · AI search · No sign-up"
-  },
-  "/tools/llms-txt-generator/": {
-    "image": "/images/og/pages/tools-llms-txt-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “The free llms.txt generator” — Free tool · GEO · AI search · No sign-up"
-  },
   "/tools/ai-crawler-robots-txt-generator/": {
     "image": "/images/og/pages/tools-ai-crawler-robots-txt-generator.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Decide who reads your site” — Free tool · GEO · robots.txt · No sign-up"
@@ -243,14 +199,6 @@
     "image": "/images/og/pages/tools-utm-link-builder.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Know which poster worked” — Free tool · Analytics · GA4 · No sign-up"
   },
-  "/tools/meta-tag-generator/": {
-    "image": "/images/og/pages/tools-meta-tag-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Every head tag, one block” — Free tool · HTML · Open Graph · No sign-up"
-  },
-  "/tools/og-image-maker/": {
-    "image": "/images/og/pages/tools-og-image-maker.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Links that look shared-worthy” — Free tool · Images · Open Graph · No sign-up"
-  },
   "/tools/favicon-generator/": {
     "image": "/images/og/pages/tools-favicon-generator.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Every favicon, one click” — Free tool · Icons · Manifest · No sign-up"
@@ -258,10 +206,6 @@
   "/tools/image-compressor/": {
     "image": "/images/og/pages/tools-image-compressor.jpg",
     "alt": "Share card for Divyansh Sood® Studio: “Smaller photos, same view” — Free tool · Images · Page speed · No sign-up"
-  },
-  "/tools/redirect-generator/": {
-    "image": "/images/og/pages/tools-redirect-generator.jpg",
-    "alt": "Share card for Divyansh Sood® Studio: “Move pages, keep rankings” — Free tool · Migrations · Redirects + sitemap · No sign-up"
   },
   "/tools/lighthouse-report-explainer/": {
     "image": "/images/og/pages/tools-lighthouse-report-explainer.jpg",

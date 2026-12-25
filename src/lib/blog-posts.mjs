@@ -245,106 +245,6 @@ export const POSTS = [
     "wordCount": 1233
   },
   {
-    "slug": "how-ai-is-transforming-website-development",
-    "title": "How AI Is Transforming Website Development: Benefits, Limits and What's Next",
-    "seoTitle": "How AI Is Changing Web Development (2026) · Divyansh Sood",
-    "description": "From shipping client sites with AI daily and running an AI website generator: what genuinely changed, the benefits ranked honestly, and where it goes next.",
-    "pubDate": "2026-07-29",
-    "updatedDate": "2026-11-06",
-    "coverImage": "/blog/how-ai-is-transforming-website-development.jpg",
-    "coverAlt": "Title card reading “How AI is transforming web dev” in bold white type on a red chevron",
-    "tags": [
-      "AI",
-      "web development",
-      "AI-assisted development",
-      "developer workflow",
-      "automation"
-    ],
-    "audience": "international",
-    "readMins": 13,
-    "wordCount": 3117
-  },
-  {
-    "slug": "challenges-and-limitations-of-ai-in-web-development",
-    "title": "The Challenges and Limitations of AI in Website Development",
-    "seoTitle": "Limits of AI in Website Development (2026) · Divyansh Sood",
-    "description": "Every way AI has cost me time, money or sleep on a real build — hallucinated APIs, plausible-wrong code, security gaps and the review tax nobody prices in.",
-    "pubDate": "2026-07-29",
-    "updatedDate": "2026-11-06",
-    "coverImage": "/blog/challenges-and-limitations-of-ai-in-web-development.jpg",
-    "coverAlt": "Title card reading “Where AI actually breaks” in bold white type on a red chevron",
-    "tags": [
-      "AI limitations",
-      "AI",
-      "code quality",
-      "security",
-      "technical debt"
-    ],
-    "audience": "international",
-    "readMins": 12,
-    "wordCount": 2728
-  },
-  {
-    "slug": "ai-website-builder-vs-developer-india",
-    "title": "AI Website Builders vs Hiring a Developer — the India Edition",
-    "seoTitle": "AI Website Builder vs Developer in India (2026) · Divyansh Sood",
-    "description": "I build client websites and I built an AI website generator. The honest comparison for an Indian small business — what generators do well, and where they stop.",
-    "pubDate": "2026-07-28",
-    "updatedDate": "2026-11-06",
-    "coverImage": "/blog/ai-website-builder-vs-developer-india.jpg",
-    "coverAlt": "Title card reading “AI builder vs developer” in bold white type on a red chevron",
-    "tags": [
-      "AI",
-      "website builders",
-      "India",
-      "custom code",
-      "small business"
-    ],
-    "audience": "indian-smb",
-    "readMins": 5,
-    "wordCount": 1009
-  },
-  {
-    "slug": "ai-chatbot-for-indian-business",
-    "title": "Should Your Indian Business Add an AI Chatbot? An Honest Answer",
-    "seoTitle": "AI Chatbot for Indian Business: Worth It? · Divyansh Sood",
-    "description": "For most Indian small businesses a website chatbot is the wrong first purchase — you already have WhatsApp. When it's worth building, and what to insist on.",
-    "pubDate": "2026-07-26",
-    "updatedDate": "2026-07-30",
-    "coverImage": "/blog/ai-chatbot-for-indian-business.jpg",
-    "coverAlt": "Title card reading “You already have WhatsApp” in bold white type on a red chevron",
-    "tags": [
-      "AI",
-      "chatbot",
-      "India",
-      "WhatsApp",
-      "small business"
-    ],
-    "audience": "indian-smb",
-    "readMins": 4,
-    "wordCount": 799
-  },
-  {
-    "slug": "rag-for-business-websites",
-    "title": "RAG for Business Websites: When a Chatbot Should Actually Read Your Docs",
-    "seoTitle": "RAG for Business Websites: When It's Worth It · Divyansh Sood",
-    "description": "Retrieval-augmented generation for people commissioning it — when it's worth building, when it's the wrong tool, and why content beats the model.",
-    "pubDate": "2026-07-23",
-    "updatedDate": "2026-07-30",
-    "coverImage": "/blog/rag-for-business-websites.jpg",
-    "coverAlt": "Title card reading “When a bot should read your docs” in bold white type on a red chevron",
-    "tags": [
-      "RAG",
-      "AI development",
-      "retrieval",
-      "documentation",
-      "LLM"
-    ],
-    "audience": "international",
-    "readMins": 4,
-    "wordCount": 807
-  },
-  {
     "slug": "ai-features-that-actually-work-on-websites",
     "title": "Adding AI Features to Your Website: What Actually Works in 2026",
     "seoTitle": "AI Features for Websites: What Works · Divyansh Sood",
@@ -385,46 +285,6 @@ export const POSTS = [
     "wordCount": 952
   },
   {
-    "slug": "school-website-admissions-portal-india",
-    "title": "School Website Cost and Features in India: What Parents Want, What Portals Fix",
-    "seoTitle": "School Website Cost & Features in India (2026) · Divyansh Sood",
-    "description": "What parents actually look for on a school website, why an admissions portal beats an ERP subscription, and what a fair build costs — from a real school build.",
-    "pubDate": "2026-07-16",
-    "updatedDate": "2026-11-22",
-    "coverImage": "/blog/school-website-admissions-portal-india.jpg",
-    "coverAlt": "Title card reading “School sites: what parents actually want” in bold white type on a red chevron",
-    "tags": [
-      "school website",
-      "admissions portal",
-      "India",
-      "education",
-      "web apps"
-    ],
-    "audience": "indian-smb",
-    "readMins": 3,
-    "wordCount": 597
-  },
-  {
-    "slug": "hotel-homestay-website-himachal-direct-bookings",
-    "title": "How to Get More Direct Hotel Bookings in Himachal Through Your Website",
-    "seoTitle": "More Direct Hotel Bookings in Himachal · Divyansh Sood",
-    "description": "How Himachal hotels and homestays win more bookings direct instead of paying OTAs 15–30%: the WhatsApp-first website, seasonal pages, and the season math.",
-    "pubDate": "2026-07-14",
-    "updatedDate": "2026-11-13",
-    "coverImage": "/blog/hotel-homestay-website-himachal-direct-bookings.jpg",
-    "coverAlt": "Title card reading “Your stay. Your guests. Not their commission” in bold white type on a red chevron",
-    "tags": [
-      "Himachal",
-      "hotels",
-      "direct bookings",
-      "homestay",
-      "travel"
-    ],
-    "audience": "indian-smb",
-    "readMins": 3,
-    "wordCount": 682
-  },
-  {
     "slug": "framer-vs-custom-code-2026",
     "title": "Framer vs Custom Code: When the Prettiest Builder Isn't Enough",
     "seoTitle": "Framer vs Custom Code (2026): When to Switch · Divyansh Sood",
@@ -443,26 +303,6 @@ export const POSTS = [
     "audience": "international",
     "readMins": 3,
     "wordCount": 621
-  },
-  {
-    "slug": "custom-code-vs-webflow-for-startups",
-    "title": "Webflow vs Custom Development for Funded Startups",
-    "seoTitle": "Webflow vs Custom Code for Startups (2026) · Divyansh Sood",
-    "description": "Webflow vs custom code, decided honestly: where Webflow wins, where it starts taxing a startup's team and roadmap, and the three-year cost of each.",
-    "pubDate": "2026-05-12",
-    "updatedDate": "2026-11-22",
-    "coverImage": "/blog/custom-code-vs-webflow-for-startups.jpg",
-    "coverAlt": "Someone writing in a notebook at a desk beside an open laptop and a coffee",
-    "tags": [
-      "startups",
-      "Webflow",
-      "custom code",
-      "Next.js",
-      "SaaS"
-    ],
-    "audience": "international",
-    "readMins": 4,
-    "wordCount": 717
   },
   {
     "slug": "google-business-profile-vs-website-himachal",
@@ -485,45 +325,6 @@ export const POSTS = [
     "wordCount": 987
   },
   {
-    "slug": "storefront-that-feels-like-the-brand",
-    "title": "Designing a Storefront That Feels Like the Brand, Not a Theme",
-    "seoTitle": "A Storefront That Feels Like the Brand · Divyansh Sood",
-    "description": "Anyone can install a theme and drop in a logo. Building a storefront that actually feels like your brand is a different craft — here's what separates the two.",
-    "pubDate": "2026-03-12",
-    "updatedDate": "2026-11-06",
-    "coverImage": "/blog/storefront-that-feels-like-the-brand.jpg",
-    "coverAlt": "A rail of striped and red shirts in a boutique, other rails behind",
-    "tags": [
-      "brand",
-      "e-commerce",
-      "design",
-      "D2C",
-      "custom code"
-    ],
-    "audience": "d2c-brand",
-    "readMins": 4,
-    "wordCount": 750
-  },
-  {
-    "slug": "how-i-get-clients-without-paid-ads",
-    "title": "How I Get Web Development Clients Without Paid Ads",
-    "seoTitle": "How to Get Web Development Clients Without Paid Ads (6 Ways)",
-    "description": "Six channels that brought every client I have, with zero ad spend: live case studies, referrals, my own site, a narrow niche, local search and useful posts.",
-    "pubDate": "2026-03-05",
-    "updatedDate": "2026-11-22",
-    "coverImage": "/blog/how-i-get-clients-without-paid-ads.jpg",
-    "coverAlt": "Two people shaking hands across a white table beside a coffee cup",
-    "tags": [
-      "freelancing",
-      "web development",
-      "client acquisition",
-      "Himachal Pradesh"
-    ],
-    "audience": "indian-smb",
-    "readMins": 6,
-    "wordCount": 1268
-  },
-  {
     "slug": "how-to-choose-web-developer-himachal",
     "title": "How to Choose a Web Developer in Himachal (Without Getting Burned)",
     "seoTitle": "How to Choose a Web Developer in Himachal · Divyansh Sood",
@@ -543,23 +344,4 @@ export const POSTS = [
     "readMins": 6,
     "wordCount": 1142
   },
-  {
-    "slug": "what-is-llms-txt",
-    "title": "What Is llms.txt — And Does Your Website Actually Need One?",
-    "seoTitle": "What Is llms.txt & Does It Actually Work? · Divyansh Sood",
-    "description": "What llms.txt is, what belongs in one, and an honest answer on whether it works — Google confirmed in 2026 that Search ignores the file entirely.",
-    "pubDate": "2025-12-01",
-    "updatedDate": "2026-12-03",
-    "coverImage": "/blog/what-is-llms-txt.jpg",
-    "coverAlt": "A vintage rubber gas mask lying on a wooden floor beside a denim jacket",
-    "tags": [
-      "AI search",
-      "llms.txt",
-      "SEO",
-      "web development"
-    ],
-    "audience": "international",
-    "readMins": 11,
-    "wordCount": 2290
-  }
 ];

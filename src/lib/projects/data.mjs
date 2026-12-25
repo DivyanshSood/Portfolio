@@ -41,7 +41,7 @@ export const projects = [
       { tag: "What I shipped", title: "Public site + admin panel, one sprint", type: "prose",
         html: `Faculty, toppers, gallery and contact pages, an <strong>online admission form</strong> with a page where parents check an application's status, and a <strong>dashboard the office uses daily</strong>: admissions, document requests, notices, events, fees, staff and photos, with backup and restore. Zero learning curve — designed so any office staffer can update content without calling a developer.` },
       { tag: "The result", title: "Live for the admissions cycle it was built for", type: "prose",
-        html: `The portal was live for the intake it was built for. The admin's own account of the timeline is above; what mattered was that the deadline was not a preference, it was the academic calendar. A build that missed the intake would have left the school on paper forms for another year. Classes I–XII now apply through the site, the office processes them and document requests in the dashboard, and there is <strong>no recurring SaaS fee</strong> attached to any of it. What a build like this costs and includes is broken down in <a href="/blog/school-website-admissions-portal-india/">school website cost and features in India</a>.` },
+        html: `The portal was live for the intake it was built for. The admin's own account of the timeline is above; what mattered was that the deadline was not a preference, it was the academic calendar. A build that missed the intake would have left the school on paper forms for another year. Classes I–XII now apply through the site, the office processes them and document requests in the dashboard, and there is <strong>no recurring SaaS fee</strong> attached to any of it. What a build like this costs and includes is on the <a href="/services/school-website-development/">school website development</a> page.` },
       { tag: "Why six months", title: "Where the other quotes came from", type: "prose",
         html: `Six months isn't fraud. It's what happens when a project passes through discovery, wireframes, design review, development, staging, feedback rounds and QA, each with its own people and approvals. Here one person took it from brief to deployment. Just as important, only what the school needed was built: no general-purpose CMS, no theme with 300 settings, no features added “just in case”. That's how a site stays lightweight and fully functional at once.` },
       { tag: "The lesson", type: "prose",
@@ -409,7 +409,7 @@ export const projects = [
       { tag: "Sister site", title: "The travel desk next door", type: "prose",
         html: `The same family runs tours and taxis from Buddha House at himalayanbrothers.com. That site was built afterwards on this one's design system, and its structured data points at these hotels' own IDs, so search engines see one family business rather than two strangers. <a href="/projects/himalayan-brothers/">Read the Himalayan Brothers travel case study →</a> A third site, <a href="/projects/sach-pass/">sachpass.com</a>, is run from Diwan Sachpass at Bairagarh and lists every stay on the road over the pass, and Spiti Villa now has <a href="/projects/spiti-villa/">its own site and Spiti Valley guide</a>.` },
       { tag: "The lesson", type: "prose",
-        html: `An old site can look finished and be wrong in a dozen places nobody reads. Read it the way a crawler does before redesigning anything, because the redesign will faithfully carry every mistake you didn't look for. More on what a hotel site needs in <a href="/blog/hotel-homestay-website-himachal-direct-bookings/">hotel and homestay websites for direct bookings</a>.` },
+        html: `An old site can look finished and be wrong in a dozen places nobody reads. Read it the way a crawler does before redesigning anything, because the redesign will faithfully carry every mistake you didn't look for. More on what a hotel site needs on the <a href="/services/hotel-website-development/">hotel website development</a> page.` },
     ],
     gallery: [
       { src: "/images/work/hotel-himalayan-brothers-1.webp", alt: "Himalayan Brothers Hotels — group homepage with the five-hotel booking form" },
@@ -686,7 +686,6 @@ export const projects = [
   {
     slug: "sach-pass",
     sector: "Travel", tags: "Travel · Stays & road status", location: "Bairagarh, Chamba",
-    town: "chamba", // location page, /web-developer-chamba/
     stack: "Astro 7 · GitHub-backed admin", scope: "Stays, road status, 8 packages, guides, admin",
     line: "Every place to stay on the road over Sach Pass, today's road status with a source for every date, and an admin that publishes through GitHub.",
     brief: "The Himalayan Brothers family runs Hotel Diwan Sachpass at Bairagarh, the last stop before the climb. Travellers kept asking the same two things: is the pass open, and where can we sleep on the way? Nobody online answered either one with a source.",
@@ -1018,7 +1017,7 @@ export const projects = [
       { tag: "The result", title: "A brand that launched selling, not waiting", type: "prose",
         html: `Redline went from no identity and no storefront to <strong>a live store with a working checkout in a single sprint</strong> — the logo, the motion language and the checkout all arriving together instead of a brand book sitting idle while a store gets built. Because it is custom code rather than a theme, there is no monthly platform fee and no licence to renew, and the next change to the buy flow does not need anyone's permission.` },
       { tag: "The lesson", type: "prose",
-        html: `When the brand and the storefront are made by the same person at the same time, the brand survives contact with the checkout. Split them and the identity gets flattened into whatever the theme allows. More on that in <a href="/blog/storefront-that-feels-like-the-brand/">designing a storefront that feels like the brand, not a theme</a>.` },
+        html: `When the brand and the storefront are made by the same person at the same time, the brand survives contact with the checkout. Split them and the identity gets flattened into whatever the theme allows. More on that in <a href="/blog/shopify-alternatives-for-premium-d2c/">Shopify alternatives for premium D2C brands</a>.` },
     ],
     gallery: [
       { src: "/images/work/redline-1.webp", alt: "Redline Studios — “Born on asphalt” homepage hero" },

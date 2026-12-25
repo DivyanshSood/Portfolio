@@ -84,7 +84,7 @@ const jsonld = JSON.stringify({
 <h2 id="step-5-structured-data">Step 5: say it in structured data too</h2>
 <p>Each page carries JSON-LD describing the business, its routes as offers with prices, the temples as places, and the FAQs. The 63 places the site mentions are linked to their Wikipedia and Wikidata entries, checked one by one, so a model knows which “Chamunda” is meant. Structured data doesn’t make a model cite you, but it removes doubt about what the page says.</p>
 <h2 id="step-6-llms-txt">Step 6: a plain-text summary, without the hype</h2>
-<p>The site has an <code>llms.txt</code> with the key facts, fares and distances, and an <code>llms-full.txt</code> with every page. I ship one on every site because it takes minutes, but I won’t pretend it did the work: Google says it ignores the file, and studies haven’t found that it drives citations. <a href="/blog/what-is-llms-txt/">More on that here</a>.</p>
+<p>The site has an <code>llms.txt</code> with the key facts, fares and distances, and an <code>llms-full.txt</code> with every page. I ship one on every site because it takes minutes, but I won’t pretend it did the work: Google says it ignores the file, and studies haven’t found that it drives citations.</p>
 <h2 id="step-7-design">Step 7: a site that looks like a real business</h2>
 <p>The caller didn’t only mention ChatGPT. He mentioned the website. An assistant gets someone to the site; the site still has to convince them. Shiva’s scores 95–100 for mobile performance on Lighthouse, shows the owner’s real cars, and has no invented reviews or fake “10,000 happy customers” badges. The mockup it replaced had all of those, and the build now refuses them. <a href="/projects/shiva-tour-and-travel/">The full case study</a>.</p>
 <hr>
@@ -97,7 +97,7 @@ const jsonld = JSON.stringify({
 <li>Search <code>site:yourdomain.com</code> on <a href="https://www.bing.com" rel="noopener">Bing</a>. Few or no results means ChatGPT can’t see you either.</li>
 <li>Compare your phone, name and hours on your site, Google Maps and Bing Maps. Fix any mismatch.</li>
 <li>Pick your three most-searched services. Does each have its own page with the price or the answer as text?</li>
-<li>Ask ChatGPT, Gemini and Perplexity, in a logged-out window, the questions your customers ask. Note who gets named. The <a href="/tools/ai-visibility-prompt-pack/">AI visibility prompt pack</a> gives you ten to start with and a score sheet.</li>
+<li>Ask ChatGPT, Gemini and Perplexity, in a logged-out window, the questions your customers ask. Note who gets named. Here is <a href="/blog/measure-ai-assistant-citations/">how to track the answers over time</a>.</li>
 </ol>
 <p>If you’d rather I did it, this is the <a href="/services/seo-geo-services/">SEO and AI search visibility</a> work I do, and it comes built into every <a href="/services/taxi-website-development/">taxi</a> and <a href="/services/travel-website-development/">travel website</a> I make.</p>
 <hr>

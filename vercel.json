@@ -139,12 +139,12 @@
     },
     {
       "source": "/blog/what-is-llms-txt-blog",
-      "destination": "/blog/what-is-llms-txt/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
       "permanent": true
     },
     {
       "source": "/blog/what-is-llms-txt-blog/",
-      "destination": "/blog/what-is-llms-txt/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
       "permanent": true
     },
     {
@@ -169,32 +169,32 @@
     },
     {
       "source": "/blog/ai-website-builders-vs-developer-2026",
-      "destination": "/blog/ai-website-builder-vs-developer-india/",
+      "destination": "/services/website-development/",
       "permanent": true
     },
     {
       "source": "/blog/ai-website-builders-vs-developer-2026/",
-      "destination": "/blog/ai-website-builder-vs-developer-india/",
+      "destination": "/services/website-development/",
       "permanent": true
     },
     {
       "source": "/blog/benefits-of-ai-in-web-development",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
       "source": "/blog/benefits-of-ai-in-web-development/",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
       "source": "/blog/future-of-ai-assisted-web-development",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
       "source": "/blog/future-of-ai-assisted-web-development/",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
@@ -239,22 +239,22 @@
     },
     {
       "source": "/blog/scarcity-by-design-hand-numbered-drops",
-      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
       "permanent": true
     },
     {
       "source": "/blog/scarcity-by-design-hand-numbered-drops/",
-      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
       "permanent": true
     },
     {
       "source": "/blog/direct-bookings-without-aggregator-commission",
-      "destination": "/blog/hotel-homestay-website-himachal-direct-bookings/",
+      "destination": "/services/hotel-website-development/",
       "permanent": true
     },
     {
       "source": "/blog/direct-bookings-without-aggregator-commission/",
-      "destination": "/blog/hotel-homestay-website-himachal-direct-bookings/",
+      "destination": "/services/hotel-website-development/",
       "permanent": true
     },
     {
@@ -299,12 +299,12 @@
     },
     {
       "source": "/blog/how-i-build-websites-with-claude-code",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
       "source": "/blog/how-i-build-websites-with-claude-code/",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
@@ -319,12 +319,12 @@
     },
     {
       "source": "/blog/scarcity-enforced-in-code",
-      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
       "permanent": true
     },
     {
       "source": "/blog/scarcity-enforced-in-code/",
-      "destination": "/blog/storefront-that-feels-like-the-brand/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
       "permanent": true
     },
     {
@@ -359,12 +359,12 @@
     },
     {
       "source": "/blog/learn-ai-assisted-development-2026",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
       "source": "/blog/learn-ai-assisted-development-2026/",
-      "destination": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
       "permanent": true
     },
     {
@@ -449,12 +449,12 @@
     },
     {
       "source": "/blog/squarespace-vs-custom-website",
-      "destination": "/blog/custom-code-vs-webflow-for-startups/",
+      "destination": "/blog/framer-vs-custom-code-2026/",
       "permanent": true
     },
     {
       "source": "/blog/squarespace-vs-custom-website/",
-      "destination": "/blog/custom-code-vs-webflow-for-startups/",
+      "destination": "/blog/framer-vs-custom-code-2026/",
       "permanent": true
     },
     {
@@ -584,22 +584,22 @@
     },
     {
       "source": "/tools/xml-sitemap-generator",
-      "destination": "/tools/redirect-generator/",
+      "destination": "/tools/",
       "permanent": true
     },
     {
       "source": "/tools/xml-sitemap-generator/",
-      "destination": "/tools/redirect-generator/",
+      "destination": "/tools/",
       "permanent": true
     },
     {
       "source": "/tools/hreflang-tag-generator",
-      "destination": "/tools/meta-tag-generator/",
+      "destination": "/tools/serp-snippet-preview/",
       "permanent": true
     },
     {
       "source": "/tools/hreflang-tag-generator/",
-      "destination": "/tools/meta-tag-generator/",
+      "destination": "/tools/serp-snippet-preview/",
       "permanent": true
     },
     {
@@ -610,6 +610,266 @@
     {
       "source": "/tools/color-contrast-checker/",
       "destination": "/tools/lighthouse-report-explainer/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ai-visibility-prompt-pack",
+      "destination": "/blog/measure-ai-assistant-citations/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ai-visibility-prompt-pack/",
+      "destination": "/blog/measure-ai-assistant-citations/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/llms-txt-generator",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/llms-txt-generator/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/web-developer-quote-comparison",
+      "destination": "/blog/how-to-choose-web-developer-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/web-developer-quote-comparison/",
+      "destination": "/blog/how-to-choose-web-developer-himachal/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/og-image-maker",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/og-image-maker/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/google-review-qr-code-generator",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/google-review-qr-code-generator/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/redirect-generator",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/redirect-generator/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/website-launch-checklist",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/website-launch-checklist/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/meta-tag-generator",
+      "destination": "/tools/serp-snippet-preview/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/meta-tag-generator/",
+      "destination": "/tools/serp-snippet-preview/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/school-website-admissions-portal-india",
+      "destination": "/services/school-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/school-website-admissions-portal-india/",
+      "destination": "/services/school-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/topics/ai-web-development",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/topics/ai-web-development/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rag-for-business-websites",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rag-for-business-websites/",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-website-builder-vs-developer-india",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-website-builder-vs-developer-india/",
+      "destination": "/services/website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/storefront-that-feels-like-the-brand",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/storefront-that-feels-like-the-brand/",
+      "destination": "/blog/shopify-alternatives-for-premium-d2c/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-llms-txt",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-llms-txt/",
+      "destination": "/blog/aeo-geo-llmo-ai-seo-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-chatbot-for-indian-business",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-chatbot-for-indian-business/",
+      "destination": "/services/ai-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-code-vs-webflow-for-startups",
+      "destination": "/blog/framer-vs-custom-code-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-code-vs-webflow-for-startups/",
+      "destination": "/blog/framer-vs-custom-code-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hotel-homestay-website-himachal-direct-bookings",
+      "destination": "/services/hotel-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hotel-homestay-website-himachal-direct-bookings/",
+      "destination": "/services/hotel-website-development/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/challenges-and-limitations-of-ai-in-web-development",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/challenges-and-limitations-of-ai-in-web-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-ai-is-transforming-website-development",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-ai-is-transforming-website-development/",
+      "destination": "/blog/ai-features-that-actually-work-on-websites/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-i-get-clients-without-paid-ads",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-i-get-clients-without-paid-ads/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-amritsar",
+      "destination": "/blog/website-cost-punjab-ludhiana-jalandhar-amritsar/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-amritsar/",
+      "destination": "/blog/website-cost-punjab-ludhiana-jalandhar-amritsar/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-chamba",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-chamba/",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-pathankot",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-pathankot/",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-nahan",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-nahan/",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-una",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-una/",
+      "destination": "/web-developer-himachal-pradesh/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-baddi",
+      "destination": "/web-developer-solan/",
+      "permanent": true
+    },
+    {
+      "source": "/web-developer-baddi/",
+      "destination": "/web-developer-solan/",
       "permanent": true
     }
   ],

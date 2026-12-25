@@ -31,7 +31,7 @@ const WA = "https://wa.me/919816091875?text=Hi%20Divyansh,%20I%20run%20a%20busin
 const offers = [
   { t: "Hotel & homestay websites", d: `Direct-booking sites for stays from Dalhousie to Kasauli: rooms, rates, the drive, and an enquiry that lands in your WhatsApp. <a href="/services/hotel-website-development/">Hotel website development →</a>` },
   { t: "Travel, taxi & tour operator websites", d: `A page for every route and package, fares from one data file, and the local SEO that wins “taxi near me” searches — like the site for <a href="/projects/shiva-tour-and-travel/">Shiva Tour and Travel beside Kangra Airport</a>. <a href="/services/travel-website-development/">Travel and taxi websites →</a>` },
-  { t: "School & institute websites", d: `CBSE Mandatory Public Disclosure done properly, admissions that reach the office and an admin panel staff can run. Read <a href="/blog/school-website-admissions-portal-india/">what parents look for and what an admissions portal costs</a>. <a href="/services/school-website-development/">School website development →</a>` },
+  { t: "School & institute websites", d: `CBSE Mandatory Public Disclosure done properly, admissions that reach the office and an admin panel staff can run. <a href="/services/school-website-development/">School website development →</a>` },
   { t: "Business, shop & manufacturer websites", d: `Phone-first sites for Himachal's shops, clinics, professionals and factories, built to show up for “near me”. <a href="/services/website-development/">Website design and development →</a>` },
 ];
 
@@ -179,6 +179,7 @@ if (ungrouped.length) throw new Error(`hub: no district group for ${ungrouped.ma
     <Section n={5} term="Coverage" note="By district" title="Towns I serve, district by district" tint>
       <Cards min={260} items={[
         ...byDistrict.map((d) => ({ tag: `${d.area} district`, d: townLinks(d.towns) })),
+        { tag: "Una, Chamba & Sirmaur", d: "Una and Amb, Chamba and Dalhousie, Nahan and Paonta Sahib: same prices, same process. I meet in person in Una and Chamba where it helps." },
         { tag: "Lahaul-Spiti & Kinnaur", wide: true, d: `Kaza, Keylong, Reckong Peo, Sangla — work the same way, over WhatsApp. The Himalayan Brothers group already runs a hotel in Spiti on <a href="/projects/hotel-himalayan-brothers/">a site I rebuilt</a>.` },
       ]} />
       <div class="gap-top">

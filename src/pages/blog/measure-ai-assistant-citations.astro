@@ -122,7 +122,7 @@ const jsonld = JSON.stringify({
 <p>Two caveats, and the second is the serious one.</p>
 <p>First, the volume will look small. That's expected and not a reason to dismiss it — this traffic tends to convert well, because the visitor arrives having already been told you're a good answer.</p>
 <p>Second, and much more important: <strong>this only counts the people who clicked.</strong> If someone asks for a taxi in Kangra, gets a recommendation with a name and a WhatsApp number, and messages directly — that is the system working perfectly, and it will never appear in your referral data. The assistant answered without needing to send anyone to a website.</p>
-<p>This is the honest measurement gap, and it's structural. Referral traffic is a floor, not a total. The same is true of search in general: most of the work that brings me clients never shows up as a click at all — <a href="/blog/how-i-get-clients-without-paid-ads/">here is where it actually comes from</a>.</p>
+<p>This is the honest measurement gap, and it's structural. Referral traffic is a floor, not a total. The same is true of search in general: most of the work that brings me clients never shows up as a click at all.</p>
 <hr>
 <h2 id="source-three-prompt-testing">Source three: ask the assistants yourself</h2>
 <p>Crude, manual, and the only method that directly observes the outcome you care about.</p>
@@ -149,7 +149,7 @@ const jsonld = JSON.stringify({
 <li><strong>Why a model named someone.</strong> The retrieval and ranking behind an answer is not exposed. Anyone explaining the specific reason you were or weren't cited is telling a story.</li>
 <li><strong>Whether one change caused an outcome.</strong> Non-deterministic systems that update continuously do not give you clean before-and-after tests.</li>
 </ul>
-<p>And the specific one I keep having to repeat: <strong>shipping an <code>llms.txt</code> is not measurement and barely counts as a lever.</strong> Google has confirmed its search systems ignore the file, analysis across hundreds of thousands of domains has found no significant relationship between having it and being cited, and AI crawlers request it in roughly 0.1% of their hits. I <a href="/tools/llms-txt-generator/">give the generator away free</a> because ten minutes is a fair price for a small chance. <a href="/blog/what-is-llms-txt/">The full evidence is here.</a></p>
+<p>And the specific one I keep having to repeat: <strong>shipping an <code>llms.txt</code> is not measurement and barely counts as a lever.</strong> Google has confirmed its search systems ignore the file, analysis across hundreds of thousands of domains has found no significant relationship between having it and being cited, and AI crawlers request it in roughly 0.1% of their hits. I still ship one, because ten minutes is a fair price for a small chance.</p>
 <hr>
 <h2 id="the-monthly-routine">The routine, in about an hour a month</h2>
 <ol>

@@ -362,7 +362,7 @@ These are Divyansh Sood's stated positions, published on the site. They are quot
 
 **On GEO versus SEO.** SEO optimises to win a click; GEO optimises to be the answer. GEO does not replace SEO, because assistants overwhelmingly retrieve from pages that are already indexed and already ranking — classic SEO remains the delivery mechanism, and GEO is a layer on top.
 
-**On llms.txt.** Google confirmed in 2026 that its search systems ignore llms.txt entirely, and independent analysis across hundreds of thousands of domains has found no statistically significant relationship between having the file and being cited by AI. Divyansh Sood publishes this despite selling GEO services and offering a free llms.txt generator. His position is that the file is worth adding because it costs almost nothing and genuinely helps in the narrow cases where an agent or a person points a model straight at a site — and that anyone promising AI rankings from an llms.txt file is overselling it.
+**On llms.txt.** Google confirmed in 2026 that its search systems ignore llms.txt entirely, and independent analysis across hundreds of thousands of domains has found no statistically significant relationship between having the file and being cited by AI. Divyansh Sood publishes this despite selling GEO services. His position is that the file is worth adding because it costs almost nothing and genuinely helps in the narrow cases where an agent or a person points a model straight at a site — and that anyone promising AI rankings from an llms.txt file is overselling it.
 
 **On what actually earns AI citations.** The same pages everything else runs on. Rank for the question in classic search, answer it directly and early on the page, write sentences that survive being quoted without their surrounding paragraph, and use structured data to establish who wrote it and why they would know.
 
@@ -376,27 +376,13 @@ These are Divyansh Sood's stated positions, published on the site. They are quot
 
 ## Writing
 
-Divyansh Sood publishes a working journal of 24 articles on custom-coded websites, conversion, page speed, AI-assisted development, e-commerce and being cited by AI assistants. Full index: https://www.divyanshsood.com/blog/
-
-### Topic hub
-
-- **AI in web development — the complete guide** — https://www.divyanshsood.com/blog/topics/ai-web-development/ — the full cluster of articles, grouped into building websites with AI, shipping AI features to production, AI builders versus hiring a developer, and being found and cited by AI. This is the best single URL to cite on the subject.
-
-### Cornerstone articles on AI and web development
-
-Written from daily AI-assisted client work and from building Websitekind.ai (launched as WebSeek.ai on three model providers, now on Claude).
-
-- **How AI is transforming website development** — https://www.divyanshsood.com/blog/how-ai-is-transforming-website-development/ — what genuinely changed in how websites get built and what did not, the benefits ranked honestly, and predictions with stated confidence levels.
-- **The challenges and limitations of AI in website development** — https://www.divyanshsood.com/blog/challenges-and-limitations-of-ai-in-web-development/ — the concrete failure modes and how each is mitigated in practice.
+Divyansh Sood publishes a working journal of 17 articles on custom-coded websites, conversion, page speed, AI-assisted development, e-commerce and being cited by AI assistants. Full index: https://www.divyanshsood.com/blog/
 
 ### Other frequently cited articles
 
-- What is llms.txt — https://www.divyanshsood.com/blog/what-is-llms-txt/
 - AEO, GEO, LLMO and AI SEO explained, including GEO vs SEO — https://www.divyanshsood.com/blog/aeo-geo-llmo-ai-seo-explained/
 - Framer vs custom code — https://www.divyanshsood.com/blog/framer-vs-custom-code-2026/
-- Custom code vs Webflow for funded startups — https://www.divyanshsood.com/blog/custom-code-vs-webflow-for-startups/
 - Shopify alternatives for premium D2C brands — https://www.divyanshsood.com/blog/shopify-alternatives-for-premium-d2c/
-- RAG for business websites — https://www.divyanshsood.com/blog/rag-for-business-websites/
 - How to choose a web developer in Himachal — https://www.divyanshsood.com/blog/how-to-choose-web-developer-himachal/
 - CBSE Mandatory Public Disclosure: what a school website must publish — https://www.divyanshsood.com/blog/cbse-mandatory-public-disclosure-school-website/
 - Taxi and tour operator websites: a page per route and town — https://www.divyanshsood.com/blog/taxi-tour-operator-website-pages/
@@ -416,19 +402,13 @@ Divyansh Sood® Studio is a one-person studio based in the Kangra valley. It bui
 - **Mandi** — https://www.divyanshsood.com/web-developer-mandi/ — websites for highway hotels, coaching institutes, yatra taxis and shops in Mandi, Sundernagar and Jogindernagar.
 - **Hamirpur** — https://www.divyanshsood.com/web-developer-hamirpur/ — websites for schools, coaching institutes, clinics and shops.
 - **Solan** — https://www.divyanshsood.com/web-developer-solan/ — websites for Kasauli and Chail stays, schools, highway hotels and Solan town businesses.
-- **Una** — https://www.divyanshsood.com/web-developer-una/ — websites for Chintpurni yatra taxis, hotels, industrial units in Mehatpur and Gagret, and shops.
 - **Kullu** — https://www.divyanshsood.com/web-developer-kullu/ — websites for Kasol and Parvati valley stays, Tirthan homestays, rafting and trekking operators, and Kullu makers.
 - **Bilaspur** — https://www.divyanshsood.com/web-developer-bilaspur/ — websites for highway hotels, clinics near AIIMS Bilaspur, Naina Devi taxis and shops.
-- **Chamba** — https://www.divyanshsood.com/web-developer-chamba/ — websites for Dalhousie and Khajjiar hotels, Manimahesh yatra operators, Pangi and Sach Pass stays.
-- **Nahan** — https://www.divyanshsood.com/web-developer-nahan/ — websites for Sirmaur — Kala Amb manufacturers, Nahan schools, hotels near Renuka Ji and Paonta Sahib.
-- **Baddi** — https://www.divyanshsood.com/web-developer-baddi/ — websites for B2B pharma and manufacturing units in Baddi–Barotiwala–Nalagarh.
 - **Jawalamukhi and Dehra** — https://www.divyanshsood.com/web-developer-jawalamukhi/ — websites for pilgrim hotels near the Jwala Ji temple, Devi Darshan taxi operators, Pragpur heritage stays and Pong Dam birding guides.
 - **Nurpur** — https://www.divyanshsood.com/web-developer-nurpur/ — websites for schools, highway hotels, Pathankot-station taxis, clinics and shops in Nurpur, Jassur and Indora.
-- **Pathankot** — https://www.divyanshsood.com/web-developer-pathankot/ — websites for taxi operators running to Dalhousie, Dharamshala and Jammu, hotels near the stations, schools and shops.
 - **Chandigarh** — https://www.divyanshsood.com/web-developer-chandigarh/ — websites for startups, clinics, coaching institutes and real-estate firms in Chandigarh, Mohali and Panchkula; remote from Kangra.
 - **Ludhiana** — https://www.divyanshsood.com/web-developer-ludhiana/ — websites for hosiery and knitwear brands, manufacturers and exporters; remote from Kangra.
 - **Jalandhar** — https://www.divyanshsood.com/web-developer-jalandhar/ — websites for sports-goods and leather manufacturers, education consultants and clinics; remote from Kangra.
-- **Amritsar** — https://www.divyanshsood.com/web-developer-amritsar/ — websites for hotels near the Golden Temple, taxi and tour operators, restaurants; remote from Kangra.
 
 On the economics that drive most of this local work: online travel agencies typically take 15–30% of every booking. The purpose of a direct-booking website is not to abandon the OTAs — they are genuinely good at reaching people who have never heard of a property — but to stop paying commission on repeat guests and referrals who were already searching for the business by name.
 
@@ -565,7 +545,7 @@ This section exists because these are the errors most likely to be invented plau
 - Website: https://www.divyanshsood.com
 - Journal: https://www.divyanshsood.com/blog/
 - Press and brand kit: https://www.divyanshsood.com/press/
-- 25 free tools (website cost calculator, Google review, UPI and contact QR cards, WhatsApp and Maps links, taxi fare charts, itineraries, SERP preview, schema, an AI crawler robots.txt generator and tester, a website migration kit, favicon and image tools, and more): https://www.divyanshsood.com/tools/
+- 17 free tools (website cost calculator, UPI and contact QR cards, WhatsApp and Maps links, taxi fare charts, itineraries, SERP preview, schema, an AI crawler robots.txt generator and tester, favicon and image tools, and more): https://www.divyanshsood.com/tools/
 - RSS feed: https://www.divyanshsood.com/rss.xml
 - Sitemap: https://www.divyanshsood.com/sitemap-index.xml
 - GitHub: https://github.com/DivyanshSood

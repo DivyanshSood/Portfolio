@@ -65,12 +65,6 @@ const jsonld = JSON.stringify({
 
     <section class="bl">
       <div class="wrap">
-        {/* Topic hubs: the list below runs in publish order, which is the wrong
-            shape for someone arriving on a subject rather than a date. */}
-        <nav aria-label="Browse by topic" class="bl-topics">
-          <div class="chips-lbl">Start with a topic</div>
-          <div class="chips"><a class="chip chip--red" href="/blog/topics/ai-web-development/">AI in web development →</a></div>
-        </nav>
         <h2 class="lbl bl-h">(01) Journal — all posts, newest first</h2>
         <PostList items={posts.map((p) => ({ href: `/blog/${p.slug}/`, title: p.title, meta: `${fmtDate(p.pubDate)} · ${p.tags[0] || "Notes"} · ${p.readMins} min` }))} />
       </div>
@@ -81,6 +75,5 @@ const jsonld = JSON.stringify({
 <style>
   .bl-n{color:var(--red)}
   .bl{padding:clamp(28px,4vw,48px) var(--gutter) var(--sec-y)}
-  .bl-topics{margin-bottom:clamp(40px,5vw,64px)}
   .bl-h{margin-top:0;font-weight:inherit;line-height:inherit}
 </style>

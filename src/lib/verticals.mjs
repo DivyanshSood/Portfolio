@@ -65,7 +65,6 @@ export const VERTICALS = {
       { q: "Do you build school websites outside Himachal Pradesh?", a: "Yes. The work runs over WhatsApp, calls and screen-shares, so a school anywhere in India gets the same process. Schools in Kangra and nearby districts can also meet in person." },
     ],
     reading: [
-      { href: "/blog/school-website-admissions-portal-india/", t: "School website cost and features in India" },
       { href: "/blog/cbse-mandatory-public-disclosure-school-website/", t: "CBSE Mandatory Public Disclosure: what your school website must publish" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },
     ],
@@ -127,7 +126,6 @@ export const VERTICALS = {
     ],
     reading: [
       { href: "/blog/cbse-mandatory-public-disclosure-school-website/", t: "CBSE Mandatory Public Disclosure: what your school website must publish" },
-      { href: "/blog/school-website-admissions-portal-india/", t: "School website cost and features in India" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },
     ],
   },
@@ -158,7 +156,6 @@ export const VERTICALS = {
     ],
     see: [
       { lead: "Running a family home or a small guesthouse rather than a hotel?", href: "/services/homestay-website-development/", t: "Homestay website development" },
-      { lead: "Want more Google reviews from guests who've stayed? Free, printable:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
     ],
     proof: ["yash-rock-hotel", "hotel-himalayan-brothers", "spiti-villa"],
     steps: [
@@ -177,7 +174,6 @@ export const VERTICALS = {
     ],
     reading: [
       { href: "/blog/hotel-near-me-landing-pages/", t: "“Near” pages for a small hotel: ranking for where guests are going" },
-      { href: "/blog/hotel-homestay-website-himachal-direct-bookings/", t: "How to get more direct hotel bookings in Himachal" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },
     ],
   },
@@ -237,7 +233,6 @@ export const VERTICALS = {
       { q: "Can I update photos and rates myself?", a: "Yes. Rates, seasons and rooms sit in one place, so a change shows up on every page that mentions it. If you'd rather not touch it, send the change on WhatsApp." },
     ],
     reading: [
-      { href: "/blog/hotel-homestay-website-himachal-direct-bookings/", t: "How to get more direct hotel and homestay bookings in Himachal" },
       { href: "/blog/hotel-near-me-landing-pages/", t: "“Near” pages for a small hotel: ranking for where guests are going" },
       { href: "/blog/google-business-profile-vs-website-himachal/", t: "Google Business Profile vs a website for Himachal businesses" },
     ],
@@ -272,7 +267,6 @@ export const VERTICALS = {
       { lead: "The distances, fares and pass dates every site I build starts from:", href: "/himachal-travel-data/", t: "Himachal travel data" },
       { lead: "Not on Google Maps yet, or the listing is wrong?", href: "/services/google-business-profile-setup/", t: "Google Business Profile setup" },
       { lead: "Mostly airport pickups and point-to-point taxi routes?", href: "/services/taxi-website-development/", t: "Taxi website development" },
-      { lead: "Want more Google reviews from past travellers? Free, printable:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
     ],
     proof: ["leisure-himachal", "dharamshala-tours", "himalayan-brothers", "kangra-valley-travels", "sunny-himachal-travels", "sach-pass"],
     steps: [
@@ -328,8 +322,7 @@ export const VERTICALS = {
       { lead: "The distances, fares and pass dates every site I build starts from:", href: "/himachal-travel-data/", t: "Himachal travel data" },
       { lead: "Not on Google Maps yet, or the listing is wrong?", href: "/services/google-business-profile-setup/", t: "Google Business Profile setup" },
       { lead: "Selling tour packages, treks and multi-day trips more than transfers?", href: "/services/travel-website-development/", t: "Travel & tour operator websites" },
-      { lead: "Free for drivers and operators: a booking link that pre-fills the route and date,", href: "/tools/whatsapp-link-generator/", t: "WhatsApp link generator" },
-      { lead: "and a review card for the dashboard:", href: "/tools/google-review-qr-code-generator/", t: "Google review QR card" },
+      { lead: "Free for drivers and operators: a booking link that pre-fills the route and date:", href: "/tools/whatsapp-link-generator/", t: "WhatsApp link generator" },
     ],
     deepHead: "What the taxi sites taught me",
     deepNote: "From the builds",
