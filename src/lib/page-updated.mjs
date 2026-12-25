@@ -77,7 +77,7 @@ export const PAGE_UPDATED = {
   "/services/seo-geo-services/": "2026-12-03",
   "/services/google-business-profile-setup/": "2026-12-03",
   "/services/web-app-development/": "2026-12-03",
-  "/services/website-development/": "2026-12-10",
+  "/services/website-development/": "2026-12-26",
 
   // Industry pages — content in src/lib/verticals.mjs.
   "/services/school-website-development/": "2026-11-22",
@@ -90,7 +90,7 @@ export const PAGE_UPDATED = {
   // Location pages — the hub and four towns are hand-written; the rest are
   // generated from src/lib/locations.mjs (added 2026-11-07), so an edit to one
   // town's entry there moves only that town's date.
-  "/web-developer-himachal-pradesh/": "2026-11-22",
+  "/web-developer-himachal-pradesh/": "2026-12-26",
   "/web-developer-dharamshala/": "2026-11-22",
   "/web-developer-kangra/": "2026-11-22",
   "/web-developer-manali/": "2026-11-22",
@@ -106,7 +106,7 @@ export const PAGE_UPDATED = {
   "/web-developer-nahan/": "2026-11-22",
   "/web-developer-baddi/": "2026-11-22",
   "/web-developer-pathankot/": "2026-11-22",
-  "/web-developer-chandigarh/": "2026-11-22",
+  "/web-developer-chandigarh/": "2026-12-26",
   "/web-developer-ludhiana/": "2026-11-07",
   "/web-developer-jalandhar/": "2026-11-07",
   "/web-developer-amritsar/": "2026-11-07",

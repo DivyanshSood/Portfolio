@@ -186,11 +186,11 @@ export const POSTS = [
   },
   {
     "slug": "aeo-geo-llmo-ai-seo-explained",
-    "title": "AEO, GEO, LLMO, AI SEO: What Each Term Means, and Which Ones Are Invented",
-    "seoTitle": "AEO vs GEO vs LLMO vs AI SEO, Explained · Divyansh Sood",
-    "description": "Four acronyms, one underlying job: which of SEO, AEO, GEO and LLMO name something real, which is a rebrand, and what the work actually comes down to.",
+    "title": "AEO, AIO, GEO, LLMO, AI SEO: What Each Term Means, and Which Ones Are Invented",
+    "seoTitle": "AEO vs AIO vs GEO vs LLMO: What Each One Means",
+    "description": "AEO, AIO, GEO and LLMO in plain words: what each one stands for, how LLMO differs from GEO, which names are rebrands, and the one job underneath them all.",
     "pubDate": "2026-08-09",
-    "updatedDate": "2026-12-03",
+    "updatedDate": "2026-12-26",
     "coverImage": "/blog/aeo-geo-llmo-ai-seo-explained.jpg",
     "coverAlt": "Title card reading “AEO. GEO. LLMO. AI SEO.” in bold white type on a red chevron",
     "tags": [
@@ -201,8 +201,8 @@ export const POSTS = [
       "ChatGPT"
     ],
     "audience": "international",
-    "readMins": 6,
-    "wordCount": 1269
+    "readMins": 7,
+    "wordCount": 1510
   },
   {
     "slug": "entity-graph-schema-node-by-node",

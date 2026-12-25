@@ -9,6 +9,7 @@ import PageHero from "../components/brand/PageHero.astro";
 import Section from "../components/brand/Section.astro";
 import Rows from "../components/brand/Rows.astro";
 import Cards from "../components/brand/Cards.astro";
+import Steps from "../components/brand/Steps.astro";
 import ProjectCard from "../components/brand/ProjectCard.astro";
 import Faq from "../components/brand/Faq.astro";
 import NearbyAreas from "../components/brand/NearbyAreas.astro";
@@ -23,6 +24,11 @@ const canonical = `${SITE}/web-developer-${l.slug}/`;
 const WA = locationWa(l);
 const pad = (n: number) => String(n).padStart(2, "0");
 const isHP = l.region === "hp";
+
+// Optional sections (`prices`, `areas`, `process`) render only for a town that
+// has them in locations.mjs, so the section numbers are counted, not typed.
+let sec = 0;
+const num = () => ++sec;
 
 const proof = l.proof.map((slug: string) => {
   const p = projects.find((x) => x.slug === slug);
@@ -87,13 +93,13 @@ const industry = isHP
   description={l.description}
   canonical={canonical}
   keywords={l.keywords}
-  ogTitle={`Web developer in ${l.city}`}
+  ogTitle={l.h1 ?? `Web developer in ${l.city}`}
   ogDescription={l.ogDescription}
   topics={[TOPICS.webDevelopment, isHP ? TOPICS.himachal : TOPICS.india]}
   jsonld={jsonld}
 >
   <main>
-    <PageHero display={`Web developer in ${l.city}.`} size="case" kicker={l.kicker} lead={l.lead}>
+    <PageHero display={`Web developer in ${l.city}.`} h1={l.h1} size="case" kicker={l.kicker} lead={l.lead}>
       <ContactCtas whatsapp={WA} />
       <Fragment slot="notes">
         <span>Based in Kangra, Himachal · <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener">on Google Maps <span aria-hidden="true">↗</span></a></span>
@@ -101,11 +107,18 @@ const industry = isHP
       </Fragment>
     </PageHero>
 
-    <Section n={1} term="Setup" note="The offering" title={l.offersHead}>
+    <Section n={num()} term="Setup" note="The offering" title={l.offersHead}>
       <Rows items={l.offers} />
     </Section>
 
-    <Section n={2} term="Pit lane" note="Work you can check" title="Built and live">
+    {l.prices && (
+      <Section n={num()} term="Setup" note="Prices" title={l.pricesHead}>
+        <p class="loc-note">{l.pricesNote}</p>
+        <Rows items={l.prices} />
+      </Section>
+    )}
+
+    <Section n={num()} term="Pit lane" note="Work you can check" title="Built and live">
       <p class="loc-note">{l.proofNote}</p>
       <div class="vp">
         {proof.map((p: any) => (
@@ -114,7 +127,19 @@ const industry = isHP
       </div>
     </Section>
 
-    <Section n={3} term="Coverage" note={l.district} title={`Website design across ${l.city} and around it`} tint>
+    {l.areas && (
+      <Section n={num()} term="Coverage" note="Area by area" title={l.areasHead}>
+        <Cards items={l.areas} />
+      </Section>
+    )}
+
+    {l.process && (
+      <Section n={num()} term="Race weekend" note="The process" title={l.processHead}>
+        <Steps items={l.process} hot={2} />
+      </Section>
+    )}
+
+    <Section n={num()} term="Coverage" note={l.district} title={`Website design across ${l.city} and around it`} tint>
       <Cards items={[
         { tag: "Towns covered", wide: true, d: l.coverage },
         { tag: "How we'd work", d: l.howWeWork },
@@ -124,7 +149,7 @@ const industry = isHP
     </Section>
 
     <Section bare>
-      <Faq faqs={l.faqs} label="(04) Before you ask" />
+      <Faq faqs={l.faqs} label={`(${pad(num())}) Before you ask`} />
       <div class="gap-top"><NearbyAreas near={l.near} /></div>
     </Section>
 

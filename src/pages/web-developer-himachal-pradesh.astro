@@ -23,6 +23,7 @@ import EndCta from "../components/brand/EndCta.astro";
 import { SITE, CALENDLY_URL, PHONE_TEL, PHONE_DISPLAY, GOOGLE_MAPS_URL, GOOGLE_REVIEWS_URL, STARTING_PRICES as P, FOUNDED_YEAR, inr } from "../lib/site.mjs";
 import { TOPICS } from "../lib/entity.mjs";
 import { HP_LOCATIONS, PB_LOCATIONS, locationHref, HUB } from "../lib/locations.mjs";
+import { projects } from "../lib/projects/data.mjs";
 
 const canonical = `${SITE}${HUB.href}`;
 const WA = "https://wa.me/919816091875?text=Hi%20Divyansh,%20I%20run%20a%20business%20in%20Himachal%20and%20need%20a%20website.";
@@ -33,6 +34,34 @@ const offers = [
   { t: "School & institute websites", d: `CBSE Mandatory Public Disclosure done properly, admissions that reach the office and an admin panel staff can run. Read <a href="/blog/school-website-admissions-portal-india/">what parents look for and what an admissions portal costs</a>. <a href="/services/school-website-development/">School website development →</a>` },
   { t: "Business, shop & manufacturer websites", d: `Phone-first sites for Himachal's shops, clinics, professionals and factories, built to show up for “near me”. <a href="/services/website-development/">Website design and development →</a>` },
 ];
+
+const prices = [
+  { t: `Business website, from ${inr(P.basic)}`, d: "Shops, clinics, professionals and factories: a handful of custom-coded pages with call and WhatsApp buttons, structured data and a sitemap, and Search Console set up before launch." },
+  { t: `Hotel, homestay, travel or taxi website, from ${inr(P.hotel)}`, d: "Rooms or routes with real rates, photos and distances, and an enquiry that opens in your WhatsApp. No commission to me on any booking." },
+  { t: `School website or online store, from ${inr(P.school)}`, d: "The builds with something behind them: an admin panel your office runs, admissions online, or products with Razorpay or Stripe payments." },
+];
+
+// Client work by place, read from data.mjs so names and URLs can't drift.
+// Every client project must land in exactly one group, or the build fails.
+const WORK_GROUPS = [
+  { tag: "Kangra", d: "Taxi operators, two schools and a hotel, all within the district I live in.", slugs: ["baglamukhi-travels", "sunny-himachal-travels", "kangra-valley-travels", "shiva-tour-and-travel", "nandini", "modernkbs", "pinnacle-world-school", "yash-rock-hotel"] },
+  { tag: "Dharamshala", d: "One family's five hotels, their travel desk, and their treks and rentals, built on one design system.", slugs: ["hotel-himalayan-brothers", "himalayan-brothers", "dharamshala-tours"] },
+  { tag: "Manali", d: "A travel agency's 2011 site rebuilt with every old URL accounted for.", slugs: ["leisure-himachal"] },
+  { tag: "Chamba & Spiti", d: "Stays on the road over Sach Pass, with today's road status, and a 32-room villa below Key Monastery, with a guide to the whole Spiti Valley.", slugs: ["sach-pass", "spiti-villa"] },
+  { tag: "Across Himachal", d: "A made-to-order shop for a knitting teacher with 585K subscribers.", slugs: ["chinkiz"] },
+];
+const grouped = WORK_GROUPS.flatMap((g) => g.slugs);
+const missing = projects.filter((p) => !p.personal && !grouped.includes(p.slug)).map((p) => p.slug);
+if (missing.length) throw new Error(`hub: client projects missing from WORK_GROUPS: ${missing.join(", ")}`);
+const work = WORK_GROUPS.map((g) => ({
+  tag: g.tag,
+  wide: g.slugs.length > 3,
+  d: `${g.d} ` + g.slugs.map((slug) => {
+    const p = projects.find((x) => x.slug === slug);
+    if (!p) throw new Error(`hub: unknown project ${slug}`);
+    return `<a href="/projects/${slug}/">${p.name}</a>`;
+  }).join(" · "),
+}));
 
 const COMPANY_Q = "Looking for a website designing company in Himachal Pradesh?";
 
@@ -124,7 +153,16 @@ if (ungrouped.length) throw new Error(`hub: no district group for ${ungrouped.ma
       <Rows items={offers} />
     </Section>
 
-    <Section n={2} term="Telemetry" note="Himachal work, on the record" title="Results from Himachal builds">
+    <Section n={2} term="Setup" note="Prices" title="What a website costs in Himachal">
+      <p class="hub-note">Starting prices. You get one fixed number in writing after a call; <a href="/blog/website-cost-himachal-pradesh/">the full cost guide</a> explains what moves it.</p>
+      <Rows items={prices} />
+    </Section>
+
+    <Section n={3} term="Pit lane" note="Client work by place" title="Websites I've built in Himachal">
+      <Cards items={work} />
+    </Section>
+
+    <Section n={4} term="Telemetry" note="Himachal work, on the record" title="Results from Himachal builds">
       <ResultGrid stats={[
         { v: `41.8K`, l: `Google impressions in 28 days, Baglamukhi Travels, Kangra` },
         { v: `5`, l: `Hotels from Dharamshala to Spiti on one site` },
@@ -138,7 +176,7 @@ if (ungrouped.length) throw new Error(`hub: no district group for ${ungrouped.ma
       </div>
     </Section>
 
-    <Section n={3} term="Coverage" note="By district" title="Towns I serve, district by district" tint>
+    <Section n={5} term="Coverage" note="By district" title="Towns I serve, district by district" tint>
       <Cards min={260} items={[
         ...byDistrict.map((d) => ({ tag: `${d.area} district`, d: townLinks(d.towns) })),
         { tag: "Lahaul-Spiti & Kinnaur", wide: true, d: `Kaza, Keylong, Reckong Peo, Sangla — work the same way, over WhatsApp. The Himalayan Brothers group already runs a hotel in Spiti on <a href="/projects/hotel-himalayan-brothers/">a site I rebuilt</a>.` },
@@ -150,7 +188,7 @@ if (ungrouped.length) throw new Error(`hub: no district group for ${ungrouped.ma
       </div>
     </Section>
 
-    <Section n={4} term="Straight answer" note="One developer, not a firm" title={COMPANY_Q}>
+    <Section n={6} term="Straight answer" note="One developer, not a firm" title={COMPANY_Q}>
       <p class="hub-note">Most of the searches that bring people here say “company”. Here is the honest version: this is one person, and that changes what you get.</p>
       <Cards items={[
         { tag: "Who you talk to", d: "Me, from the first message to the handover. No sales executive, no account manager relaying your feedback to someone else." },
@@ -161,7 +199,7 @@ if (ungrouped.length) throw new Error(`hub: no district group for ${ungrouped.ma
     </Section>
 
     <Section bare>
-      <Faq faqs={faqs} label="(05) Before you ask" html />
+      <Faq faqs={faqs} label="(07) Before you ask" html />
     </Section>
 
     <EndCta

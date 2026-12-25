@@ -25,6 +25,10 @@ const faqs = [
     a: "In practice it is a rebrand. LLMO — Large Language Model Optimization — describes the same activity as GEO and arrived later, from marketing rather than research. There is no technique in LLMO that is not already in GEO. If a vendor uses the two terms as though they were different services with different price tags, that is a sales structure rather than a methodological distinction.",
   },
   {
+    q: "What does AIO mean in SEO?",
+    a: "Two different things. Some people use AIO for \"AI optimization\", a loose label for the same work as GEO. Others, including many rank-tracking tools, use it as shorthand for AI Overviews, the generated summary Google shows above its results. The first is a service someone sells; the second is a Google feature you can be cited in. Ask which one is meant.",
+  },
+  {
     q: "What is the difference between AEO and GEO?",
     a: "AEO is about being the extracted answer; GEO is about being the cited source inside a generated one. AEO's natural output is a featured snippet or a voice response lifted verbatim from your page. GEO's natural output is a paragraph the model wrote itself, with your business named as one of its sources. The underlying work overlaps heavily — clear factual sentences, good structure, corroboration — which is why the distinction matters less in practice than in a pitch deck.",
   },
@@ -101,6 +105,7 @@ const jsonld = JSON.stringify({
 <Post post={post} jsonld={jsonld} faqs={faqs} cta={{ title: "Working on something similar?", text: "If a post here matches what you're building, send me the brief. I reply personally the same day — and I'll tell you within a day if it's a fit.", primary: { href: "mailto:hello@divyanshsood.com", label: "Email me →" }, secondary: { href: CALENDLY_URL, label: "Book a 30-min call →" } }}>
 <p>In the last two years the search industry has produced more acronyms than techniques. A business owner trying to work out what to buy now faces AEO, GEO, LLMO, AI SEO, AIO and a few others, each presented as an urgent new discipline with its own retainer attached.</p>
 <p>Most of them describe the same work. Some of them were invented by people selling it. This page sorts out which is which, in plain terms, and says out loud which ones I think are made up.</p>
+<p><strong>The short version:</strong> AEO is being lifted as the answer. GEO is being cited inside an answer the AI wrote. LLMO is another name for GEO. AIO means either “AI optimization”, which is vague, or Google's AI Overviews, which is a product. All of them rest on ordinary SEO.</p>
 <hr>
 <h2 id="the-table">The whole thing in one table</h2>
 <table>
@@ -111,9 +116,14 @@ const jsonld = JSON.stringify({
 <tr><td><strong>GEO</strong></td><td>Generative Engine Optimization</td><td>Being cited inside an AI-generated answer</td><td>Real, has an academic origin</td></tr>
 <tr><td><strong>LLMO</strong></td><td>Large Language Model Optimization</td><td>Same as GEO</td><td>Rebrand — no distinct technique</td></tr>
 <tr><td><strong>AI SEO</strong></td><td>—</td><td>Two unrelated things, depending on speaker</td><td>Ambiguous, ask which is meant</td></tr>
-<tr><td><strong>AIO</strong></td><td>AI Optimization</td><td>Whatever the vendor wants</td><td>Marketing noise</td></tr>
+<tr><td><strong>AIO</strong></td><td>AI Optimization, or Google's AI Overviews</td><td>Two things: a loose label for GEO, or a Google feature</td><td>Ambiguous, ask which is meant</td></tr>
 </tbody>
 </table>
+<hr>
+<h2 id="llmo-vs-geo">LLMO vs GEO vs AIO: is there a difference?</h2>
+<p><strong>LLMO vs GEO:</strong> no difference in the work. Both mean getting a language model to cite or name you. GEO is the older term and comes from research; LLMO is the later marketing name. The one hint of a distinction is emphasis: people who say LLMO sometimes mean what a model already knows about you from training, while GEO usually means what it retrieves when it answers. You influence both the same way, by being accurate, consistent and mentioned on sites you don't control.</p>
+<p><strong>GEO vs AIO:</strong> depends on the speaker. If AIO means AI Overviews, it is one place where GEO pays off. If it means AI optimization, it is GEO with a looser name.</p>
+<p><strong>LLMO vs SEO:</strong> SEO gets a page ranked in a list of links; LLMO tries to get your business named in a written answer. Assistants that search the web tend to draw on pages that are already crawlable and indexed, so the second depends on the first.</p>
 <hr>
 <h2 id="seo">SEO — the one that still pays the bills</h2>
 <p>Search Engine Optimization is the practice of making a site more likely to appear in a ranked list of results. It is thirty years old, well documented, and nothing about AI has made it obsolete.</p>
@@ -151,7 +161,7 @@ const jsonld = JSON.stringify({
 <p><strong>Verdict: ambiguous by construction.</strong> Ask "do you mean getting found by AI, or using AI to make the content?" before any other question. The answer tells you a lot.</p>
 <hr>
 <h2 id="the-terms-that-arent-strategies">Two terms people mistake for strategies</h2>
-<p><strong>AI Overviews</strong> is not a discipline — it's Google's product name for the generated summary at the top of results, previously launched under the name Search Generative Experience. You don't "do" AI Overviews any more than you "do" featured snippets. You optimise to be cited in them.</p>
+<p><strong>AI Overviews</strong> (often shortened to AIO) is not a discipline — it's Google's product name for the generated summary at the top of results, previously launched under the name Search Generative Experience. You don't "do" AI Overviews any more than you "do" featured snippets. You optimise to be cited in them.</p>
 <p><strong>llms.txt</strong> is a file, not a methodology, and it is comprehensively oversold. Google has confirmed its search systems ignore it, and analysis at scale has found no significant relationship between having the file and being cited. I still <a href="/tools/llms-txt-generator/">give away a generator for it</a> because it costs ten minutes and occasionally helps in narrow cases — but <a href="/blog/what-is-llms-txt/">the honest evidence is here</a>, and anyone selling llms.txt as an AI ranking strategy is selling you a text file.</p>
 <hr>
 <h2 id="geo-vs-seo">GEO vs SEO: where they overlap, and compound</h2>

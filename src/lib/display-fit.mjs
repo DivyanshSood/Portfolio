@@ -12,7 +12,8 @@
    display's -0.03em tracking. Anything unlisted counts as 1em (wider than any
    real glyph here, so the estimate errs towards fitting), plus .15em for the
    italic overhang. Lowercase is measured as uppercase for the same reason.
-   Used by PageHero (hero display name) and ResultGrid (stat values).
+   Used by PageHero (hero display name), Section (H2s) and ResultGrid (stat
+   values).
    =========================================================================== */
 
 export const GLYPH = {

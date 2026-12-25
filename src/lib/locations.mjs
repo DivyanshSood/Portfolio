@@ -528,11 +528,16 @@ export const LOCATIONS = [
     district: "Chandigarh tricity",
     featured: true,
     tier: "remote",
-    title: "Web Developer for Chandigarh, Mohali & Panchkula",
+    // Search Console, Dec 2026: this page's searches say "web development
+    // company in chandigarh" and "website development in chandigarh" (about 11th),
+    // so the title and H1 say "website development"; the company question is
+    // answered honestly in the FAQ, as everywhere else.
+    title: "Website Development in Chandigarh, Mohali & Panchkula",
+    h1: "Website development in Chandigarh, Mohali and Panchkula",
     description:
-      "Freelance web developer for Chandigarh, Mohali and Panchkula — custom-coded sites and web apps for startups, clinics, coaching and real estate. Fixed quotes.",
+      `Website development in Chandigarh, Mohali and Panchkula by one developer, not an agency. Custom-coded, from ${inr(P.basic)}, with a fixed quote in writing.`,
     keywords:
-      "web developer Chandigarh, website designer Chandigarh, freelance web developer Mohali, website development Panchkula, Next.js developer Chandigarh, web design company Chandigarh",
+      "website development Chandigarh, web development company in Chandigarh, website developer Chandigarh, website designer Chandigarh, freelance web developer Mohali, website development Panchkula, Next.js developer Chandigarh",
     ogDescription: "Startups, clinics, coaching institutes and real-estate firms in the tricity — custom-coded websites and web apps, quoted once.",
     kicker: "Chandigarh · Mohali · Panchkula · Remote from Kangra",
     lead: `Chandigarh has no shortage of web agencies — Mohali's IT parks are full of them. What the tricity is short of is a developer who quotes once, writes every line of the code and hands you the repository at the end. I work from Kangra, a few hours up the road, for tricity startups, clinics, coaching institutes and builders who want a custom-coded site or web app without an agency's layers. Everything runs remotely, and I say so up front.`,
@@ -545,12 +550,34 @@ export const LOCATIONS = [
     ],
     proof: ["modernkbs", "chinkiz", "hotel-himalayan-brothers"],
     proofNote: `None of these are tricity clients — they show the kind of build: a web app with online admissions and an admin panel, a made-to-order site for a 585K-subscriber creator, and five hotels on one fast site.`,
+    pricesHead: "What website development costs in Chandigarh",
+    pricesNote: "Starting prices, the same ones I publish for Himachal and Punjab. You get one fixed number in writing after a call, and it doesn't move unless the scope does.",
+    prices: [
+      { t: `Business website, from ${inr(P.basic)}`, d: "For a clinic, consultant, shop or service firm: a handful of custom-coded pages, call and WhatsApp buttons, structured data, a sitemap, and Analytics and Search Console set up before launch." },
+      { t: `Coaching institute or school site, from ${inr(P.school)}`, d: `Course or class pages, notices and online admission enquiries, with an admin panel your office runs without calling me. <a href="/projects/modernkbs/">Modern K.B.S. School's site</a> is a working example.` },
+      { t: `Online store, from ${inr(P.store)}`, d: `Products, cart and payments through Razorpay or Stripe, on a storefront that is yours rather than rented by the month. More on <a href="/services/ecommerce-website-development/">e-commerce websites</a>.` },
+      { t: "Web app or MVP, quoted on scope", d: `Logins, dashboards, bookings or a first version of your product, usually in 3–4 weeks. More on <a href="/services/web-app-development/">web app development</a>.` },
+    ],
+    areasHead: "Chandigarh, Mohali and Panchkula: what each site has to do",
+    areas: [
+      { tag: "Chandigarh", t: "Being chosen from a long list", d: "Clinics, institutes, restaurants and consultants here compete with a dozen neighbours in the same sector. The page has to say what you do, what it costs or how to ask, and where you are, before the visitor goes back to the results." },
+      { tag: "Mohali", t: "Startups and builders", d: "Software firms need a site a client or investor can check in a minute, in code their own developers can take over. Builders in Mohali and Zirakpur need project pages that show the Punjab RERA number, floor plans and location up front." },
+      { tag: "Panchkula", t: "Professionals and local services", d: "Doctors, lawyers, schools and manufacturers whose customers already have the name and look it up to check. Panchkula is in Haryana, so a real-estate project here carries a Haryana RERA number, and the page should show that one." },
+    ],
+    processHead: "How a remote project runs from Kangra",
+    process: [
+      { t: "One call", d: "You tell me what you sell and who buys it. I tell you whether a website will help, then send one fixed price in writing." },
+      { t: "Design by day 5", d: "You open it on your own phone, on a preview link. If you don't like the design, the advance comes back in full." },
+      { t: "Build and changes", d: "Send changes on WhatsApp as screenshots or voice notes. Most business sites go live in 7–14 days." },
+      { t: "Handover", d: "Domain, hosting and code are in your name. Payment is 50% to start and 50% on delivery, with no monthly fee to me." },
+    ],
     coverage: "Chandigarh, Mohali (SAS Nagar), Panchkula, Zirakpur, Kharar, New Chandigarh and Derabassi.",
     howWeWork: "Chandigarh work is remote: WhatsApp, calls and screen-shares, with every draft on a live link. Most projects never need a meeting; if yours does, we'll plan it.",
     faqs: [
       { q: "How much does a website cost in Chandigarh?", a: `Business sites start at ${inr(P.basic)}, and online stores and school or coaching sites with an admin panel at ${inr(P.store)}. Web apps and MVPs are quoted on scope. Every quote is fixed and in writing after one call — no hourly billing.` },
       { q: "Why hire a developer in Himachal instead of an agency in Mohali?", a: "Because you deal with the person writing the code. No account manager, no handoff to a junior, no six-month timeline. You get a fixed quote, milestones you can see on a live link, and the repository, documentation and IP transfer at the end." },
       { q: "Can you build a web app or SaaS MVP, not just a website?", a: "Yes. I build web apps and MVPs in Next.js and React with Supabase or a Node backend — admissions systems, dashboards, booking tools. I also run my own AI product, Websitekind.ai." },
+      { q: "Can you redesign our existing website without losing its Google rankings?", a: "That's planned before the design starts. Every old URL is mapped to its replacement and redirected, the structured data is kept, and I check indexing after launch. When I rebuilt a Manali travel agency's 2011 site, that took 71 redirect rules." },
       companyFaq("Chandigarh", "That's the trade: you give up the agency's office and get a developer who answers your messages directly and quotes once."),
       { q: "Do you meet clients in Chandigarh?", a: "Most tricity projects run entirely on calls and WhatsApp, and you see every change on a live link. If a meeting in person matters for your project, tell me and we'll plan it." },
     ],
